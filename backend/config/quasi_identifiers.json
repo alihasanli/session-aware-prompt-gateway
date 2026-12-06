@@ -1,0 +1,69 @@
+{
+  "_comment": "Quasi-identifier categories for the session disclosure ledger. weight_bits = how much one value of this category narrows the set of matching entities. 'general' is the wider value used when the ledger generalizes, and 'general_weight_bits' is its smaller weight.",
+  "categories": {
+    "city": {
+      "weight_bits": 6,
+      "general_weight_bits": 2,
+      "values": {
+        "Istanbul": "Turkey",
+        "Ankara": "Turkey",
+        "Izmir": "Turkey",
+        "Berlin": "Germany",
+        "Munich": "Germany",
+        "London": "the UK",
+        "Paris": "France",
+        "Amsterdam": "the Netherlands",
+        "Baku": "Azerbaijan",
+        "New York": "the US",
+        "San Francisco": "the US"
+      },
+      "default_general": "a city"
+    },
+    "sector": {
+      "weight_bits": 4,
+      "general_weight_bits": 1,
+      "values": {
+        "fintech": "technology",
+        "e-commerce": "technology",
+        "healthtech": "technology",
+        "insurance": "finance",
+        "banking": "finance",
+        "logistics": "services",
+        "telecom": "technology",
+        "edtech": "technology",
+        "retail": "services"
+      },
+      "default_general": "industry"
+    },
+    "team_size": {
+      "weight_bits": 4,
+      "general_weight_bits": 1,
+      "pattern": "\\b(?:(\\d{1,3})|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s+(?:people|members|engineers|developers|employees|persons)\\b",
+      "default_general": "several people"
+    },
+    "role": {
+      "weight_bits": 3,
+      "general_weight_bits": 1,
+      "values": {
+        "backend lead": "team member",
+        "frontend lead": "team member",
+        "tech lead": "team member",
+        "team lead": "team member",
+        "CTO": "manager",
+        "CEO": "manager",
+        "CFO": "manager",
+        "head of data": "manager",
+        "engineering manager": "manager",
+        "product manager": "team member",
+        "security officer": "team member"
+      },
+      "default_general": "team member"
+    },
+    "founding_year": {
+      "weight_bits": 4,
+      "general_weight_bits": 1,
+      "pattern": "\\b(?:founded|established|started)\\s+in\\s+((?:19|20)\\d{2})\\b",
+      "default_general": "founded some years ago"
+    }
+  }
+}

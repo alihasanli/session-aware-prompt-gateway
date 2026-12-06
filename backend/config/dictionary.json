@@ -1,0 +1,5 @@
+{
+  "_comment": "Organization-specific names that a general NER model can not know. Matching is case-insensitive and on word boundaries.",
+  "CLIENT": ["Acme", "Globex", "Initech", "Umbrella Logistics", "Northwind Traders", "Kestrel Bank"],
+  "PROJECT": ["Falcon", "Project Atlas", "Bluebird", "Orion", "Nightjar", "Helios"]
+}

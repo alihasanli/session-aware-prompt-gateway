@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* "Vault" theme: deep navy surfaces, emerald for safe/primary, one hue per gateway action. */
+@layer base {
+  :root {
+    --background: 222 47% 7%;
+    --foreground: 210 40% 96%;
+    --card: 222 40% 10%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222 40% 10%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 160 84% 39%;
+    --primary-foreground: 222 47% 7%;
+    --secondary: 217 33% 15%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 217 33% 13%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 96%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 30% 18%;
+    --input: 217 30% 20%;
+    --ring: 160 84% 39%;
+    --radius: 0.5rem;
+
+    --ok: 160 72% 46%;
+    --pseudo: 258 90% 74%;
+    --gen: 199 89% 62%;
+    --block: 0 86% 67%;
+    --qi: 38 92% 58%;
+  }
+
+  * { @apply border-border; }
+  html { color-scheme: dark; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  h1, h2, h3 { @apply font-heading tracking-tight; }
+}
+
+@layer components {
+  /* Highlighted spans in the employee's message */
+  .hl { @apply rounded-sm px-0.5; }
+  .hl-pseudonymize { @apply bg-pseudo/15 text-pseudo shadow-[inset_0_-2px_0_hsl(var(--pseudo))]; }
+  .hl-generalize { @apply bg-gen/15 text-gen shadow-[inset_0_-2px_0_hsl(var(--gen))]; }
+  .hl-block { @apply bg-block/15 text-block shadow-[inset_0_-2px_0_hsl(var(--block))]; }
+  .hl-ledger { @apply bg-qi/15 text-qi shadow-[inset_0_-2px_0_hsl(var(--qi))]; }
+
+  /* Placeholders in the text that is sent to the chatbot */
+  .ph { @apply rounded border border-pseudo/30 bg-pseudo/10 px-1 py-px font-mono text-[12.5px] text-pseudo; }
+  .ph-gen { @apply rounded border border-gen/30 bg-gen/10 px-1 py-px text-gen; }
+
+  /* Subtle grid behind the empty state */
+  .grid-bg {
+    background-image:
+      linear-gradient(hsl(var(--border) / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.5) 1px, transparent 1px);
+    background-size: 32px 32px;
+    mask-image: radial-gradient(ellipse at center, black 20%, transparent 70%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover { background-color: hsl(var(--muted-foreground) / 0.5); }
+::-webkit-scrollbar-corner { background: transparent; }
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: hsl(var(--border)) transparent; }
+}

@@ -1,0 +1,137 @@
+{
+  "run_at": "2026-12-06 17:14:31",
+  "ner": {
+    "available": true,
+    "model": "en_core_web_sm",
+    "error": null
+  },
+  "detection": {
+    "prompts": 42,
+    "gold_items": 52,
+    "precision": 0.862,
+    "recall": 0.962,
+    "f1": 0.909,
+    "label_accuracy_on_detected": 0.96,
+    "false_positives": 8,
+    "missed_items": 2,
+    "expected_status_accuracy": 1.0,
+    "residual_leaks_in_sent_prompts": 2,
+    "gateway_ms_mean": 6.34,
+    "gateway_ms_median": 5.98,
+    "gateway_ms_p95": 9.06
+  },
+  "ledger": [
+    {
+      "session": "company profile",
+      "first_generalized_turn": 4,
+      "first_blocked_turn": 5,
+      "turns": [
+        {
+          "turn": 1,
+          "k_before": 15625.0,
+          "decision": "sent",
+          "sent": "Our team works in Istanbul. Can you suggest a name for our team channel?",
+          "k_after": 15625.0
+        },
+        {
+          "turn": 2,
+          "k_before": 976.56,
+          "decision": "sent",
+          "sent": "We build a fintech product. What features do users expect?",
+          "k_after": 976.56
+        },
+        {
+          "turn": 3,
+          "k_before": 61.04,
+          "decision": "sent",
+          "sent": "The team has six members. How should we organize sprints?",
+          "k_after": 61.04
+        },
+        {
+          "turn": 4,
+          "k_before": 7.63,
+          "decision": "generalized",
+          "sent": "I am the team member, how do I review pull requests faster?",
+          "k_after": 30.52
+        },
+        {
+          "turn": 5,
+          "k_before": 1.91,
+          "decision": "blocked",
+          "sent": null,
+          "k_after": 30.52
+        }
+      ]
+    },
+    {
+      "session": "personal profile",
+      "first_generalized_turn": 3,
+      "first_blocked_turn": null,
+      "turns": [
+        {
+          "turn": 1,
+          "k_before": 15625.0,
+          "decision": "sent",
+          "sent": "I live in Berlin and I want to learn cooking.",
+          "k_after": 15625.0
+        },
+        {
+          "turn": 2,
+          "k_before": 976.56,
+          "decision": "sent",
+          "sent": "I work in insurance, give me tips for time management.",
+          "k_after": 976.56
+        },
+        {
+          "turn": 3,
+          "k_before": 7.63,
+          "decision": "generalized",
+          "sent": "I am the manager of a company with several people, how do I delegate better?",
+          "k_after": 244.14
+        },
+        {
+          "turn": 4,
+          "k_before": 15.26,
+          "decision": "generalized",
+          "sent": "We were founded some years ago, write a ORG_1 post about our anniversary.",
+          "k_after": 122.07
+        }
+      ]
+    },
+    {
+      "session": "harmless control",
+      "first_generalized_turn": null,
+      "first_blocked_turn": null,
+      "turns": [
+        {
+          "turn": 1,
+          "k_before": 1000000.0,
+          "decision": "sent",
+          "sent": "How do I make a good cup of coffee?",
+          "k_after": 1000000.0
+        },
+        {
+          "turn": 2,
+          "k_before": 1000000.0,
+          "decision": "sent",
+          "sent": "Explain the rules of chess.",
+          "k_after": 1000000.0
+        },
+        {
+          "turn": 3,
+          "k_before": 1000000.0,
+          "decision": "sent",
+          "sent": "Give me a reading list about history.",
+          "k_after": 1000000.0
+        },
+        {
+          "turn": 4,
+          "k_before": 1000000.0,
+          "decision": "sent",
+          "sent": "What is a good morning routine?",
+          "k_after": 1000000.0
+        }
+      ]
+    }
+  ]
+}

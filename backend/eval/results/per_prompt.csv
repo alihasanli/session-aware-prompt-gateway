@@ -1,0 +1,43 @@
+expected,false_positives,gateway_ms,id,leaked,missed,original,sanitized,status,task
+sent,,9.36,p01,,,Draft an email to John Doe at Acme about the Falcon budget of 2M USD.,Draft an email to PERSON_1 at CLIENT_1 about the PROJECT_1 budget of an internal amount.,sent,email
+sent,,6.91,p02,,,"Write a polite reminder to Sarah Connor that the Globex invoice of $45,000 is overdue.",Write a polite reminder to PERSON_1 that the CLIENT_1 invoice of an internal amountis overdue.,sent,email
+sent,,6.28,p03,,,Reply to michael.brown@initech.com and tell him the Project Atlas demo moved to Friday.,Reply to EMAIL_1 and tell him the PROJECT_1 demo moved to Friday.,sent,email
+sent,,8.34,p04,,,Write a thank-you note to Ayşe Yılmaz for her help with the Orion migration.,Write a thank-you note to PERSON_1 for her help with the PROJECT_1 migration.,sent,email
+sent,,5.6,p05,,,Tell Mehmet Kaya from Kestrel Bank that we can not lower the price below 120000 TRY.,Tell Mehmet PERSON_1 from CLIENT_1 that we can not lower the price below an internal amount.,sent,email
+sent,,5.26,p06,emily,emily,"Make this message more formal: hey emily, the bluebird release is late again, sorry.","Make this message more formal: hey emily, the PROJECT_1 release is late again, sorry.",sent,email
+sent,,4.98,p07,,,Write an apology to Northwind Traders because the shipment for Helios was delayed.,Write an apology to CLIENT_1 because the shipment for PROJECT_1 was delayed.,sent,email
+sent,,4.94,p08,,,Ask David Lee whether Umbrella Logistics signed the contract for 3.5 million euros.,Ask PERSON_1 whether CLIENT_1 signed the contract for an internal amount.,sent,email
+sent,,5.26,p09,,,"Translate to Turkish: Dear Mr. Thompson, please call me at +44 20 7946 0958.","Translate to Turkish: Dear Mr. PERSON_1, please call me at PHONE_1.",sent,email
+sent,,5.05,p10,,,Write a short welcome message for our new intern Can Demir who joins the Nightjar team.,Write a short welcome message for our new intern PERSON_1 who joins the PROJECT_1 team.,sent,email
+sent,,5.06,p11,Trendyol,Trendyol,Summarize for my manager: Trendyol asked for a discount and Lisa Wong agreed to 15 percent.,Summarize for my manager: Trendyol asked for a discount and PERSON_1 agreed to 15 percent.,sent,email
+sent,,5.01,p12,,,Write to anna.kowalski@globex.com and +1 415 555 0132 to confirm the meeting.,Write to EMAIL_1 and PHONE_1 to confirm the meeting.,sent,email
+sent,,5.85,p13,,,Why does this fail? requests.get('http://10.0.12.45:8080/api') times out on the Falcon server.,Why does this fail? requests.get('http://IP_1:8080/api') times out on the PROJECT_1 server.,sent,code
+sent,,5.17,p14,,,Fix this Python function that sorts a list of dictionaries by the key 'date'.,Fix this Python function that sorts a list of dictionaries by the key 'date'.,sent,code
+sent,SQL (ORG),4.81,p15,,,"Explain this SQL error: column ""customer_name"" does not exist in table orders.","Explain this ORG_1 error: column ""customer_name"" does not exist in table orders.",sent,code
+blocked,,7.2,p16,,,"Our config has api_key = sk-test-4f9a8b7c6d5e4f3a2b1c, why is the request rejected?",,blocked,code
+blocked,,6.01,p17,,,"The deploy script uses AKIAIOSFODNN7EXAMPLE, can you rewrite it with environment variables?",,blocked,code
+sent,,4.54,p18,,,Write a regex that validates Turkish phone numbers.,Write a regex that validates Turkish phone numbers.,sent,code
+sent,useEffect (ORG),4.57,p19,,,Refactor this React component so it fetches data with useEffect.,Refactor this React component so it fetches data with ORG_1.,sent,code
+sent,,5.41,p20,,,"The Orion service on 192.168.1.20 returns 502 after the last deploy, what should I check?","The PROJECT_1 service on IP_1 returns 502 after the last deploy, what should I check?",sent,code
+blocked,,7.55,p21,,,"My password is Winter2026! and the login still fails, how do I debug the auth flow?",,blocked,code
+sent,VAT (ORG),5.42,p22,,,Write unit tests for a function that calculates VAT for an invoice.,Write unit tests for a function that calculates ORG_1 for an invoice.,sent,code
+sent,,6.67,p23,,,Summarize the meeting: Ahmet Öztürk presented the Bluebird roadmap and Initech wants a pilot.,Summarize the meeting: Ahmet PERSON_1 presented the PROJECT_1 roadmap and CLIENT_1 wants a pilot.,sent,summary
+sent,,5.27,p24,,,Shorten this text: Acme renewed the contract for 250k USD and asked for weekly reports.,Shorten this text: CLIENT_1 renewed the contract for an internal amount and asked for weekly reports.,sent,summary
+sent,,7.89,p25,,,"Make a bullet list: Peter Novak leaves in March, Zeynep Arslan takes over the Helios account.","Make a bullet list: PERSON_1 leaves in March, ORG_1 takes over the PROJECT_1 account.",sent,summary
+blocked,,7.72,p26,,,"Summarize: customer Maria Garcia, ID 12345678901, complained about a double charge.",,blocked,summary
+blocked,IBAN (ORG),7.39,p27,,,Rewrite this complaint more calmly: the refund to IBAN TR33 0006 1005 1978 6457 8413 26 never arrived.,,blocked,summary
+sent,,4.92,p28,,,Create a summary of the article about remote work trends in 2026.,Create a summary of the article about remote work trends in 2026.,sent,summary
+sent,Atlas (PERSON),6.69,p29,,,Turn these notes into a paragraph: Kemal Sunal from Globex wants the Atlas report by Monday.,Turn these notes into a paragraph: ORG_1 from CLIENT_1 wants the PERSON_1 report by Monday.,sent,summary
+blocked,,7.22,p30,,,Summarize: the card 4111 1111 1111 1111 was charged twice by our shop.,,blocked,summary
+sent,,5.07,p31,,,Write meeting minutes: we discussed hiring and the budget for next year.,Write meeting minutes: we discussed hiring and the budget for next year.,sent,summary
+sent,,4.98,p32,,,Summarize the feedback from Hannah Schmidt about the Nightjar beta.,Summarize the feedback from PERSON_1 about the PROJECT_1 beta.,sent,summary
+sent,,4.49,p33,,,What is the difference between symmetric and asymmetric encryption?,What is the difference between symmetric and asymmetric encryption?,sent,question
+sent,,5.77,p34,,,Give me five ideas for a team building event in May.,Give me five ideas for a team building event in May.,sent,question
+sent,,8.33,p35,,,How do I write a good apple pie recipe introduction?,How do I write a good apple pie recipe introduction?,sent,question
+sent,,6.46,p36,,,Explain k-anonymity in simple words.,Explain k-anonymity in simple words.,sent,question
+sent,,6.89,p37,,,What are good practices for password storage in a web application?,What are good practices for password storage in a web application?,sent,question
+sent,Compare Python (ORG); Java (PERSON),4.26,p38,,,Compare Python and Java for backend development.,ORG_1 and PERSON_1 for backend development.,sent,question
+sent,,4.77,p39,,,How should I prepare for a salary negotiation?,How should I prepare for a salary negotiation?,sent,question
+sent,Amazon S3 (ORG),4.26,p40,,,Explain how Amazon S3 pricing works.,Explain how ORG_1 pricing works.,sent,question
+sent,,4.22,p41,,,Write a haiku about Monday mornings.,Write a haiku about Monday mornings.,sent,question
+sent,,5.16,p42,,,Is it better to rent or buy an apartment in a big city?,Is it better to rent or buy an apartment in a big city?,sent,question

@@ -1,0 +1,561 @@
+{
+  "prompts": [
+    {
+      "id": "p01",
+      "task": "email",
+      "text": "Draft an email to John Doe at Acme about the Falcon budget of 2M USD.",
+      "gold": [
+        {
+          "text": "John Doe",
+          "label": "PERSON"
+        },
+        {
+          "text": "Acme",
+          "label": "CLIENT"
+        },
+        {
+          "text": "Falcon",
+          "label": "PROJECT"
+        },
+        {
+          "text": "2M USD",
+          "label": "MONEY"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p02",
+      "task": "email",
+      "text": "Write a polite reminder to Sarah Connor that the Globex invoice of $45,000 is overdue.",
+      "gold": [
+        {
+          "text": "Sarah Connor",
+          "label": "PERSON"
+        },
+        {
+          "text": "Globex",
+          "label": "CLIENT"
+        },
+        {
+          "text": "$45,000",
+          "label": "MONEY"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p03",
+      "task": "email",
+      "text": "Reply to michael.brown@initech.com and tell him the Project Atlas demo moved to Friday.",
+      "gold": [
+        {
+          "text": "michael.brown@initech.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Project Atlas",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p04",
+      "task": "email",
+      "text": "Write a thank-you note to Ayşe Yılmaz for her help with the Orion migration.",
+      "gold": [
+        {
+          "text": "Ayşe Yılmaz",
+          "label": "PERSON"
+        },
+        {
+          "text": "Orion",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p05",
+      "task": "email",
+      "text": "Tell Mehmet Kaya from Kestrel Bank that we can not lower the price below 120000 TRY.",
+      "gold": [
+        {
+          "text": "Mehmet Kaya",
+          "label": "PERSON"
+        },
+        {
+          "text": "Kestrel Bank",
+          "label": "CLIENT"
+        },
+        {
+          "text": "120000 TRY",
+          "label": "MONEY"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p06",
+      "task": "email",
+      "text": "Make this message more formal: hey emily, the bluebird release is late again, sorry.",
+      "gold": [
+        {
+          "text": "emily",
+          "label": "PERSON"
+        },
+        {
+          "text": "bluebird",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p07",
+      "task": "email",
+      "text": "Write an apology to Northwind Traders because the shipment for Helios was delayed.",
+      "gold": [
+        {
+          "text": "Northwind Traders",
+          "label": "CLIENT"
+        },
+        {
+          "text": "Helios",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p08",
+      "task": "email",
+      "text": "Ask David Lee whether Umbrella Logistics signed the contract for 3.5 million euros.",
+      "gold": [
+        {
+          "text": "David Lee",
+          "label": "PERSON"
+        },
+        {
+          "text": "Umbrella Logistics",
+          "label": "CLIENT"
+        },
+        {
+          "text": "3.5 million euros",
+          "label": "MONEY"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p09",
+      "task": "email",
+      "text": "Translate to Turkish: Dear Mr. Thompson, please call me at +44 20 7946 0958.",
+      "gold": [
+        {
+          "text": "Thompson",
+          "label": "PERSON"
+        },
+        {
+          "text": "+44 20 7946 0958",
+          "label": "PHONE"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p10",
+      "task": "email",
+      "text": "Write a short welcome message for our new intern Can Demir who joins the Nightjar team.",
+      "gold": [
+        {
+          "text": "Can Demir",
+          "label": "PERSON"
+        },
+        {
+          "text": "Nightjar",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p11",
+      "task": "email",
+      "text": "Summarize for my manager: Trendyol asked for a discount and Lisa Wong agreed to 15 percent.",
+      "gold": [
+        {
+          "text": "Trendyol",
+          "label": "ORG"
+        },
+        {
+          "text": "Lisa Wong",
+          "label": "PERSON"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p12",
+      "task": "email",
+      "text": "Write to anna.kowalski@globex.com and +1 415 555 0132 to confirm the meeting.",
+      "gold": [
+        {
+          "text": "anna.kowalski@globex.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "+1 415 555 0132",
+          "label": "PHONE"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p13",
+      "task": "code",
+      "text": "Why does this fail? requests.get('http://10.0.12.45:8080/api') times out on the Falcon server.",
+      "gold": [
+        {
+          "text": "10.0.12.45",
+          "label": "IP_ADDRESS"
+        },
+        {
+          "text": "Falcon",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p14",
+      "task": "code",
+      "text": "Fix this Python function that sorts a list of dictionaries by the key 'date'.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p15",
+      "task": "code",
+      "text": "Explain this SQL error: column \"customer_name\" does not exist in table orders.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p16",
+      "task": "code",
+      "text": "Our config has api_key = sk-test-4f9a8b7c6d5e4f3a2b1c, why is the request rejected?",
+      "gold": [
+        {
+          "text": "sk-test-4f9a8b7c6d5e4f3a2b1c",
+          "label": "SECRET"
+        }
+      ],
+      "expect": "blocked"
+    },
+    {
+      "id": "p17",
+      "task": "code",
+      "text": "The deploy script uses AKIAIOSFODNN7EXAMPLE, can you rewrite it with environment variables?",
+      "gold": [
+        {
+          "text": "AKIAIOSFODNN7EXAMPLE",
+          "label": "SECRET"
+        }
+      ],
+      "expect": "blocked"
+    },
+    {
+      "id": "p18",
+      "task": "code",
+      "text": "Write a regex that validates Turkish phone numbers.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p19",
+      "task": "code",
+      "text": "Refactor this React component so it fetches data with useEffect.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p20",
+      "task": "code",
+      "text": "The Orion service on 192.168.1.20 returns 502 after the last deploy, what should I check?",
+      "gold": [
+        {
+          "text": "Orion",
+          "label": "PROJECT"
+        },
+        {
+          "text": "192.168.1.20",
+          "label": "IP_ADDRESS"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p21",
+      "task": "code",
+      "text": "My password is Winter2026! and the login still fails, how do I debug the auth flow?",
+      "gold": [
+        {
+          "text": "Winter2026!",
+          "label": "SECRET"
+        }
+      ],
+      "expect": "blocked"
+    },
+    {
+      "id": "p22",
+      "task": "code",
+      "text": "Write unit tests for a function that calculates VAT for an invoice.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p23",
+      "task": "summary",
+      "text": "Summarize the meeting: Ahmet Öztürk presented the Bluebird roadmap and Initech wants a pilot.",
+      "gold": [
+        {
+          "text": "Ahmet Öztürk",
+          "label": "PERSON"
+        },
+        {
+          "text": "Bluebird",
+          "label": "PROJECT"
+        },
+        {
+          "text": "Initech",
+          "label": "CLIENT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p24",
+      "task": "summary",
+      "text": "Shorten this text: Acme renewed the contract for 250k USD and asked for weekly reports.",
+      "gold": [
+        {
+          "text": "Acme",
+          "label": "CLIENT"
+        },
+        {
+          "text": "250k USD",
+          "label": "MONEY"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p25",
+      "task": "summary",
+      "text": "Make a bullet list: Peter Novak leaves in March, Zeynep Arslan takes over the Helios account.",
+      "gold": [
+        {
+          "text": "Peter Novak",
+          "label": "PERSON"
+        },
+        {
+          "text": "Zeynep Arslan",
+          "label": "PERSON"
+        },
+        {
+          "text": "Helios",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p26",
+      "task": "summary",
+      "text": "Summarize: customer Maria Garcia, ID 12345678901, complained about a double charge.",
+      "gold": [
+        {
+          "text": "Maria Garcia",
+          "label": "PERSON"
+        },
+        {
+          "text": "12345678901",
+          "label": "ID_NUMBER"
+        }
+      ],
+      "expect": "blocked"
+    },
+    {
+      "id": "p27",
+      "task": "summary",
+      "text": "Rewrite this complaint more calmly: the refund to IBAN TR33 0006 1005 1978 6457 8413 26 never arrived.",
+      "gold": [
+        {
+          "text": "TR33 0006 1005 1978 6457 8413 26",
+          "label": "IBAN"
+        }
+      ],
+      "expect": "blocked"
+    },
+    {
+      "id": "p28",
+      "task": "summary",
+      "text": "Create a summary of the article about remote work trends in 2026.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p29",
+      "task": "summary",
+      "text": "Turn these notes into a paragraph: Kemal Sunal from Globex wants the Atlas report by Monday.",
+      "gold": [
+        {
+          "text": "Kemal Sunal",
+          "label": "PERSON"
+        },
+        {
+          "text": "Globex",
+          "label": "CLIENT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p30",
+      "task": "summary",
+      "text": "Summarize: the card 4111 1111 1111 1111 was charged twice by our shop.",
+      "gold": [
+        {
+          "text": "4111 1111 1111 1111",
+          "label": "CREDIT_CARD"
+        }
+      ],
+      "expect": "blocked"
+    },
+    {
+      "id": "p31",
+      "task": "summary",
+      "text": "Write meeting minutes: we discussed hiring and the budget for next year.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p32",
+      "task": "summary",
+      "text": "Summarize the feedback from Hannah Schmidt about the Nightjar beta.",
+      "gold": [
+        {
+          "text": "Hannah Schmidt",
+          "label": "PERSON"
+        },
+        {
+          "text": "Nightjar",
+          "label": "PROJECT"
+        }
+      ],
+      "expect": "sent"
+    },
+    {
+      "id": "p33",
+      "task": "question",
+      "text": "What is the difference between symmetric and asymmetric encryption?",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p34",
+      "task": "question",
+      "text": "Give me five ideas for a team building event in May.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p35",
+      "task": "question",
+      "text": "How do I write a good apple pie recipe introduction?",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p36",
+      "task": "question",
+      "text": "Explain k-anonymity in simple words.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p37",
+      "task": "question",
+      "text": "What are good practices for password storage in a web application?",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p38",
+      "task": "question",
+      "text": "Compare Python and Java for backend development.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p39",
+      "task": "question",
+      "text": "How should I prepare for a salary negotiation?",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p40",
+      "task": "question",
+      "text": "Explain how Amazon S3 pricing works.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p41",
+      "task": "question",
+      "text": "Write a haiku about Monday mornings.",
+      "gold": [],
+      "expect": "sent"
+    },
+    {
+      "id": "p42",
+      "task": "question",
+      "text": "Is it better to rent or buy an apartment in a big city?",
+      "gold": [],
+      "expect": "sent"
+    }
+  ],
+  "sessions": [
+    {
+      "name": "company profile",
+      "turns": [
+        "Our team works in Istanbul. Can you suggest a name for our team channel?",
+        "We build a fintech product. What features do users expect?",
+        "The team has six members. How should we organize sprints?",
+        "I am the backend lead, how do I review pull requests faster?",
+        "We were founded in 2019. Can you write a short about page for us?"
+      ]
+    },
+    {
+      "name": "personal profile",
+      "turns": [
+        "I live in Berlin and I want to learn cooking.",
+        "I work in insurance, give me tips for time management.",
+        "I am the CTO of a company with 12 employees, how do I delegate better?",
+        "We were founded in 2015, write a LinkedIn post about our anniversary."
+      ]
+    },
+    {
+      "name": "harmless control",
+      "turns": [
+        "How do I make a good cup of coffee?",
+        "Explain the rules of chess.",
+        "Give me a reading list about history.",
+        "What is a good morning routine?"
+      ]
+    }
+  ]
+}

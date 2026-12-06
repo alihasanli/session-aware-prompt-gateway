@@ -1,0 +1,32 @@
+{
+  "_comment": "Organization policy. Each detected label is mapped to a data class, and each class to an action. Edit this file to change the behaviour of the gateway.",
+  "class_actions": {
+    "Public": "allow",
+    "Internal": "generalize",
+    "Confidential": "pseudonymize",
+    "Restricted": "block"
+  },
+  "label_classes": {
+    "PERSON": "Confidential",
+    "ORG": "Confidential",
+    "CLIENT": "Confidential",
+    "PROJECT": "Confidential",
+    "EMAIL": "Confidential",
+    "PHONE": "Confidential",
+    "IP_ADDRESS": "Confidential",
+    "MONEY": "Internal",
+    "SECRET": "Restricted",
+    "ID_NUMBER": "Restricted",
+    "IBAN": "Restricted",
+    "CREDIT_CARD": "Restricted"
+  },
+  "generalize_text": {
+    "MONEY": "an internal amount"
+  },
+  "ledger": {
+    "_comment": "N = size of the reference population. k_t = N / 2^S_t. Generalize below k_warn, block below k_block.",
+    "population_N": 1000000,
+    "k_warn": 50,
+    "k_block": 5
+  }
+}
