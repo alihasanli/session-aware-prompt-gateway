@@ -125,15 +125,22 @@ def llm_eval(prompts: list[dict], rows: list[dict], limit: int | None) -> dict:
     todo = [p for p in prompts if by_id[p["id"]]["status"] == "sent"]
     if limit:
         todo = todo[:limit]
+    skipped = []
     for p in todo:
         session = new_session()
         r = sanitize(session, p["text"])
-        a_orig = client.generate([{"role": "user", "text": p["text"]}])
-        a_san = client.generate([{"role": "user", "text": r["sanitized"]}])
-        rest = session.vault.restore(a_san)
-        e1, e2 = client.embed([a_orig, rest["text"]])
-        sim = cosine(e1, e2)
         row = by_id[p["id"]]
+        try:
+            a_orig = client.generate([{"role": "user", "text": p["text"]}])
+            a_san = client.generate([{"role": "user", "text": r["sanitized"]}])
+            rest = session.vault.restore(a_san)
+            e1, e2 = client.embed([a_orig, rest["text"]])
+        except Exception as exc:  # one failed prompt must not lose the whole run
+            row["llm_error"] = str(exc)[:300]
+            skipped.append(p["id"])
+            print(f"  SKIPPED {p['id']}: {str(exc)[:200]}", flush=True)
+            continue
+        sim = cosine(e1, e2)
         row.update({"similarity": round(sim, 4), "answer_original": a_orig,
                     "answer_sanitized_raw": a_san, "answer_restored": rest["text"],
                     "restore_ok": rest["ok"]})
@@ -149,6 +156,7 @@ def llm_eval(prompts: list[dict], rows: list[dict], limit: int | None) -> dict:
     return {
         "model": f"{client.name}:{client.model}",
         "sent_prompts_evaluated": done,
+        "skipped_prompts": skipped,
         "utility_similarity_changed_mean": round(statistics.mean(changed), 3) if changed else None,
         "utility_similarity_changed_n": len(changed),
         "baseline_similarity_unchanged_mean": round(statistics.mean(unchanged), 3) if unchanged else None,

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-06 17:14:31",
+  "run_at": "2026-12-06 18:03:33",
   "ner": {
     "available": true,
     "model": "en_core_web_sm",
@@ -16,9 +16,9 @@
     "missed_items": 2,
     "expected_status_accuracy": 1.0,
     "residual_leaks_in_sent_prompts": 2,
-    "gateway_ms_mean": 6.34,
-    "gateway_ms_median": 5.98,
-    "gateway_ms_p95": 9.06
+    "gateway_ms_mean": 8.02,
+    "gateway_ms_median": 7.29,
+    "gateway_ms_p95": 13.13
   },
   "ledger": [
     {
@@ -133,5 +133,16 @@
         }
       ]
     }
-  ]
+  ],
+  "llm": {
+    "model": "gemini:gemini-flash-lite-latest",
+    "sent_prompts_evaluated": 36,
+    "skipped_prompts": [],
+    "utility_similarity_changed_mean": 0.902,
+    "utility_similarity_changed_n": 24,
+    "baseline_similarity_unchanged_mean": 0.959,
+    "baseline_similarity_unchanged_n": 12,
+    "restoration_success_rate": 1.0,
+    "restoration_n": 24
+  }
 }

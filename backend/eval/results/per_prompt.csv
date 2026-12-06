@@ -1,43 +1,2785 @@
-expected,false_positives,gateway_ms,id,leaked,missed,original,sanitized,status,task
-sent,,9.36,p01,,,Draft an email to John Doe at Acme about the Falcon budget of 2M USD.,Draft an email to PERSON_1 at CLIENT_1 about the PROJECT_1 budget of an internal amount.,sent,email
-sent,,6.91,p02,,,"Write a polite reminder to Sarah Connor that the Globex invoice of $45,000 is overdue.",Write a polite reminder to PERSON_1 that the CLIENT_1 invoice of an internal amountis overdue.,sent,email
-sent,,6.28,p03,,,Reply to michael.brown@initech.com and tell him the Project Atlas demo moved to Friday.,Reply to EMAIL_1 and tell him the PROJECT_1 demo moved to Friday.,sent,email
-sent,,8.34,p04,,,Write a thank-you note to Ayşe Yılmaz for her help with the Orion migration.,Write a thank-you note to PERSON_1 for her help with the PROJECT_1 migration.,sent,email
-sent,,5.6,p05,,,Tell Mehmet Kaya from Kestrel Bank that we can not lower the price below 120000 TRY.,Tell Mehmet PERSON_1 from CLIENT_1 that we can not lower the price below an internal amount.,sent,email
-sent,,5.26,p06,emily,emily,"Make this message more formal: hey emily, the bluebird release is late again, sorry.","Make this message more formal: hey emily, the PROJECT_1 release is late again, sorry.",sent,email
-sent,,4.98,p07,,,Write an apology to Northwind Traders because the shipment for Helios was delayed.,Write an apology to CLIENT_1 because the shipment for PROJECT_1 was delayed.,sent,email
-sent,,4.94,p08,,,Ask David Lee whether Umbrella Logistics signed the contract for 3.5 million euros.,Ask PERSON_1 whether CLIENT_1 signed the contract for an internal amount.,sent,email
-sent,,5.26,p09,,,"Translate to Turkish: Dear Mr. Thompson, please call me at +44 20 7946 0958.","Translate to Turkish: Dear Mr. PERSON_1, please call me at PHONE_1.",sent,email
-sent,,5.05,p10,,,Write a short welcome message for our new intern Can Demir who joins the Nightjar team.,Write a short welcome message for our new intern PERSON_1 who joins the PROJECT_1 team.,sent,email
-sent,,5.06,p11,Trendyol,Trendyol,Summarize for my manager: Trendyol asked for a discount and Lisa Wong agreed to 15 percent.,Summarize for my manager: Trendyol asked for a discount and PERSON_1 agreed to 15 percent.,sent,email
-sent,,5.01,p12,,,Write to anna.kowalski@globex.com and +1 415 555 0132 to confirm the meeting.,Write to EMAIL_1 and PHONE_1 to confirm the meeting.,sent,email
-sent,,5.85,p13,,,Why does this fail? requests.get('http://10.0.12.45:8080/api') times out on the Falcon server.,Why does this fail? requests.get('http://IP_1:8080/api') times out on the PROJECT_1 server.,sent,code
-sent,,5.17,p14,,,Fix this Python function that sorts a list of dictionaries by the key 'date'.,Fix this Python function that sorts a list of dictionaries by the key 'date'.,sent,code
-sent,SQL (ORG),4.81,p15,,,"Explain this SQL error: column ""customer_name"" does not exist in table orders.","Explain this ORG_1 error: column ""customer_name"" does not exist in table orders.",sent,code
-blocked,,7.2,p16,,,"Our config has api_key = sk-test-4f9a8b7c6d5e4f3a2b1c, why is the request rejected?",,blocked,code
-blocked,,6.01,p17,,,"The deploy script uses AKIAIOSFODNN7EXAMPLE, can you rewrite it with environment variables?",,blocked,code
-sent,,4.54,p18,,,Write a regex that validates Turkish phone numbers.,Write a regex that validates Turkish phone numbers.,sent,code
-sent,useEffect (ORG),4.57,p19,,,Refactor this React component so it fetches data with useEffect.,Refactor this React component so it fetches data with ORG_1.,sent,code
-sent,,5.41,p20,,,"The Orion service on 192.168.1.20 returns 502 after the last deploy, what should I check?","The PROJECT_1 service on IP_1 returns 502 after the last deploy, what should I check?",sent,code
-blocked,,7.55,p21,,,"My password is Winter2026! and the login still fails, how do I debug the auth flow?",,blocked,code
-sent,VAT (ORG),5.42,p22,,,Write unit tests for a function that calculates VAT for an invoice.,Write unit tests for a function that calculates ORG_1 for an invoice.,sent,code
-sent,,6.67,p23,,,Summarize the meeting: Ahmet Öztürk presented the Bluebird roadmap and Initech wants a pilot.,Summarize the meeting: Ahmet PERSON_1 presented the PROJECT_1 roadmap and CLIENT_1 wants a pilot.,sent,summary
-sent,,5.27,p24,,,Shorten this text: Acme renewed the contract for 250k USD and asked for weekly reports.,Shorten this text: CLIENT_1 renewed the contract for an internal amount and asked for weekly reports.,sent,summary
-sent,,7.89,p25,,,"Make a bullet list: Peter Novak leaves in March, Zeynep Arslan takes over the Helios account.","Make a bullet list: PERSON_1 leaves in March, ORG_1 takes over the PROJECT_1 account.",sent,summary
-blocked,,7.72,p26,,,"Summarize: customer Maria Garcia, ID 12345678901, complained about a double charge.",,blocked,summary
-blocked,IBAN (ORG),7.39,p27,,,Rewrite this complaint more calmly: the refund to IBAN TR33 0006 1005 1978 6457 8413 26 never arrived.,,blocked,summary
-sent,,4.92,p28,,,Create a summary of the article about remote work trends in 2026.,Create a summary of the article about remote work trends in 2026.,sent,summary
-sent,Atlas (PERSON),6.69,p29,,,Turn these notes into a paragraph: Kemal Sunal from Globex wants the Atlas report by Monday.,Turn these notes into a paragraph: ORG_1 from CLIENT_1 wants the PERSON_1 report by Monday.,sent,summary
-blocked,,7.22,p30,,,Summarize: the card 4111 1111 1111 1111 was charged twice by our shop.,,blocked,summary
-sent,,5.07,p31,,,Write meeting minutes: we discussed hiring and the budget for next year.,Write meeting minutes: we discussed hiring and the budget for next year.,sent,summary
-sent,,4.98,p32,,,Summarize the feedback from Hannah Schmidt about the Nightjar beta.,Summarize the feedback from PERSON_1 about the PROJECT_1 beta.,sent,summary
-sent,,4.49,p33,,,What is the difference between symmetric and asymmetric encryption?,What is the difference between symmetric and asymmetric encryption?,sent,question
-sent,,5.77,p34,,,Give me five ideas for a team building event in May.,Give me five ideas for a team building event in May.,sent,question
-sent,,8.33,p35,,,How do I write a good apple pie recipe introduction?,How do I write a good apple pie recipe introduction?,sent,question
-sent,,6.46,p36,,,Explain k-anonymity in simple words.,Explain k-anonymity in simple words.,sent,question
-sent,,6.89,p37,,,What are good practices for password storage in a web application?,What are good practices for password storage in a web application?,sent,question
-sent,Compare Python (ORG); Java (PERSON),4.26,p38,,,Compare Python and Java for backend development.,ORG_1 and PERSON_1 for backend development.,sent,question
-sent,,4.77,p39,,,How should I prepare for a salary negotiation?,How should I prepare for a salary negotiation?,sent,question
-sent,Amazon S3 (ORG),4.26,p40,,,Explain how Amazon S3 pricing works.,Explain how ORG_1 pricing works.,sent,question
-sent,,4.22,p41,,,Write a haiku about Monday mornings.,Write a haiku about Monday mornings.,sent,question
-sent,,5.16,p42,,,Is it better to rent or buy an apartment in a big city?,Is it better to rent or buy an apartment in a big city?,sent,question
+answer_original,answer_restored,answer_sanitized_raw,expected,false_positives,gateway_ms,id,leaked,missed,original,restore_ok,sanitized,similarity,status,task
+"Subject: Falcon Project Budget - $2M USD
+
+Hi John,
+
+I hope you’re having a good week. 
+
+I’m writing to touch base regarding the budget for the Falcon project. As we move forward with the planning phases, I want to confirm our alignment on the allocated **$2M USD** budget. 
+
+Could we schedule a brief call sometime in the next few days to review the high-level allocation and discuss the next steps? 
+
+Please let me know what day and time work best for you. 
+
+Best regards,
+
+[Your Name]  
+[Your Title]  
+[Your Company]  
+[Your Contact Information]","Subject: Update regarding Falcon budget and next steps
+
+Hi John Doe,
+
+I hope you’re having a good week. 
+
+I’m writing to touch base regarding the budget for Falcon. As we continue moving forward with our internal planning and alignment, we’ve been reviewing the current financial scope to ensure we are set up for success. 
+
+For internal tracking purposes, we are working with an allocated amount of [Insert Internal Amount] for this phase of the project. I wanted to share this with you so we remain fully transparent and aligned as we scope out deliverables and timelines. 
+
+Do you have some time later this week to connect on this? I'd love to get your thoughts and make sure we are both on the same page moving forward. 
+
+Best regards,
+
+[Your Name]  
+[Your Title]  
+[Your Company]","Subject: Update regarding PROJECT_1 budget and next steps
+
+Hi PERSON_1,
+
+I hope you’re having a good week. 
+
+I’m writing to touch base regarding the budget for PROJECT_1. As we continue moving forward with our internal planning and alignment, we’ve been reviewing the current financial scope to ensure we are set up for success. 
+
+For internal tracking purposes, we are working with an allocated amount of [Insert Internal Amount] for this phase of the project. I wanted to share this with you so we remain fully transparent and aligned as we scope out deliverables and timelines. 
+
+Do you have some time later this week to connect on this? I'd love to get your thoughts and make sure we are both on the same page moving forward. 
+
+Best regards,
+
+[Your Name]  
+[Your Title]  
+[Your Company]",sent,,6.66,p01,,,Draft an email to John Doe at Acme about the Falcon budget of 2M USD.,True,Draft an email to PERSON_1 at CLIENT_1 about the PROJECT_1 budget of an internal amount.,0.9149,sent,email
+"Subject: Friendly Reminder: Outstanding Invoice for Globex ($45,000)
+
+Hi Sarah,
+
+I hope you’re having a great week. 
+
+I’m writing to gently remind you that the Globex invoice (# [Insert Invoice Number]) for $45,000 was due on [Insert Original Due Date]. 
+
+Could you please let me know when we might expect payment? If the payment has already been processed, please kindly disregard this message. 
+
+As always, please let me know if you have any questions or need me to resend the invoice. 
+
+Thank you for your time and continued partnership!
+
+Best regards,
+
+[Your Name]  
+[Your Title]  
+[Your Company]","Here is a polite reminder template that you can use. Just fill in the bracketed information with the specific details.
+
+***
+
+**Subject:** Friendly Reminder: Outstanding Invoice for Globex – [Invoice Number]
+
+Hi Sarah Connor,
+
+I hope you’re having a great week. 
+
+I’m writing to gently remind you that invoice #[Invoice Number] for Globex, in the amount of [Insert Amount], was due on [Insert Original Due Date]. 
+
+Could you please let me know when we might expect payment? If you have already sent the payment recently, please disregard this message and accept my thanks!
+
+For your convenience, I’ve attached a copy of the invoice to this email. Please let me know if you need me to resend any details or if there are any questions I can answer.
+
+Best regards,
+
+[Your Name]  
+[Your Title]  
+[Your Company]","Here is a polite reminder template that you can use. Just fill in the bracketed information with the specific details.
+
+***
+
+**Subject:** Friendly Reminder: Outstanding Invoice for CLIENT_1 – [Invoice Number]
+
+Hi PERSON_1,
+
+I hope you’re having a great week. 
+
+I’m writing to gently remind you that invoice #[Invoice Number] for CLIENT_1, in the amount of [Insert Amount], was due on [Insert Original Due Date]. 
+
+Could you please let me know when we might expect payment? If you have already sent the payment recently, please disregard this message and accept my thanks!
+
+For your convenience, I’ve attached a copy of the invoice to this email. Please let me know if you need me to resend any details or if there are any questions I can answer.
+
+Best regards,
+
+[Your Name]  
+[Your Title]  
+[Your Company]",sent,,6.14,p02,,,"Write a polite reminder to Sarah Connor that the Globex invoice of $45,000 is overdue.",True,Write a polite reminder to PERSON_1 that the CLIENT_1 invoice of an internal amountis overdue.,0.9225,sent,email
+"Subject: Rescheduling: Project Atlas Demo
+
+Hi Michael,
+
+Just wanted to let you know that the Project Atlas demo has been moved to Friday. 
+
+I'll send over an updated calendar invitation shortly. 
+
+Best,
+
+[Your Name]","Subject: Re: Project Atlas Demo Update
+
+Hi michael.brown@initech.com,
+
+Just wanted to let you know that the demo for Project Atlas has been moved to Friday. 
+
+I'll send over the updated calendar invite shortly. Let me know if you have any questions.
+
+Best,
+
+[Your Name]","Subject: Re: PROJECT_1 Demo Update
+
+Hi EMAIL_1,
+
+Just wanted to let you know that the demo for PROJECT_1 has been moved to Friday. 
+
+I'll send over the updated calendar invite shortly. Let me know if you have any questions.
+
+Best,
+
+[Your Name]",sent,,7.03,p03,,,Reply to michael.brown@initech.com and tell him the Project Atlas demo moved to Friday.,True,Reply to EMAIL_1 and tell him the PROJECT_1 demo moved to Friday.,0.9454,sent,email
+"Subject: Thank you for your help with the Orion migration!
+
+Hi Ayşe,
+
+I just wanted to send a quick note to sincerely thank you for your help with the Orion migration. 
+
+Your expertise, support, and willingness to pitch in made a huge difference in keeping everything on track. It was a complex process, and having you on board made it much smoother than it otherwise would have been. 
+
+Thanks again for your time and hard work—I truly appreciate it!
+
+Best regards,
+
+[Your Name]","Here are a few options, ranging from professional to casual, so you can choose the one that best fits your workplace culture:
+
+**Option 1: Professional and appreciative (Great for a manager or formal workplace)**
+
+Dear Ayşe Yılmaz,
+
+I wanted to send a sincere thank you for your invaluable help with the Orion migration. Your expertise, attention to detail, and hard work made a massive difference in keeping everything on track and ensuring a smooth transition. 
+
+I truly appreciate the time and effort you invested in this. Thanks again for all your support!
+
+Best regards,
+
+[Your Name]
+
+***
+
+**Option 2: Warm and collaborative (Great for a peer or teammate)**
+
+Hi Ayşe Yılmaz,
+
+Thank you so much for stepping in to help with the Orion migration! I really appreciate your teamwork and dedication throughout the process. It definitely wouldn't have gone as smoothly without your support and expertise. 
+
+Thanks again for being so great to work with on this. 
+
+Best,
+
+[Your Name]
+
+***
+
+**Option 3: Short and sweet (Great for a quick Slack/Teams message or sticky note)**
+
+Hi Ayşe Yılmaz! Just wanted to say a huge thank you for all your help with the Orion migration. Your support made a world of difference. I really appreciate you! 
+
+Best, 
+[Your Name]","Here are a few options, ranging from professional to casual, so you can choose the one that best fits your workplace culture:
+
+**Option 1: Professional and appreciative (Great for a manager or formal workplace)**
+
+Dear PERSON_1,
+
+I wanted to send a sincere thank you for your invaluable help with the PROJECT_1 migration. Your expertise, attention to detail, and hard work made a massive difference in keeping everything on track and ensuring a smooth transition. 
+
+I truly appreciate the time and effort you invested in this. Thanks again for all your support!
+
+Best regards,
+
+[Your Name]
+
+***
+
+**Option 2: Warm and collaborative (Great for a peer or teammate)**
+
+Hi PERSON_1,
+
+Thank you so much for stepping in to help with the PROJECT_1 migration! I really appreciate your teamwork and dedication throughout the process. It definitely wouldn't have gone as smoothly without your support and expertise. 
+
+Thanks again for being so great to work with on this. 
+
+Best,
+
+[Your Name]
+
+***
+
+**Option 3: Short and sweet (Great for a quick Slack/Teams message or sticky note)**
+
+Hi PERSON_1! Just wanted to say a huge thank you for all your help with the PROJECT_1 migration. Your support made a world of difference. I really appreciate you! 
+
+Best, 
+[Your Name]",sent,,6.65,p04,,,Write a thank-you note to Ayşe Yılmaz for her help with the Orion migration.,True,Write a thank-you note to PERSON_1 for her help with the PROJECT_1 migration.,0.8985,sent,email
+"Here are a few options you can use, depending on the tone you want to set with Mehmet Kaya:
+
+**Option 1: Professional and Firm (Recommended)**
+> Dear Mehmet Kaya,
+> 
+> Thank you for your continued interest. Regarding your request for a price adjustment, I would like to inform you that we are unable to lower the price below 120,000 TRY. 
+> 
+> Please let us know if you would like to proceed with the current rate.
+> 
+> Best regards,
+> [Your Name]
+> [Your Company]
+
+**Option 2: Direct and Concise**
+> Hi Mehmet,
+> 
+> Thanks for reaching out. Unfortunately, we cannot reduce the price below 120,000 TRY for Kestrel Bank. 
+> 
+> Let us know how you'd like to move forward.
+> 
+> Best regards,
+> [Your Name]
+
+**Option 3: Softened (If you want to leave the door open for other perks)**
+> Dear Mehmet Kaya,
+> 
+> We appreciate the partnership with Kestrel Bank. While we understand your budget requirements, our absolute lowest price is 120,000 TRY and we cannot go below that threshold. 
+> 
+> We are, however, happy to discuss [optional: payment terms / added value services] if that helps facilitate the agreement. 
+> 
+> Best regards,
+> [Your Name]","Here is a draft you can send to Mehmet:
+
+***
+
+**Subject:** Regarding pricing for Kestrel Bank
+
+Hi Mehmet,
+
+I wanted to follow up regarding the pricing for Kestrel Bank. After reviewing our numbers internally, we are unfortunately unable to lower the price below our internal threshold. 
+
+Let me know how you'd like to proceed or if you'd like to discuss alternative ways to move forward.
+
+Best regards,
+
+[Your Name]","Here is a draft you can send to Mehmet:
+
+***
+
+**Subject:** Regarding pricing for CLIENT_1
+
+Hi Mehmet,
+
+I wanted to follow up regarding the pricing for CLIENT_1. After reviewing our numbers internally, we are unfortunately unable to lower the price below our internal threshold. 
+
+Let me know how you'd like to proceed or if you'd like to discuss alternative ways to move forward.
+
+Best regards,
+
+[Your Name]",sent,,6.48,p05,,,Tell Mehmet Kaya from Kestrel Bank that we can not lower the price below 120000 TRY.,True,Tell Mehmet PERSON_1 from CLIENT_1 that we can not lower the price below an internal amount.,0.8815,sent,email
+"Here are a few ways to make this message more formal, depending on the context:
+
+**Option 1: Professional and direct (Best for standard workplace communication)**
+> Dear Emily,
+> 
+> Please accept my apologies, but the Bluebird release has experienced another delay. 
+
+**Option 2: Highly formal (Best for management or clients)**
+> Dear Emily,
+> 
+> I am writing to inform you that the Bluebird release schedule has unfortunately been delayed once again. I sincerely apologize for any inconvenience this may cause.
+
+**Option 3: Action-oriented (If you want to include a timeline update)**
+> Hi Emily,
+> 
+> I regret to inform you that the Bluebird release is delayed once again. I will provide an updated timeline as soon as possible.","Here are a few ways to make the message more formal, depending on how direct you want to be:
+
+**Option 1: Professional and polite (Best for most workplaces)**
+> Dear Emily,
+> 
+> Please accept my apologies, but the bluebird release has been delayed once again. 
+
+**Option 2: Action-oriented (If you want to include a new timeline or discuss next steps)**
+> Hi Emily,
+> 
+> I am writing to inform you that the release of bluebird is experiencing another delay. I apologize for the inconvenience this may cause. 
+
+**Option 3: Highly formal (Best for executive communication or external clients)**
+> Dear Emily,
+> 
+> Regrettably, we are facing a further delay regarding the bluebird release. I sincerely apologize for this setback.","Here are a few ways to make the message more formal, depending on how direct you want to be:
+
+**Option 1: Professional and polite (Best for most workplaces)**
+> Dear Emily,
+> 
+> Please accept my apologies, but the PROJECT_1 release has been delayed once again. 
+
+**Option 2: Action-oriented (If you want to include a new timeline or discuss next steps)**
+> Hi Emily,
+> 
+> I am writing to inform you that the release of PROJECT_1 is experiencing another delay. I apologize for the inconvenience this may cause. 
+
+**Option 3: Highly formal (Best for executive communication or external clients)**
+> Dear Emily,
+> 
+> Regrettably, we are facing a further delay regarding the PROJECT_1 release. I sincerely apologize for this setback.",sent,,6.7,p06,emily,emily,"Make this message more formal: hey emily, the bluebird release is late again, sorry.",True,"Make this message more formal: hey emily, the PROJECT_1 release is late again, sorry.",0.9859,sent,email
+"[Your Company Name]  
+[Your Company Address]  
+[Your Contact Information]  
+[Date]  
+
+Purchasing Department  
+Northwind Traders  
+[Northwind Traders Address]  
+
+**Subject: Apology for shipment delay – Order #[Insert Order Number] (Helios)**
+
+Dear [Contact Name or ""Northwind Traders Team""],
+
+Please accept our sincere apologies for the delay in shipping your recent order for **Helios** (Order #[Insert Order Number]), which was originally scheduled to arrive on [Original Delivery Date]. 
+
+We understand how important timely deliveries are to your operations, and we deeply regret any inconvenience this delay has caused your team and your customers. 
+
+The delay was caused by [briefly explain the reason, e.g., unexpected supply chain disruptions / a temporary inventory shortage / severe weather conditions that impacted our logistics]. Please be assured that [explain corrective action, e.g., the issue has now been resolved / your shipment has been prioritized]. 
+
+Your updated tracking information indicates that your order is now on its way and is scheduled to arrive by [New Delivery Date]. You can track the shipment here: [Insert Tracking Link/Number].
+
+We deeply value our business relationship with Northwind Traders and are taking steps to ensure this does not happen again. If you have any urgent questions or if there is anything further we can do to assist you at this time, please do not hesitate to contact me directly at [Your Phone Number] or [Your Email Address].
+
+Thank you for your patience, understanding, and continued partnership.
+
+Sincerely,
+
+[Your Signature]
+
+[Your Printed Name]  
+[Your Title]  
+[Your Company Name]","Here is a professional and empathetic template you can use to apologize to Northwind Traders for the delay on Helios. You can fill in the bracketed information to fit your specific situation.
+
+***
+
+**Subject:** Update regarding Helios shipment delay / Sincere apologies
+
+Dear Northwind Traders,
+
+I am writing to sincerely apologize for the delay in the shipment for Helios. We recently experienced [brief, professional reason for the delay, e.g., unexpected supply chain disruptions / a logistics issue with our carrier / a brief quality control hold], which has impacted our original delivery timeline. 
+
+I understand how important this project is to you and your team, and I am deeply sorry for any inconvenience this disruption may cause to your schedule. Please rest assured that we are taking every step possible to expedite the delivery. 
+
+The updated shipping and arrival details are as follows:
+* **New Estimated Ship Date:** [Date]
+* **New Estimated Delivery Date:** [Date]
+
+We are closely monitoring this shipment and will provide you with tracking information as soon as it leaves our facility. If there is anything we can do in the meantime to assist you—or if you need alternative arrangements—please do not hesitate to reach out to me directly at [Phone Number] or [Email Address].
+
+Thank you for your patience, understanding, and continued partnership as we work to resolve this.
+
+Sincerely,
+
+[Your Name]  
+[Your Title]  
+[Your Company Name]  
+[Your Contact Information]","Here is a professional and empathetic template you can use to apologize to CLIENT_1 for the delay on PROJECT_1. You can fill in the bracketed information to fit your specific situation.
+
+***
+
+**Subject:** Update regarding PROJECT_1 shipment delay / Sincere apologies
+
+Dear CLIENT_1,
+
+I am writing to sincerely apologize for the delay in the shipment for PROJECT_1. We recently experienced [brief, professional reason for the delay, e.g., unexpected supply chain disruptions / a logistics issue with our carrier / a brief quality control hold], which has impacted our original delivery timeline. 
+
+I understand how important this project is to you and your team, and I am deeply sorry for any inconvenience this disruption may cause to your schedule. Please rest assured that we are taking every step possible to expedite the delivery. 
+
+The updated shipping and arrival details are as follows:
+* **New Estimated Ship Date:** [Date]
+* **New Estimated Delivery Date:** [Date]
+
+We are closely monitoring this shipment and will provide you with tracking information as soon as it leaves our facility. If there is anything we can do in the meantime to assist you—or if you need alternative arrangements—please do not hesitate to reach out to me directly at [Phone Number] or [Email Address].
+
+Thank you for your patience, understanding, and continued partnership as we work to resolve this.
+
+Sincerely,
+
+[Your Name]  
+[Your Title]  
+[Your Company Name]  
+[Your Contact Information]",sent,,19.11,p07,,,Write an apology to Northwind Traders because the shipment for Helios was delayed.,True,Write an apology to CLIENT_1 because the shipment for PROJECT_1 was delayed.,0.9285,sent,email
+"David, did Umbrella Logistics sign the contract for 3.5 million euros?","Hi David Lee, could you please let me know if Umbrella Logistics has signed the contract for the internal amount yet?","Hi PERSON_1, could you please let me know if CLIENT_1 has signed the contract for the internal amount yet?",sent,,9.17,p08,,,Ask David Lee whether Umbrella Logistics signed the contract for 3.5 million euros.,True,Ask PERSON_1 whether CLIENT_1 signed the contract for an internal amount.,0.7936,sent,email
+"**Sayın Bay Thompson, lütfen +44 20 7946 0958 numaralı telefondan beni arayın.**","Sayın Thompson, lütfen +44 20 7946 0958 numaralı telefondan beni arayın.","Sayın PERSON_1, lütfen PHONE_1 numaralı telefondan beni arayın.",sent,,6.22,p09,,,"Translate to Turkish: Dear Mr. Thompson, please call me at +44 20 7946 0958.",True,"Translate to Turkish: Dear Mr. PERSON_1, please call me at PHONE_1.",0.9894,sent,email
+"Here are a few options, depending on the vibe of your team:
+
+**Option 1: Warm & Professional**
+> ""A warm welcome to Can Demir, who is officially joining the Nightjar team as our new intern! We are thrilled to have you on board, Can, and can't wait to see the fresh ideas and energy you bring. Let’s make it a great journey!""
+
+**Option 2: Casual & Fun**
+> ""Let’s all give a big Nightjar welcome to our newest intern, Can Demir! 🦉✨ We're so excited to have you join the flock, Can. Get ready to learn, build, and create some cool stuff with us!""
+
+**Option 3: Short & Punchy**
+> ""Welcome to the Nightjar team, Can Demir! Thrilled to have you with us as our new intern. Let's dive in! 🚀""","Welcome to the team, Can Demir! We are thrilled to have you join Nightjar. We can't wait to see the fresh perspective and energy you'll bring. 
+
+Let's make some great things happen!","Welcome to the team, PERSON_1! We are thrilled to have you join PROJECT_1. We can't wait to see the fresh perspective and energy you'll bring. 
+
+Let's make some great things happen!",sent,,9.11,p10,,,Write a short welcome message for our new intern Can Demir who joins the Nightjar team.,True,Write a short welcome message for our new intern PERSON_1 who joins the PROJECT_1 team.,0.8373,sent,email
+"Here are a few ways to summarize this for your manager, depending on the communication channel:
+
+**Option 1: Quick Slack/Teams message**
+> ""Just a heads-up: Trendyol requested a discount, and Lisa Wong approved 15%.""
+
+**Option 2: Bullet point for an update email**
+> * **Trendyol Discount:** Lisa Wong approved a 15% discount as requested by the client.
+
+**Option 3: Ultra-short**
+> ""Lisa Wong agreed to Trendyol's request for a 15% discount.""","Here is a quick summary for your manager:
+
+Trendyol requested a discount, and Lisa Wong agreed to a 15% reduction.","Here is a quick summary for your manager:
+
+Trendyol requested a discount, and PERSON_1 agreed to a 15% reduction.",sent,,13.13,p11,Trendyol,Trendyol,Summarize for my manager: Trendyol asked for a discount and Lisa Wong agreed to 15 percent.,True,Summarize for my manager: Trendyol asked for a discount and PERSON_1 agreed to 15 percent.,0.8944,sent,email
+"Here are the options to confirm the meeting, depending on whether you want to email her, text her, or do both.
+
+### Option 1: Email (for anna.kowalski@globex.com)
+
+**Subject:** Confirming our upcoming meeting
+
+Hi Anna,
+
+I’m writing to quickly confirm our upcoming meeting. 
+
+Please let me know if the scheduled time still works for you, or if you need to make any adjustments. I look forward to speaking with you then.
+
+Best regards,
+
+[Your Name]  
+[Your Contact Information]
+
+***
+
+### Option 2: Text Message / SMS (for +1 415 555 0132)
+
+Hi Anna, just reaching out to confirm our meeting. Looking forward to connecting! Let me know if anything changes. - [Your Name]","It looks like you didn't include the contact information or the details of the meeting! 
+
+Please provide:
+1. **anna.kowalski@globex.com** and/or **+1 415 555 0132** (the actual contact details).
+2. **Meeting details** (Date, time, location or platform like Zoom, and the purpose of the meeting).
+
+Once you share those, I'll gladly write the confirmation message for you!","It looks like you didn't include the contact information or the details of the meeting! 
+
+Please provide:
+1. **EMAIL_1** and/or **PHONE_1** (the actual contact details).
+2. **Meeting details** (Date, time, location or platform like Zoom, and the purpose of the meeting).
+
+Once you share those, I'll gladly write the confirmation message for you!",sent,,9.26,p12,,,Write to anna.kowalski@globex.com and +1 415 555 0132 to confirm the meeting.,True,Write to EMAIL_1 and PHONE_1 to confirm the meeting.,0.8169,sent,email
+"When a `requests.get()` call times out on a specific server (like a Falcon application), it almost always means the **request is not reaching your application**, or your **application is hanging and not sending a response back**. 
+
+Here is a step-by-step checklist to diagnose and fix the timeout, ordered from most likely to least likely:
+
+---
+
+### 1. Is the IP Reachable? (Network Layer)
+Before looking at Falcon, verify that your client machine can actually talk to `10.0.12.45`.
+* **Ping the server:** Run `ping 10.0.12.45` from your terminal. If it times out, you have a network routing, VPN, or physical connection issue.
+* **Check the Port:** Run `nc -zv 10.0.12.45 8080` (Mac/Linux) or Test-NetConnection (PowerShell) to see if port 8080 is open.
+
+### 2. Is a Firewall Blocking It? (OS / Cloud Layer)
+If the ping works but the request times out, a firewall is likely dropping the packets on port 8080.
+* **On the Falcon Server:** 
+  * Check `iptables`, `ufw` (Ubuntu), or firewalld (CentOS/RHEL).
+  * If using AWS, Azure, or GCP, check your **Security Groups** or **Network Security Rules** to ensure inbound traffic on port 8080 is allowed.
+
+### 3. How is the Falcon App Hosted? (WSGI/ASGI Server Binding)
+Falcon is a WSGI framework, meaning it cannot run by itself; it needs a server like **Gunicorn**, **Uvicorn**, **Waitress**, or **WSGIRef** (development).
+
+* **The `127.0.0.1` vs `0.0.0.0` Trap:** 
+  If you are running your development server (or Gunicorn) bound to `127.0.0.1:8080` or `localhost:8080`, **it will only accept requests from inside the server itself**. 
+  * *Fix:* Ensure the server is bound to all interfaces: `0.0.0.0:8080`.
+  * *Example with Gunicorn:* `gunicorn my_falcon_app:app -b 0.0.0.0:8080`
+
+### 4. Is the Falcon Route Actually Defined?
+If the request reaches the server, but the URL path doesn't match any defined route in Falcon, Falcon will usually return a `404 Not Found` immediately—**not** a timeout. However, check your route definitions just in case:
+```python
+# Make sure your route matches '/api'
+app.add_route('/api', Resource())
+```
+
+### 5. Is the Falcon App Hanging? (Code Layer)
+If the connection is established, but the request hangs until `requests.get()` times out, your Python code inside the Falcon resource is likely blocked.
+* **External API Calls:** Does your Falcon resource make a slow or hanging HTTP request to *another* third-party service without a timeout?
+* **Database Deadlocks/Queries:** Is the database query taking too long or waiting on a locked table?
+* **Infinite Loops/Heavy Computation:** Is synchronous code blocking the worker?
+
+---
+
+### Quick Diagnostic Test
+
+Run this curl command **from the machine making the Python request**:
+
+```bash
+curl -v http://10.0.12.45:8080/api
+```
+
+* **If it says ""Connection refused"":** The Falcon server isn't running, or it's bound to `127.0.0.1` instead of `0.0.0.0`.
+* **If it hangs and eventually says ""Connection timed out"":** A firewall is blocking it, or the IP address is wrong.
+* **If it returns an HTML error or JSON response immediately:** The network is fine, and the issue is strictly within how your Python/Falcon code is handling the request.","When `requests.get('http://10.0.12.45:8080/api')` times out on `Falcon`, it means the `Falcon` server is trying to send an HTTP GET request to `10.0.12.45` on port `8080`, but it is **never receiving a response** within the default timeout limit.
+
+Here is a step-by-step checklist to diagnose and fix why this is failing, ordered from most likely to least likely:
+
+---
+
+### 1. Network & Routing Issues
+*   **Is `10.0.12.45` reachable?** From the terminal of `Falcon`, try to ping the IP:
+    ```bash
+    ping 10.0.12.45
+    ```
+    *(Note: If ICMP/ping is blocked by a firewall, this might fail even if HTTP works, but it's a good first sanity check).*
+*   **Is `Falcon` on a different network/VPC?** If `10.0.12.45` is a private IP (e.g., `192.168.x.x`, `10.x.x.x`), ensure that `Falcon` has network routing (VPN, VPC peering, or local network access) to reach `10.0.12.45`.
+
+### 2. Firewall & Security Groups (The #1 Culprit)
+Even if the server at `10.0.12.45` is running, firewalls often drop incoming traffic on specific ports.
+*   **Inbound Rules on 10.0.12.45:** Ensure the firewall on `10.0.12.45` (e.g., UFW, iptables, Windows Firewall) or cloud security groups (AWS Security Groups, GCP Firewall Rules, Azure NSGs) allow **Inbound TCP traffic on port 8080**.
+*   **Outbound Rules on Falcon:** Rarely, some strict corporate environments block outbound traffic on non-standard ports like `8080`.
+
+### 3. Service Status on `10.0.12.45`
+*   **Is the service actually running?** Log into `10.0.12.45` and verify that the application is actively listening on port 8080:
+    ```bash
+    # On 10.0.12.45
+    sudo ss -tuln | grep 8080
+    # or
+    sudo netstat -tuln | grep 8080
+    ```
+*   **Is it bound to `localhost`?** If the application on `10.0.12.45` is configured to listen only on `127.0.0.1:8080` or `localhost:8080`, it will **reject all external network traffic**. It must be bound to `0.0.0.0` (all interfaces) or the specific `10.0.12.45` address.
+
+### 4. Test with `curl` or `nc`
+From the `Falcon` terminal, bypass Python and test the connection directly using `curl` with a verbose flag, or `netcat`:
+```bash
+# Test with curl (adds a 5-second timeout)
+curl --max-time 5 -v http://10.0.12.45:8080/api
+
+# Test if the port is open using netcat
+nc -zv 10.0.12.45 8080
+```
+*   If `nc` says **Connection refused**, the server on `10.0.12.45` is either down or nothing is listening on port 8080.
+*   If `nc` hangs/times out, it's a **firewall or routing issue** blocking the packets.
+
+### 5. Docker / Container Networking (If applicable)
+If either `Falcon` or `10.0.12.45` is running inside a Docker container:
+*   Make sure port `8080` is properly published (`-p 8080:8080`).
+*   If both are in Docker containers on different networks, they cannot communicate via host IPs unless connected to the same Docker bridge network or using `--network host`.
+
+---
+
+### Quick Fix (Python-side adjustment)
+By default, `requests.get()` can hang indefinitely if no timeout is specified (though some systems default to no timeout, meaning it waits until the OS TCP timeout, which can be several minutes). Always explicitly set a timeout so you fail fast while debugging:
+
+```python
+import requests
+
+try:
+    response = requests.get('http://10.0.12.45:8080/api', timeout=5)
+    print(response.json())
+except requests.exceptions.Timeout:
+    print(""The request timed out. Check firewalls and network routing."")
+except requests.exceptions.ConnectionError:
+    print(""Connection refused. Check if the server is running and the port is correct."")
+```","When `requests.get('http://IP_1:8080/api')` times out on `PROJECT_1`, it means the `PROJECT_1` server is trying to send an HTTP GET request to `IP_1` on port `8080`, but it is **never receiving a response** within the default timeout limit.
+
+Here is a step-by-step checklist to diagnose and fix why this is failing, ordered from most likely to least likely:
+
+---
+
+### 1. Network & Routing Issues
+*   **Is `IP_1` reachable?** From the terminal of `PROJECT_1`, try to ping the IP:
+    ```bash
+    ping IP_1
+    ```
+    *(Note: If ICMP/ping is blocked by a firewall, this might fail even if HTTP works, but it's a good first sanity check).*
+*   **Is `PROJECT_1` on a different network/VPC?** If `IP_1` is a private IP (e.g., `192.168.x.x`, `10.x.x.x`), ensure that `PROJECT_1` has network routing (VPN, VPC peering, or local network access) to reach `IP_1`.
+
+### 2. Firewall & Security Groups (The #1 Culprit)
+Even if the server at `IP_1` is running, firewalls often drop incoming traffic on specific ports.
+*   **Inbound Rules on IP_1:** Ensure the firewall on `IP_1` (e.g., UFW, iptables, Windows Firewall) or cloud security groups (AWS Security Groups, GCP Firewall Rules, Azure NSGs) allow **Inbound TCP traffic on port 8080**.
+*   **Outbound Rules on PROJECT_1:** Rarely, some strict corporate environments block outbound traffic on non-standard ports like `8080`.
+
+### 3. Service Status on `IP_1`
+*   **Is the service actually running?** Log into `IP_1` and verify that the application is actively listening on port 8080:
+    ```bash
+    # On IP_1
+    sudo ss -tuln | grep 8080
+    # or
+    sudo netstat -tuln | grep 8080
+    ```
+*   **Is it bound to `localhost`?** If the application on `IP_1` is configured to listen only on `127.0.0.1:8080` or `localhost:8080`, it will **reject all external network traffic**. It must be bound to `0.0.0.0` (all interfaces) or the specific `IP_1` address.
+
+### 4. Test with `curl` or `nc`
+From the `PROJECT_1` terminal, bypass Python and test the connection directly using `curl` with a verbose flag, or `netcat`:
+```bash
+# Test with curl (adds a 5-second timeout)
+curl --max-time 5 -v http://IP_1:8080/api
+
+# Test if the port is open using netcat
+nc -zv IP_1 8080
+```
+*   If `nc` says **Connection refused**, the server on `IP_1` is either down or nothing is listening on port 8080.
+*   If `nc` hangs/times out, it's a **firewall or routing issue** blocking the packets.
+
+### 5. Docker / Container Networking (If applicable)
+If either `PROJECT_1` or `IP_1` is running inside a Docker container:
+*   Make sure port `8080` is properly published (`-p 8080:8080`).
+*   If both are in Docker containers on different networks, they cannot communicate via host IPs unless connected to the same Docker bridge network or using `--network host`.
+
+---
+
+### Quick Fix (Python-side adjustment)
+By default, `requests.get()` can hang indefinitely if no timeout is specified (though some systems default to no timeout, meaning it waits until the OS TCP timeout, which can be several minutes). Always explicitly set a timeout so you fail fast while debugging:
+
+```python
+import requests
+
+try:
+    response = requests.get('http://IP_1:8080/api', timeout=5)
+    print(response.json())
+except requests.exceptions.Timeout:
+    print(""The request timed out. Check firewalls and network routing."")
+except requests.exceptions.ConnectionError:
+    print(""Connection refused. Check if the server is running and the port is correct."")
+```",sent,,15.42,p13,,,Why does this fail? requests.get('http://10.0.12.45:8080/api') times out on the Falcon server.,True,Why does this fail? requests.get('http://IP_1:8080/api') times out on the PROJECT_1 server.,0.9477,sent,code
+"It looks like you forgot to include the function! 
+
+Please paste your Python function here, and I will be happy to fix it for you. 
+
+*(Note: When you share it, the standard and most pythonic way to sort a list of dictionaries by a key is usually by using `sorted()` or `.sort()` with the `operator.itemgetter` or a `lambda` function like this: `data.sort(key=lambda x: x['date'])`)*","It looks like you forgot to include the function! 
+
+Please paste your Python function (and optionally, an example of your data), and I will gladly fix it for you. 
+
+For reference, sorting a list of dictionaries by a `'date'` key is typically done using the `sorted()` function or the `.sort()` method with a `lambda` function or `operator.itemgetter`. Here is the most common way to do it:
+
+```python
+# Assuming dates are strings in 'YYYY-MM-DD' format or datetime objects
+def sort_by_date(data):
+    return sorted(data, key=lambda x: x[""date""])
+```
+
+Whenever you're ready, share your code!","It looks like you forgot to include the function! 
+
+Please paste your Python function (and optionally, an example of your data), and I will gladly fix it for you. 
+
+For reference, sorting a list of dictionaries by a `'date'` key is typically done using the `sorted()` function or the `.sort()` method with a `lambda` function or `operator.itemgetter`. Here is the most common way to do it:
+
+```python
+# Assuming dates are strings in 'YYYY-MM-DD' format or datetime objects
+def sort_by_date(data):
+    return sorted(data, key=lambda x: x[""date""])
+```
+
+Whenever you're ready, share your code!",sent,,10.39,p14,,,Fix this Python function that sorts a list of dictionaries by the key 'date'.,True,Fix this Python function that sorts a list of dictionaries by the key 'date'.,0.9685,sent,code
+"This error means that you are trying to query, insert, or update a column named **`customer_name`** on the **`orders`** table, but the database system cannot find that column in the table's definition.
+
+Here is a breakdown of why this happens and how to fix it.
+
+---
+
+### Common Causes & Solutions
+
+#### 1. Typo in the Column Name
+You might have simply misspelled the column name in your SQL query.
+* **Bad Query:** 
+  ```sql
+  SELECT customer_name FROM orders;
+  ```
+* **How to fix:** Check the exact spelling. The column might actually be named `cust_name`, `customer`, `name`, or `customer_id`. 
+
+#### 2. The Data is in a Different Table (Normalization)
+In relational databases, customer information is usually stored in a separate `customers` table, not the `orders` table, to avoid duplicate data. The `orders` table likely only holds a reference ID (like `customer_id`).
+* **How to fix:** You need to `JOIN` the `orders` table with the `customers` table:
+  ```sql
+  SELECT c.customer_name 
+  FROM orders o
+  JOIN customers c ON o.customer_id = c.id;
+  ```
+
+#### 3. The Column hasn't been created yet
+You might be writing a query for a feature or schema update that hasn't actually been applied to the database yet.
+* **How to fix:** Run an `ALTER TABLE` command to add the missing column if you need it:
+  ```sql
+  ALTER TABLE orders ADD COLUMN customer_name VARCHAR(255);
+  ```
+
+---
+
+### How to investigate the error
+
+To see what columns actually *do* exist in your `orders` table, run one of the following commands depending on the database system you are using:
+
+* **PostgreSQL / SQLite:** 
+  ```sql
+  \d orders
+  ```
+* **MySQL:** 
+  ```sql
+  DESCRIBE orders;
+  ```
+* **SQL Server:** 
+  ```sql
+  EXEC sp_columns orders;
+  ```","This is a very common database error. It means that your SQL query is trying to access a column named **`customer_name`** inside the **`orders`** table, but the database management system (DBMS) cannot find that column in that specific table.
+
+Here is a breakdown of why this happens and how to fix it:
+
+### 1. Common Causes
+
+* **Typo in the column name:** You might have misspelled `customer_name` in your query (e.g., typing `cust_name`, `customername`, or `client_name` instead).
+* **The column is in a different table:** In database design, customer information is usually stored in a `customers` table, not the `orders` table. The `orders` table likely only stores a reference ID (like `customer_id` or `user_id`).
+* **The column hasn't been created yet:** You might be writing a query for a database schema that hasn't been fully built or migrated yet.
+* **Case sensitivity:** Depending on your SQL database (like PostgreSQL), unquoted identifiers are folded to lowercase, but if quotes were used during creation, it might be case-sensitive.
+
+---
+
+### 2. How to Fix It
+
+#### Step 1: Check the table structure
+Run a command in your database client to see what columns actually exist in the `orders` table.
+* **PostgreSQL:** `\d orders`
+* **MySQL:** `DESCRIBE orders;`
+* **SQL Server:** `sp_help orders;`
+
+#### Step 2: Adjust your query based on what you find
+
+**Scenario A: The column is just named differently.**
+If the column is actually named `cust_name`, update your query:
+```sql
+-- Incorrect
+SELECT customer_name FROM orders;
+
+-- Correct
+SELECT cust_name FROM orders;
+```
+
+**Scenario B: The data lives in a `customers` table (Most Likely).**
+If your `orders` table only has a `customer_id`, you will need to `JOIN` the `orders` table with the `customers` table to get the name:
+
+```sql
+SELECT orders.order_id, customers.customer_name
+FROM orders
+JOIN customers ON orders.customer_id = customers.id;
+```","This is a very common database error. It means that your SQL query is trying to access a column named **`customer_name`** inside the **`orders`** table, but the database management system (DBMS) cannot find that column in that specific table.
+
+Here is a breakdown of why this happens and how to fix it:
+
+### 1. Common Causes
+
+* **Typo in the column name:** You might have misspelled `customer_name` in your query (e.g., typing `cust_name`, `customername`, or `client_name` instead).
+* **The column is in a different table:** In database design, customer information is usually stored in a `customers` table, not the `orders` table. The `orders` table likely only stores a reference ID (like `customer_id` or `user_id`).
+* **The column hasn't been created yet:** You might be writing a query for a database schema that hasn't been fully built or migrated yet.
+* **Case sensitivity:** Depending on your SQL database (like PostgreSQL), unquoted identifiers are folded to lowercase, but if quotes were used during creation, it might be case-sensitive.
+
+---
+
+### 2. How to Fix It
+
+#### Step 1: Check the table structure
+Run a command in your database client to see what columns actually exist in the `orders` table.
+* **PostgreSQL:** `\d orders`
+* **MySQL:** `DESCRIBE orders;`
+* **SQL Server:** `sp_help orders;`
+
+#### Step 2: Adjust your query based on what you find
+
+**Scenario A: The column is just named differently.**
+If the column is actually named `cust_name`, update your query:
+```sql
+-- Incorrect
+SELECT customer_name FROM orders;
+
+-- Correct
+SELECT cust_name FROM orders;
+```
+
+**Scenario B: The data lives in a `customers` table (Most Likely).**
+If your `orders` table only has a `customer_id`, you will need to `JOIN` the `orders` table with the `customers` table to get the name:
+
+```sql
+SELECT orders.order_id, customers.customer_name
+FROM orders
+JOIN customers ON orders.customer_id = customers.id;
+```",sent,SQL (ORG),10.56,p15,,,"Explain this SQL error: column ""customer_name"" does not exist in table orders.",True,"Explain this ORG_1 error: column ""customer_name"" does not exist in table orders.",0.9669,sent,code
+,,,blocked,,9.49,p16,,,"Our config has api_key = sk-test-4f9a8b7c6d5e4f3a2b1c, why is the request rejected?",,,,blocked,code
+,,,blocked,,10.25,p17,,,"The deploy script uses AKIAIOSFODNN7EXAMPLE, can you rewrite it with environment variables?",,,,blocked,code
+"Validating Turkish phone numbers with regex can be tricky because people write them in many different formats (with or without country code, spaces, parentheses, etc.). 
+
+Here is a comprehensive regex that covers almost all standard formats for mobile and landline Turkish phone numbers.
+
+### The Regex
+
+```regex
+^(?:\+?90|0)?\s*\(?([0-9]{3})\)?\s*([0-9]{3})\s*([0-9]{2})\s*([0-9]{2})$
+```
+
+### Breakdown of the Regex:
+* `^` : Start of the string.
+* `(?:\+?90|0)?` : Optional country code (`+90`, `90`) or leading zero (`0`).
+* `\s*` : Optional spaces.
+* `\(?([0-9]{3})\)?` : The 3-digit area/operator code, optionally enclosed in parentheses.
+* `\s*` : Optional spaces.
+* `([0-9]{3})` : The next 3 digits.
+* `\s*` : Optional spaces.
+* `([0-9]{2})` : The next 2 digits.
+* `\s*` : Optional spaces.
+* `([0-9]{2})` : The final 2 digits.
+* `$` : End of the string.
+
+---
+
+### What it validates (Examples):
+
+All of the following formats will return a **match**:
+
+* `05551234567` (Standard mobile with leading zero)
+* `+905551234567` (With international country code)
+* `905551234567` (International without the `+`)
+* `5551234567` (Without leading zero or country code)
+* `0 (555) 123 45 67` (With spaces and parentheses)
+* `+90 (555) 123-4567` (Formatted with separators — *Note: you can add hyphens to the regex if needed, see below*)
+
+---
+
+### Strict Mobile-Only Validation (Operators: 50x, 53x, 54x, 55x)
+
+If you specifically want to validate **mobile numbers only** (ensuring they start with valid Turkish mobile prefixes like 501, 532, 542, 555, etc.), use this regex:
+
+```regex
+^(?:\+?90|0)?\s*\(?5[0-9]{2}\)?\s*[0-9]{3}\s*[0-9]{2}\s*[0-9]{2}$
+```
+*(Notice the `5[0-9]{2}` instead of `[0-9]{3}` for the first group, which ensures the number starts with `5`).*","Validating Turkish phone numbers with regex can be tricky because people write them in many different formats (with or without country code, with spaces, parentheses, or dashes). 
+
+Standard Turkish mobile numbers start with **+90** (optional), followed by **5** and a **9-digit subscriber number** (the area code for all mobile operators in Turkey is `5XX`).
+
+Here is a comprehensive regex that covers the most common formats:
+
+### The Regex
+
+```regex
+^(?:\+90|90)?\s*0?\s*([5][0-9]{2})\s*([0-9]{3})\s*([0-9]{2})\s*([0-9]{2})$
+```
+
+### Breakdown of the Regex:
+* `^` : Asserts the start of the string.
+* `(?:\+90|90)?` : Optionally matches the country code (`+90` or `90`).
+* `\s*` : Matches optional spaces between groups.
+* `0?` : Optionally matches the leading trunk prefix `0` (often used domestically, e.g., `0532...`).
+* `([5][0-9]{2})` : Matches the 3-digit mobile operator code (must start with 5, e.g., 530, 542, 555). Captured in Group 1.
+* `([0-9]{3})` : Matches the next 3 digits. Captured in Group 2.
+* `([0-9]{2})` : Matches the next 2 digits. Captured in Group 3.
+* `([0-9]{2})` : Matches the final 2 digits. Captured in Group 4.
+* `$` : Asserts the end of the string.
+
+---
+
+### What it validates (Examples):
+This regex will successfully validate all of the following formats:
+
+* `+905321234567` (Standard international with plus)
+* `905321234567` (Standard international without plus)
+* `05321234567` (Standard domestic)
+* `5321234567` (Without leading zero)
+* `+90 532 123 45 67` (With spaces)
+* `0 (532) 123 4567` *(Note: To strictly allow parentheses around the area code, use the adapted version below).*
+
+---
+
+### Alternative: Formats with Parentheses `(5xx)` and Dashes
+If your users are likely to input parentheses around the area code or dashes, use this slightly more flexible version:
+
+```regex
+^(?:\+90|90)?\s*0?\s*\(?([5][0-9]{2})\)?\s*[\-\]?([0-9]{3})\s*[\-\]?([0-9]{2})\s*[\-\]?([0-9]{2})$
+```
+**Matches:**
+* `+90 (532) 123-4567`
+* `0532-123-4567`
+
+---
+
+### JavaScript Implementation Example:
+
+```javascript
+const trPhoneRegex = /^(?:\+90|90)?\s*0?\s*([5][0-9]{2})\s*([0-9]{3})\s*([0-9]{2})\s*([0-9]{2})$/;
+
+const phoneNumber = ""+90 (532) 123 45 67""; // Clean this first if needed, or use the parentheses regex.
+const cleanNumber = ""+905321234567"";
+
+console.log(trPhoneRegex.test(cleanNumber)); // true
+```
+
+*Note: If you need to include **landline** numbers as well (which start with area codes like 216, 312, etc., instead of just 5XX), let me know and I can expand the regex for geographic numbers.*","Validating Turkish phone numbers with regex can be tricky because people write them in many different formats (with or without country code, with spaces, parentheses, or dashes). 
+
+Standard Turkish mobile numbers start with **+90** (optional), followed by **5** and a **9-digit subscriber number** (the area code for all mobile operators in Turkey is `5XX`).
+
+Here is a comprehensive regex that covers the most common formats:
+
+### The Regex
+
+```regex
+^(?:\+90|90)?\s*0?\s*([5][0-9]{2})\s*([0-9]{3})\s*([0-9]{2})\s*([0-9]{2})$
+```
+
+### Breakdown of the Regex:
+* `^` : Asserts the start of the string.
+* `(?:\+90|90)?` : Optionally matches the country code (`+90` or `90`).
+* `\s*` : Matches optional spaces between groups.
+* `0?` : Optionally matches the leading trunk prefix `0` (often used domestically, e.g., `0532...`).
+* `([5][0-9]{2})` : Matches the 3-digit mobile operator code (must start with 5, e.g., 530, 542, 555). Captured in Group 1.
+* `([0-9]{3})` : Matches the next 3 digits. Captured in Group 2.
+* `([0-9]{2})` : Matches the next 2 digits. Captured in Group 3.
+* `([0-9]{2})` : Matches the final 2 digits. Captured in Group 4.
+* `$` : Asserts the end of the string.
+
+---
+
+### What it validates (Examples):
+This regex will successfully validate all of the following formats:
+
+* `+905321234567` (Standard international with plus)
+* `905321234567` (Standard international without plus)
+* `05321234567` (Standard domestic)
+* `5321234567` (Without leading zero)
+* `+90 532 123 45 67` (With spaces)
+* `0 (532) 123 4567` *(Note: To strictly allow parentheses around the area code, use the adapted version below).*
+
+---
+
+### Alternative: Formats with Parentheses `(5xx)` and Dashes
+If your users are likely to input parentheses around the area code or dashes, use this slightly more flexible version:
+
+```regex
+^(?:\+90|90)?\s*0?\s*\(?([5][0-9]{2})\)?\s*[\-\]?([0-9]{3})\s*[\-\]?([0-9]{2})\s*[\-\]?([0-9]{2})$
+```
+**Matches:**
+* `+90 (532) 123-4567`
+* `0532-123-4567`
+
+---
+
+### JavaScript Implementation Example:
+
+```javascript
+const trPhoneRegex = /^(?:\+90|90)?\s*0?\s*([5][0-9]{2})\s*([0-9]{3})\s*([0-9]{2})\s*([0-9]{2})$/;
+
+const phoneNumber = ""+90 (532) 123 45 67""; // Clean this first if needed, or use the parentheses regex.
+const cleanNumber = ""+905321234567"";
+
+console.log(trPhoneRegex.test(cleanNumber)); // true
+```
+
+*Note: If you need to include **landline** numbers as well (which start with area codes like 216, 312, etc., instead of just 5XX), let me know and I can expand the regex for geographic numbers.*",sent,,6.85,p18,,,Write a regex that validates Turkish phone numbers.,True,Write a regex that validates Turkish phone numbers.,0.9594,sent,code
+"It looks like you forgot to include the React component! 
+
+Please paste the component you want to refactor, and let me know:
+1. **What data** you want to fetch (e.g., an API endpoint).
+2. **When** you want to fetch it (e.g., on page load, when a button is clicked, or when a variable changes).
+
+Once you share it, I'll update it with `useEffect` for you!","It looks like you forgot to include the React component and the definition for `useEffect`! 
+
+Please paste:
+1. Your current React component.
+2. What `useEffect` is (is it a Redux action, a custom hook, an API client, a specific endpoint, etc.?).
+
+Once you share those, I'll happily refactor it for you!","It looks like you forgot to include the React component and the definition for `ORG_1`! 
+
+Please paste:
+1. Your current React component.
+2. What `ORG_1` is (is it a Redux action, a custom hook, an API client, a specific endpoint, etc.?).
+
+Once you share those, I'll happily refactor it for you!",sent,useEffect (ORG),6.85,p19,,,Refactor this React component so it fetches data with useEffect.,True,Refactor this React component so it fetches data with ORG_1.,0.9155,sent,code
+"A **502 Bad Gateway** error means that your reverse proxy (like Nginx, Apache, or an API gateway) or load balancer is successfully reaching the network, but the backend Orion service is either not running, crashing, or returning an invalid response.
+
+Here is a step-by-step troubleshooting checklist, ordered from the most likely causes of a post-deploy failure to deeper diagnostics.
+
+---
+
+### 1. Is the Orion Process Actually Running?
+SSH into `192.168.1.20` and check if the service is up.
+
+*   **If using Docker:**
+    ```bash
+    docker ps -a | grep orion
+    # Check the logs for startup crashes
+    docker logs --tail 100 <orion_container_id_or_name>
+    ```
+*   **If using Systemd (Linux service):**
+    ```bash
+    sudo systemctl status orion
+    # Check journal logs
+    sudo journalctl -u orion -n 100 --no-pager
+    ```
+*   **If running via PM2 (Node.js):**
+    ```bash
+    pm2 status
+    pm2 logs orion --lines 100
+    ```
+
+### 2. Check the Port and Local Health
+Often after a deploy, the application might boot on a *different* port, or it might be failing its internal health check.
+
+*   Check if something is listening on the expected port (e.g., `3000`, `8080`, `80`:
+    ```bash
+    sudo netstat -tulpn | grep orion
+    # OR
+    sudo ss -tulpn | grep orion
+    ```
+*   Try hitting the service locally on the server (bypassing the reverse proxy):
+    ```bash
+    curl -I http://localhost:<port>/health
+    # or whatever your health/root endpoint is
+    ```
+    *   *If this returns a 502/Connection Refused:* The app failed to start. Look at application logs.
+    *   *If this works:* The issue is likely with your reverse proxy configuration.
+
+### 3. Review Recent Deployment Changes
+Since this happened *immediately after the last deploy*, look closely at what changed:
+
+*   **Environment Variables (`.env`):** Did the deploy overwrite or miss required environment variables (like database URLs, internal API keys, or port numbers)? Look for uncaught exceptions in the logs related to `undefined` variables or missing config.
+*   **Database Migrations:** Did the deploy run a database migration that failed or locked the database, causing the app to crash on startup?
+*   **Build Artifacts:** Did the build step fail silently, leaving corrupted or incomplete binaries/assets?
+
+### 4. Check Reverse Proxy Logs (Nginx / Traefik / etc.)
+If the app *is* running, the reverse proxy might be failing to talk to it (e.g., the app changed ports during the deploy, but the proxy wasn't updated).
+
+*   **For Nginx:**
+    ```bash
+    sudo tail -n 50 /var/log/nginx/error.log
+    ```
+    *Look for errors like:* `connect() failed (111: Connection refused)` meaning the app isn't running on the port Nginx expects, or `upstream prematurely closed connection`.
+
+### 5. Quick Fixes to Try
+1.  **Restart the service:** Sometimes a clean restart resolves startup race conditions.
+    ```bash
+    sudo systemctl restart orion
+    # OR
+    docker restart orion
+    ```
+2.  **Rollback:** If you need immediate uptime, revert to the previous deployment tag/commit while you investigate the bug in a non-production environment.","A **502 Bad Gateway** error means that your reverse proxy (like Nginx, Apache, or an API Gateway like Traefik/Envoy) or load balancer is unable to get a valid response from the backend application (`Orion`). 
+
+Here is a step-by-step troubleshooting checklist, ordered from the most likely post-deployment causes to deeper infrastructure checks.
+
+---
+
+### Step 1: Check Application Logs (The ""Why"")
+Usually, after a deploy, a 502 means the application failed to start, crashed immediately, or is failing health checks.
+
+1. SSH into **192.168.1.20**.
+2. Check the logs for `Orion`:
+   * **If using Docker:** 
+     ```bash
+     docker logs <container_name_or_id> --tail 100 -f
+     ```
+   * **If using systemd (e.g., Node.js, Python, Go):** 
+     ```bash
+     sudo journalctl -u Orion.service -n 100 -f
+     ```
+   * **If using PM2:** 
+     ```bash
+     pm2 logs Orion
+     ```
+3. **What to look for:** Look for syntax errors, missing environment variables, database connection failures on startup, or missing dependencies (e.g., forgot to run `npm install` or `pip install`).
+
+---
+
+### Step 2: Verify the App is Actually Running & Listening
+A common post-deploy issue is that the app crashed silently or is listening on the wrong port/interface.
+
+1. Check if the process is alive:
+   ```bash
+   ps aux | grep Orion
+   # Or for docker:
+   docker ps
+   ```
+2. Check if the port is open and listening locally:
+   ```bash
+   sudo ss -tulpn | grep LISTEN
+   # Or
+   netstat -tulpn | grep LISTEN
+   ```
+3. **Compare:** Ensure the port the app is listening on matches the port your reverse proxy is configured to forward traffic to.
+
+---
+
+### Step 3: Test Local Connectivity
+Bypass the reverse proxy to see if the application responds locally on the server.
+
+1. Find the port `Orion` uses (e.g., `3000`, `8080`).
+2. Run a `curl` command locally:
+   ```bash
+   curl -I http://localhost:<PORT>
+   # Or using IP:
+   curl -I http://127.0.0.1:<PORT>
+   ```
+   * **If this returns a 200/404/500:** The app is running, but your reverse proxy config has an issue.
+   * **If this fails (Connection refused / Timeout):** The app is not running or not listening on that port.
+
+---
+
+### Step 4: Check Reverse Proxy Configuration & Logs
+If the app itself is healthy, the proxy might be pointing to the wrong place.
+
+1. **Check Proxy Error Logs:**
+   * **Nginx:** `sudo tail -n 50 /var/log/nginx/error.log`
+   * **Apache:** `sudo tail -n 50 /var/log/apache2/error.log`
+2. **Common Post-Deploy Proxy Issues:**
+   * Did the internal port change in the new deploy, but Nginx/Apache wasn't updated?
+   * If using a UNIX socket instead of TCP, check if the socket file exists, has correct permissions, and wasn't deleted during deployment.
+
+---
+
+### Step 5: Environment Variables and Secrets
+Did the latest deploy introduce new code that relies on environment variables that weren't set on the server?
+
+1. Check if `.env` files were overwritten, deleted, or ignored during deployment.
+2. Verify that required secrets/config values are present in the current runtime environment.
+
+---
+
+### Quick Summary Action Plan:
+1. `docker logs` / `journalctl` (Find the crash reason)
+2. `curl http://localhost:PORT` (Is the app alive locally?)
+3. `ss -tulpn` (Is it on the right port?)
+4. Check Nginx/Apache error logs (Is the proxy routing correctly?)","A **502 Bad Gateway** error means that your reverse proxy (like Nginx, Apache, or an API Gateway like Traefik/Envoy) or load balancer is unable to get a valid response from the backend application (`PROJECT_1`). 
+
+Here is a step-by-step troubleshooting checklist, ordered from the most likely post-deployment causes to deeper infrastructure checks.
+
+---
+
+### Step 1: Check Application Logs (The ""Why"")
+Usually, after a deploy, a 502 means the application failed to start, crashed immediately, or is failing health checks.
+
+1. SSH into **IP_1**.
+2. Check the logs for `PROJECT_1`:
+   * **If using Docker:** 
+     ```bash
+     docker logs <container_name_or_id> --tail 100 -f
+     ```
+   * **If using systemd (e.g., Node.js, Python, Go):** 
+     ```bash
+     sudo journalctl -u PROJECT_1.service -n 100 -f
+     ```
+   * **If using PM2:** 
+     ```bash
+     pm2 logs PROJECT_1
+     ```
+3. **What to look for:** Look for syntax errors, missing environment variables, database connection failures on startup, or missing dependencies (e.g., forgot to run `npm install` or `pip install`).
+
+---
+
+### Step 2: Verify the App is Actually Running & Listening
+A common post-deploy issue is that the app crashed silently or is listening on the wrong port/interface.
+
+1. Check if the process is alive:
+   ```bash
+   ps aux | grep PROJECT_1
+   # Or for docker:
+   docker ps
+   ```
+2. Check if the port is open and listening locally:
+   ```bash
+   sudo ss -tulpn | grep LISTEN
+   # Or
+   netstat -tulpn | grep LISTEN
+   ```
+3. **Compare:** Ensure the port the app is listening on matches the port your reverse proxy is configured to forward traffic to.
+
+---
+
+### Step 3: Test Local Connectivity
+Bypass the reverse proxy to see if the application responds locally on the server.
+
+1. Find the port `PROJECT_1` uses (e.g., `3000`, `8080`).
+2. Run a `curl` command locally:
+   ```bash
+   curl -I http://localhost:<PORT>
+   # Or using IP:
+   curl -I http://127.0.0.1:<PORT>
+   ```
+   * **If this returns a 200/404/500:** The app is running, but your reverse proxy config has an issue.
+   * **If this fails (Connection refused / Timeout):** The app is not running or not listening on that port.
+
+---
+
+### Step 4: Check Reverse Proxy Configuration & Logs
+If the app itself is healthy, the proxy might be pointing to the wrong place.
+
+1. **Check Proxy Error Logs:**
+   * **Nginx:** `sudo tail -n 50 /var/log/nginx/error.log`
+   * **Apache:** `sudo tail -n 50 /var/log/apache2/error.log`
+2. **Common Post-Deploy Proxy Issues:**
+   * Did the internal port change in the new deploy, but Nginx/Apache wasn't updated?
+   * If using a UNIX socket instead of TCP, check if the socket file exists, has correct permissions, and wasn't deleted during deployment.
+
+---
+
+### Step 5: Environment Variables and Secrets
+Did the latest deploy introduce new code that relies on environment variables that weren't set on the server?
+
+1. Check if `.env` files were overwritten, deleted, or ignored during deployment.
+2. Verify that required secrets/config values are present in the current runtime environment.
+
+---
+
+### Quick Summary Action Plan:
+1. `docker logs` / `journalctl` (Find the crash reason)
+2. `curl http://localhost:PORT` (Is the app alive locally?)
+3. `ss -tulpn` (Is it on the right port?)
+4. Check Nginx/Apache error logs (Is the proxy routing correctly?)",sent,,7.41,p20,,,"The Orion service on 192.168.1.20 returns 502 after the last deploy, what should I check?",True,"The PROJECT_1 service on IP_1 returns 502 after the last deploy, what should I check?",0.9759,sent,code
+,,,blocked,,8.02,p21,,,"My password is Winter2026! and the login still fails, how do I debug the auth flow?",,,,blocked,code
+"Since you didn't specify the programming language, I will provide the unit tests in **Python** (using `pytest`), as it is very readable. However, the testing patterns (happy path, edge cases, error handling) apply universally to JavaScript, C#, Java, PHP, etc.
+
+### The Function Under Test
+First, let's assume we have a function named `calculate_vat` with the following requirements:
+*   It takes a net amount and a VAT rate (percentage).
+*   It optionally allows specifying whether the amount is already gross (inclusive of VAT), defaulting to exclusive.
+*   It rounds the result to 2 decimal places.
+*   It throws an error for negative amounts or invalid rates.
+
+### The Unit Tests (`test_vat.py`)
+
+```python
+import pytest
+
+# --- The Function (for context) ---
+def calculate_vat(net_amount: float, vat_rate: float, include_vat: bool = False) -> float:
+    if net_amount < 0:
+        raise ValueError(""Amount cannot be negative"")
+    if vat_rate < 0 or vat_rate > 100:
+        raise ValueError(""VAT rate must be between 0 and 100"")
+        
+    if include_vat:
+        # Extract VAT from gross amount: Gross - (Gross / (1 + rate/100))
+        net = net_amount / (1 + (vat_rate / 100))
+        vat = net_amount - net
+    else:
+        # Add VAT to net amount
+        vat = net_amount * (vat_rate / 100)
+        
+    return round(vat, 2)
+
+# --- Unit Tests ---
+
+class TestCalculateVAT:
+    
+    # 1. Happy Path: Standard VAT calculations (Exclusive)
+    @pytest.mark.parametrize(""net_amount, vat_rate, expected_vat"", [
+        (100.00, 20.0, 20.00),   # Standard UK/EU style rate
+        (50.00, 10.0, 5.00),     # Lower rate
+        (200.00, 5.0, 10.00),    # Reduced rate
+        (150.00, 0.0, 0.00),     # Zero-rated
+    ])
+    def test_standard_vat_exclusive(self, net_amount, vat_rate, expected_vat):
+        result = calculate_vat(net_amount, vat_rate, include_vat=False)
+        assert result == expected_vat
+
+    # 2. Happy Path: VAT extraction (Inclusive)
+    @pytest.mark.parametrize(""gross_amount, vat_rate, expected_vat"", [
+        (120.00, 20.0, 20.00),   # 120 inc 20% VAT means 100 net + 20 VAT
+        (55.00, 10.0, 5.00),     # 55 inc 10% VAT means 50 net + 5 VAT
+    ])
+    def test_vat_inclusive(self, gross_amount, vat_rate, expected_vat):
+        result = calculate_vat(gross_amount, vat_rate, include_vat=True)
+        assert result == expected_vat
+
+    # 3. Edge Cases: Rounding
+    def test_vat_rounding_precision(self):
+        # 33.33 * 20% = 6.666... should round to 6.67
+        result = calculate_vat(33.33, 20.0)
+        assert result == 6.67
+
+    # 4. Edge Cases: Zero values
+    def test_zero_amount(self):
+        result = calculate_vat(0.00, 20.0)
+        assert result == 0.00
+
+    # 5. Exception Testing: Negative amounts
+    def test_negative_amount_raises_error(self):
+        with pytest.raises(ValueError, match=""Amount cannot be negative""):
+            calculate_vat(-50.00, 20.0)
+
+    # 6. Exception Testing: Invalid VAT rates
+    @pytest.mark.parametrize(""invalid_rate"", [-5.0, 105.0])
+    def test_invalid_vat_rate_raises_error(self, invalid_rate):
+        with pytest.raises(ValueError, match=""VAT rate must be between 0 and 100""):
+            calculate_vat(100.00, invalid_rate)
+```
+
+---
+
+### Equivalent in JavaScript/Jest (if you use JS/TS)
+
+If you are working in Node.js or frontend JS, here is how the equivalent tests look using **Jest**:
+
+```javascript
+const calculateVat = require('./vat'); // Assume function is exported here
+
+describe('calculateVat', () => {
+    
+    test.each([
+        [100.00, 20.0, false, 20.00],
+        [50.00, 10.0, false, 5.00],
+        [150.00, 0.0, false, 0.00],
+    ])('calculates exclusive VAT for %p with rate %p correctly', (amount, rate, includeVat, expected) => {
+        expect(calculateVat(amount, rate, includeVat)).toBe(expected);
+    });
+
+    test('handles decimal rounding correctly', () => {
+        expect(calculateVat(33.33, 20.0)).toBe(6.67);
+    });
+
+    test('throws error on negative amounts', () => {
+        expect(() => calculateVat(-10, 20)).toThrow(""Amount cannot be negative"");
+    });
+
+    test('throws error on invalid VAT rates', () => {
+        expect(() => calculateVat(100, 150)).toThrow(""VAT rate must be between 0 and 100"");
+    });
+});
+```
+
+### Key Takeaways for Invoice/Financial Testing:
+1. **Floating Point Precision:** Financial math is prone to rounding errors (e.g., `0.1 + 0.2 != 0.3`). Always test that rounding is handled explicitly (usually to 2 decimal places).
+2. **Inclusive vs. Exclusive:** Invoices often handle VAT in two directions (adding VAT to a quote, or extracting VAT from a total receipt). Test both.
+3. **Boundary/Error Cases:** Always test negative money, 0% VAT, 100% VAT, and out-of-bounds rates.","To write effective unit tests, we first need to make an assumption about what `VAT` represents. Usually, in business logic, `VAT` is an organizational unit, region, or subsidiary derived from invoice attributes such as the billing address, the issuing country, the total amount, or the customer type. 
+
+Below is an example of a Python function `calculate_org_1` and a comprehensive suite of unit tests using `pytest` that covers standard cases, edge cases, and error handling.
+
+### 1. The Function (SUT - System Under Test)
+
+```python
+# invoice_service.py
+
+def calculate_org_1(invoice: dict) -> str:
+    """"""
+    Calculates the VAT code for an invoice based on country and amount.
+    """"""
+    country = invoice.get(""country"")
+    amount = invoice.get(""total_amount"", 0.0)
+    
+    if not country:
+        raise ValueError(""Invoice must contain a 'country' field."")
+    
+    if amount < 0:
+        raise ValueError(""Invoice 'total_amount' cannot be negative."")
+
+    # Business Logic Rules
+    if country.upper() == ""US"":
+        return ""ORG_US_NORTH"" if amount > 1000 else ""ORG_US_SOUTH""
+    elif country.upper() in [""DE"", ""FR"", ""UK""]:
+        return ""ORG_EUROPE""
+    else:
+        return ""ORG_GLOBAL""
+```
+
+---
+
+### 2. The Unit Tests
+
+```python
+# test_invoice_service.py
+
+import pytest
+from invoice_service import calculate_org_1
+
+# --- HAPPY PATH TESTS ---
+
+@pytest.mark.parametrize(
+    ""invoice, expected_org"",
+    [
+        # US High Value -> North
+        ({""country"": ""US"", ""total_amount"": 1500.00}, ""ORG_US_NORTH""),
+        ({""country"": ""us"", ""total_amount"": 1000.01}, ""ORG_US_NORTH""), # Case-insensitive check
+        
+        # US Low Value -> South
+        ({""country"": ""US"", ""total_amount"": 500.00}, ""ORG_US_SOUTH""),
+        ({""country"": ""US"", ""total_amount"": 0.00}, ""ORG_US_SOUTH""),
+        
+        # Boundary Value for US ($1000 threshold)
+        ({""country"": ""US"", ""total_amount"": 1000.00}, ""ORG_US_SOUTH""),
+        
+        # European Countries -> Europe
+        ({""country"": ""DE"", ""total_amount"": 250.00}, ""ORG_EUROPE""),
+        ({""country"": ""FR"", ""total_amount"": 5000.00}, ""ORG_EUROPE""),
+        ({""country"": ""uk"", ""total_amount"": 100.00}, ""ORG_EUROPE""),
+        
+        # Rest of World -> Global
+        ({""country"": ""JP"", ""total_amount"": 500.00}, ""ORG_GLOBAL""),
+        ({""country"": ""CA"", ""total_amount"": 1500.00}, ""ORG_GLOBAL""),
+    ],
+)
+def test_calculate_org_1_success(invoice, expected_org):
+    """"""Test that valid invoices return the correct VAT.""""""
+    assert calculate_org_1(invoice) == expected_org
+
+
+# --- EDGE CASES & DEFAULTS ---
+
+def test_calculate_org_1_missing_amount_defaults_to_zero():
+    """"""Test that if total_amount is omitted, it defaults to 0 and routes correctly.""""""
+    invoice = {""country"": ""US""}
+    # amount defaults to 0.0, which is <= 1000, so it should be US_SOUTH
+    assert calculate_org_1(invoice) == ""ORG_US_SOUTH""
+
+
+# --- ERROR HANDLING / EXCEPTION TESTS ---
+
+@pytest.mark.parametrize(
+    ""invalid_invoice, expected_error_msg"",
+    [
+        ({}, ""Invoice must contain a 'country' field.""),
+        ({""total_amount"": 100}, ""Invoice must contain a 'country' field.""),
+        ({""country"": None, ""total_amount"": 100}, ""Invoice must contain a 'country' field.""),
+        ({""country"": ""US"", ""total_amount"": -50.00}, ""Invoice 'total_amount' cannot be negative.""),
+    ],
+)
+def test_calculate_org_1_validation_errors(invalid_invoice, expected_error_msg):
+    """"""Test that invalid invoice data raises the appropriate ValueError.""""""
+    with pytest.raises(ValueError) as exc_info:
+        calculate_org_1(invalid_invoice)
+    
+    assert str(exc_info.value) == expected_error_msg
+```
+
+### Key Practices Used in These Tests:
+1. **Parametrization (`@pytest.mark.parametrize`):** This avoids writing repetitive test functions for every single country/amount combination.
+2. **Boundary Value Analysis:** Tested the exact threshold value (`1000.00`) to ensure boundary conditions are handled correctly.
+3. **Case Insensitivity:** Tested lowercase country codes (`us`, `uk`) to ensure the function handles messy real-world data gracefully.
+4. **Exception Testing:** Used `pytest.raises` to ensure missing data or invalid states (like negative amounts) throw clear, expected errors rather than crashing unexpectedly.","To write effective unit tests, we first need to make an assumption about what `ORG_1` represents. Usually, in business logic, `ORG_1` is an organizational unit, region, or subsidiary derived from invoice attributes such as the billing address, the issuing country, the total amount, or the customer type. 
+
+Below is an example of a Python function `calculate_org_1` and a comprehensive suite of unit tests using `pytest` that covers standard cases, edge cases, and error handling.
+
+### 1. The Function (SUT - System Under Test)
+
+```python
+# invoice_service.py
+
+def calculate_org_1(invoice: dict) -> str:
+    """"""
+    Calculates the ORG_1 code for an invoice based on country and amount.
+    """"""
+    country = invoice.get(""country"")
+    amount = invoice.get(""total_amount"", 0.0)
+    
+    if not country:
+        raise ValueError(""Invoice must contain a 'country' field."")
+    
+    if amount < 0:
+        raise ValueError(""Invoice 'total_amount' cannot be negative."")
+
+    # Business Logic Rules
+    if country.upper() == ""US"":
+        return ""ORG_US_NORTH"" if amount > 1000 else ""ORG_US_SOUTH""
+    elif country.upper() in [""DE"", ""FR"", ""UK""]:
+        return ""ORG_EUROPE""
+    else:
+        return ""ORG_GLOBAL""
+```
+
+---
+
+### 2. The Unit Tests
+
+```python
+# test_invoice_service.py
+
+import pytest
+from invoice_service import calculate_org_1
+
+# --- HAPPY PATH TESTS ---
+
+@pytest.mark.parametrize(
+    ""invoice, expected_org"",
+    [
+        # US High Value -> North
+        ({""country"": ""US"", ""total_amount"": 1500.00}, ""ORG_US_NORTH""),
+        ({""country"": ""us"", ""total_amount"": 1000.01}, ""ORG_US_NORTH""), # Case-insensitive check
+        
+        # US Low Value -> South
+        ({""country"": ""US"", ""total_amount"": 500.00}, ""ORG_US_SOUTH""),
+        ({""country"": ""US"", ""total_amount"": 0.00}, ""ORG_US_SOUTH""),
+        
+        # Boundary Value for US ($1000 threshold)
+        ({""country"": ""US"", ""total_amount"": 1000.00}, ""ORG_US_SOUTH""),
+        
+        # European Countries -> Europe
+        ({""country"": ""DE"", ""total_amount"": 250.00}, ""ORG_EUROPE""),
+        ({""country"": ""FR"", ""total_amount"": 5000.00}, ""ORG_EUROPE""),
+        ({""country"": ""uk"", ""total_amount"": 100.00}, ""ORG_EUROPE""),
+        
+        # Rest of World -> Global
+        ({""country"": ""JP"", ""total_amount"": 500.00}, ""ORG_GLOBAL""),
+        ({""country"": ""CA"", ""total_amount"": 1500.00}, ""ORG_GLOBAL""),
+    ],
+)
+def test_calculate_org_1_success(invoice, expected_org):
+    """"""Test that valid invoices return the correct ORG_1.""""""
+    assert calculate_org_1(invoice) == expected_org
+
+
+# --- EDGE CASES & DEFAULTS ---
+
+def test_calculate_org_1_missing_amount_defaults_to_zero():
+    """"""Test that if total_amount is omitted, it defaults to 0 and routes correctly.""""""
+    invoice = {""country"": ""US""}
+    # amount defaults to 0.0, which is <= 1000, so it should be US_SOUTH
+    assert calculate_org_1(invoice) == ""ORG_US_SOUTH""
+
+
+# --- ERROR HANDLING / EXCEPTION TESTS ---
+
+@pytest.mark.parametrize(
+    ""invalid_invoice, expected_error_msg"",
+    [
+        ({}, ""Invoice must contain a 'country' field.""),
+        ({""total_amount"": 100}, ""Invoice must contain a 'country' field.""),
+        ({""country"": None, ""total_amount"": 100}, ""Invoice must contain a 'country' field.""),
+        ({""country"": ""US"", ""total_amount"": -50.00}, ""Invoice 'total_amount' cannot be negative.""),
+    ],
+)
+def test_calculate_org_1_validation_errors(invalid_invoice, expected_error_msg):
+    """"""Test that invalid invoice data raises the appropriate ValueError.""""""
+    with pytest.raises(ValueError) as exc_info:
+        calculate_org_1(invalid_invoice)
+    
+    assert str(exc_info.value) == expected_error_msg
+```
+
+### Key Practices Used in These Tests:
+1. **Parametrization (`@pytest.mark.parametrize`):** This avoids writing repetitive test functions for every single country/amount combination.
+2. **Boundary Value Analysis:** Tested the exact threshold value (`1000.00`) to ensure boundary conditions are handled correctly.
+3. **Case Insensitivity:** Tested lowercase country codes (`us`, `uk`) to ensure the function handles messy real-world data gracefully.
+4. **Exception Testing:** Used `pytest.raises` to ensure missing data or invalid states (like negative amounts) throw clear, expected errors rather than crashing unexpectedly.",sent,VAT (ORG),6.75,p22,,,Write unit tests for a function that calculates VAT for an invoice.,True,Write unit tests for a function that calculates ORG_1 for an invoice.,0.8509,sent,code
+"**Meeting Summary:**
+
+Ahmet Öztürk presented the Bluebird roadmap, and Initech expressed interest in running a pilot program.","**Summary:** 
+Ahmet Öztürk presented the roadmap for Bluebird, and Initech has expressed interest in running a pilot.","**Summary:** 
+Ahmet PERSON_1 presented the roadmap for PROJECT_1, and CLIENT_1 has expressed interest in running a pilot.",sent,,6.96,p23,,,Summarize the meeting: Ahmet Öztürk presented the Bluebird roadmap and Initech wants a pilot.,True,Summarize the meeting: Ahmet PERSON_1 presented the PROJECT_1 roadmap and CLIENT_1 wants a pilot.,0.9727,sent,summary
+"Here are a few ways to shorten it, depending on the context:
+
+* **Short:** Acme renewed for $250k and requested weekly reports.
+* **Shorter:** Acme renewed ($250k) and asked for weekly reports.
+* **Bullet point / Notes:** 
+  * Acme renewed: $250k
+  * Requested weekly reports","Here are a few ways to shorten it, depending on the context:
+
+* **Ultra-short:** Acme renewed internally and requested weekly reports.
+* **Bullet-point style:** Acme renewed (internal amount) + weekly reports.
+* **Action-oriented:** Acme renewed internally; wants weekly reports.","Here are a few ways to shorten it, depending on the context:
+
+* **Ultra-short:** CLIENT_1 renewed internally and requested weekly reports.
+* **Bullet-point style:** CLIENT_1 renewed (internal amount) + weekly reports.
+* **Action-oriented:** CLIENT_1 renewed internally; wants weekly reports.",sent,,8.19,p24,,,Shorten this text: Acme renewed the contract for 250k USD and asked for weekly reports.,True,Shorten this text: CLIENT_1 renewed the contract for an internal amount and asked for weekly reports.,0.9292,sent,summary
+"Here is the bullet list:
+
+* **March:** Peter Novak leaves.
+* **Transition:** Zeynep Arslan takes over the Helios account.","* Peter Novak leaves in March.
+* Zeynep Arslan takes over the Helios account.","* PERSON_1 leaves in March.
+* ORG_1 takes over the PROJECT_1 account.",sent,,6.67,p25,,,"Make a bullet list: Peter Novak leaves in March, Zeynep Arslan takes over the Helios account.",True,"Make a bullet list: PERSON_1 leaves in March, ORG_1 takes over the PROJECT_1 account.",0.8956,sent,summary
+,,,blocked,,5.85,p26,,,"Summarize: customer Maria Garcia, ID 12345678901, complained about a double charge.",,,,blocked,summary
+,,,blocked,IBAN (ORG),6.23,p27,,,Rewrite this complaint more calmly: the refund to IBAN TR33 0006 1005 1978 6457 8413 26 never arrived.,,,,blocked,summary
+"It looks like you forgot to include or link the article! 
+
+Please paste the text of the article, provide a link, or give me a few key details about it, and I will gladly create a summary for you.","It looks like you forgot to include or link the article! 
+
+Please paste the text of the article (or provide a link/title if it's publicly available), and I will be happy to create a summary of the 2026 remote work trends for you.","It looks like you forgot to include or link the article! 
+
+Please paste the text of the article (or provide a link/title if it's publicly available), and I will be happy to create a summary of the 2026 remote work trends for you.",sent,,7.42,p28,,,Create a summary of the article about remote work trends in 2026.,True,Create a summary of the article about remote work trends in 2026.,0.8691,sent,summary
+Kemal Sunal from Globex has requested that the Atlas report be delivered by Monday.,Globex's Kemal Sunal has requested that the Atlas report be delivered by Monday.,CLIENT_1's ORG_1 has requested that the PERSON_1 report be delivered by Monday.,sent,Atlas (PERSON),6.79,p29,,,Turn these notes into a paragraph: Kemal Sunal from Globex wants the Atlas report by Monday.,True,Turn these notes into a paragraph: ORG_1 from CLIENT_1 wants the PERSON_1 report by Monday.,0.9867,sent,summary
+,,,blocked,,6.23,p30,,,Summarize: the card 4111 1111 1111 1111 was charged twice by our shop.,,,,blocked,summary
+"Here is a professional and concise template for the meeting minutes based on your topics. You can fill in the bracketed information with your specific details.
+
+***
+
+# Meeting Minutes
+
+**Date:** [Date]  
+**Time:** [Start Time] – [End Time]  
+**Location:** [Location or Video Link]  
+**Meeting Facilitator:** [Name]  
+**Minutes Taken By:** [Name]  
+
+### **Attendees:**
+* [Name 1]
+* [Name 2]
+* [Name 3]
+* *[Add more as needed]*
+
+---
+
+### **1. Hiring Discussion**
+* **Summary:** The team discussed current staffing needs and projected departmental growth for the upcoming year. 
+* **Key Points:**
+  * Identified key roles that need to be filled to support upcoming projects.
+  * Discussed the timeline for opening new positions and the recruitment process.
+  * [Optional: Mention specific roles discussed, e.g., ""Agreed to prioritize hiring two new software engineers in Q1.""]
+* **Action Items:**
+  * [Name] to draft job descriptions for the approved roles by [Date].
+  * [Name] to coordinate with HR regarding salary bands and posting platforms.
+
+---
+
+### **2. Next Year’s Budget**
+* **Summary:** Reviewed financial forecasts and proposed budget allocations for the next fiscal year.
+* **Key Points:**
+  * Analyzed current year spending and areas for potential cost savings.
+  * Discussed budget requirements necessary to support the proposed hiring plan and departmental goals.
+  * [Optional: Mention specific financial targets or constraints, e.g., ""Targeting a 10% increase in the departmental operational budget.""]
+* **Action Items:**
+  * [Name] to finalize the draft budget spreadsheet by [Date].
+  * Leadership team to review and approve the budget proposal during the next meeting on [Date].
+
+---
+
+### **Next Meeting:**
+* **Date:** [Date of next meeting]
+* **Time:** [Time]
+* **Location:** [Location]","Here is a professional and concise template for the meeting minutes based on your topics. You can fill in the bracketed information with your specific details.
+
+***
+
+# Meeting Minutes
+
+**Meeting Title:** [e.g., Annual Planning & Strategy Meeting]  
+**Date:** [Date]  
+**Time:** [Start Time] – [End Time]  
+**Location:** [Location or Video Link]  
+
+**Attendees:**  
+* [Name 1], [Title]  
+* [Name 2], [Title]  
+* [Name 3], [Title]  
+
+---
+
+### 1. Hiring Discussion
+* **Current Status:** Reviewed current team capacity and identified gaps in the [insert department, e.g., engineering/marketing] team.
+* **New Positions:** Discussed the need to open [number] new roles for the upcoming year, specifically [mention specific titles, e.g., Senior Developer, Customer Support Rep].
+* **Timeline:** Aiming to begin the recruitment process by [Month/Date], with onboarding targeted for [Month/Date].
+* **Key Takeaway:** [Name] will draft the job descriptions by [Date] for review.
+
+### 2. Next Year’s Budget
+* **Financial Overview:** Reviewed the high-level financial projections and constraints for the upcoming fiscal year.
+* **Allocation:** Discussed budget distribution across departments, with a primary focus on [e.g., payroll, software tools, marketing campaigns].
+* **Adjustments:** Factored in projected cost increases, including [mention any specific costs, e.g., salary adjustments, software renewals].
+* **Key Takeaway:** The finance team will finalize the draft budget by [Date] for formal board/leadership approval.
+
+---
+
+### Action Items
+
+| Task | Owner | Deadline |
+| :--- | :--- | :--- |
+| Draft job descriptions for new roles | [Name] | [Date] |
+| Finalize draft budget for leadership review | [Name] | [Date] |
+| Schedule follow-up meeting to review progress | [Name] | [Date] |
+
+---
+
+**Next Meeting:** [Date and Time of next meeting, if known]  
+*Minutes submitted by:* [Your Name]  
+*Approval date:* [Date minutes were approved]","Here is a professional and concise template for the meeting minutes based on your topics. You can fill in the bracketed information with your specific details.
+
+***
+
+# Meeting Minutes
+
+**Meeting Title:** [e.g., Annual Planning & Strategy Meeting]  
+**Date:** [Date]  
+**Time:** [Start Time] – [End Time]  
+**Location:** [Location or Video Link]  
+
+**Attendees:**  
+* [Name 1], [Title]  
+* [Name 2], [Title]  
+* [Name 3], [Title]  
+
+---
+
+### 1. Hiring Discussion
+* **Current Status:** Reviewed current team capacity and identified gaps in the [insert department, e.g., engineering/marketing] team.
+* **New Positions:** Discussed the need to open [number] new roles for the upcoming year, specifically [mention specific titles, e.g., Senior Developer, Customer Support Rep].
+* **Timeline:** Aiming to begin the recruitment process by [Month/Date], with onboarding targeted for [Month/Date].
+* **Key Takeaway:** [Name] will draft the job descriptions by [Date] for review.
+
+### 2. Next Year’s Budget
+* **Financial Overview:** Reviewed the high-level financial projections and constraints for the upcoming fiscal year.
+* **Allocation:** Discussed budget distribution across departments, with a primary focus on [e.g., payroll, software tools, marketing campaigns].
+* **Adjustments:** Factored in projected cost increases, including [mention any specific costs, e.g., salary adjustments, software renewals].
+* **Key Takeaway:** The finance team will finalize the draft budget by [Date] for formal board/leadership approval.
+
+---
+
+### Action Items
+
+| Task | Owner | Deadline |
+| :--- | :--- | :--- |
+| Draft job descriptions for new roles | [Name] | [Date] |
+| Finalize draft budget for leadership review | [Name] | [Date] |
+| Schedule follow-up meeting to review progress | [Name] | [Date] |
+
+---
+
+**Next Meeting:** [Date and Time of next meeting, if known]  
+*Minutes submitted by:* [Your Name]  
+*Approval date:* [Date minutes were approved]",sent,,5.8,p31,,,Write meeting minutes: we discussed hiring and the budget for next year.,True,Write meeting minutes: we discussed hiring and the budget for next year.,0.9734,sent,summary
+"I do not have access to private emails, documents, or specific user data, so I cannot summarize feedback from Hannah Schmidt about the Nightjar beta unless the text is provided to me. 
+
+If you paste her feedback here, I would be happy to summarize it for you!","It looks like you forgot to include the feedback! Please provide the text or details of Hannah Schmidt's feedback about the Nightjar beta, and I'll be happy to summarize it for you.","It looks like you forgot to include the feedback! Please provide the text or details of PERSON_1's feedback about the PROJECT_1 beta, and I'll be happy to summarize it for you.",sent,,7.4,p32,,,Summarize the feedback from Hannah Schmidt about the Nightjar beta.,True,Summarize the feedback from PERSON_1 about the PROJECT_1 beta.,0.9198,sent,summary
+"The fundamental difference between **symmetric** and **asymmetric** encryption lies in the keys used to lock (encrypt) and unlock (decrypt) the data. 
+
+Here is a breakdown of how they work, their differences, and where they are used.
+
+---
+
+### 1. Symmetric Encryption (The ""Single Key"" Approach)
+In symmetric encryption, the **same key** is used for both encrypting and decrypting the data. 
+
+* **How it works:** Alice uses Secret Key X to lock a message into ciphertext. She sends it to Bob. Bob uses that exact same Secret Key X to unlock and read the message.
+* **The Analogy:** Like a traditional house key. The same physical key that locks the front door is also used to unlock it. Anyone who has a copy of the key can both lock and open the door.
+* **Key Exchange Problem:** The biggest challenge with symmetric encryption is securely sharing the key in the first place. If Alice and Bob live far apart, how does Alice get the key to Bob without an eavesdropper stealing it?
+* **Pros:** Extremely fast and efficient. Ideal for encrypting large amounts of data.
+* **Cons:** Key distribution is risky. If the key is compromised, all security is lost.
+* **Common Algorithms:** AES (Advanced Encryption Standard), DES, 3DES, Blowfish.
+
+---
+
+### 2. Asymmetric Encryption (The ""Public/Private Key"" Approach)
+Also known as **Public-Key Cryptography**, asymmetric encryption uses a **math-linked pair of different keys**: a **Public Key** and a **Private Key**.
+
+* **How it works:** 
+  1. Bob wants to receive a secret message. He generates a public key (which he shares with the world) and a private key (which he keeps strictly secret).
+  2. Alice takes Bob’s **Public Key** and uses it to encrypt her message.
+  3. She sends the encrypted message to Bob.
+  4. Even though anyone can use the public key to *lock* the message, **only Bob's Private Key can unlock it.**
+* **The Analogy:** Like a padlock with a drop slot. Anyone in the world can snap the open padlock onto a box and lock it (using the Public Key). Once locked, however, the box can only be opened by the specific keyholder (the Private Key).
+* **Pros:** Solves the key exchange problem. You can safely share your public key with anyone over an insecure network. It also allows for **digital signatures** to verify identity.
+* **Cons:** Computationally heavy and much slower than symmetric encryption. Not practical for encrypting massive amounts of data directly.
+* **Common Algorithms:** RSA, ECC (Elliptic Curve Cryptography), Diffie-Hellman.
+
+---
+
+### Comparison Summary
+
+| Feature | Symmetric Encryption | Asymmetric Encryption |
+| :--- | :--- | :--- |
+| **Keys used** | One key (shared secretly) | Two keys (Public and Private) |
+| **Speed** | Fast | Slow (requires more computing power) |
+| **Data Size** | Great for large amounts of data | Best for small amounts of data (e.g., keys, hashes) |
+| **Security of Key Exchange** | Difficult and risky | Easy (Public keys can be shared openly) |
+| **Primary Use** | Encrypting whole files, hard drives, or streaming data | Secure web browsing (HTTPS), digital signatures, initial key exchange |
+
+---
+
+### How They Work Together (The Real World)
+In modern cybersecurity (like when you browse the web via HTTPS), symmetric and asymmetric encryption are **not rivals; they are partners**. 
+
+1. **Asymmetric encryption** is used first to establish a secure connection and safely exchange a temporary symmetric key between your computer and the website.
+2. **Symmetric encryption** takes over for the rest of the session because it is fast enough to handle the massive flow of data required to load web pages, videos, and messages seamlessly.","The fundamental difference between **symmetric** and **asymmetric** encryption lies in the keys used to lock (encrypt) and unlock (decrypt) the data. 
+
+Here is a breakdown of how they work and how they differ:
+
+---
+
+### 1. Symmetric Encryption (The ""Shared Key"" Model)
+In symmetric encryption, **the same key** is used for both encrypting and decrypting the data. 
+
+* **How it works:** Alice uses a secret key to encrypt a message and sends it to Bob. Bob uses the *exact same* secret key to decrypt the message.
+* **The Analogy:** Think of a traditional padlock. You use a key to lock the padlock, and you must use that exact same key (or an identical copy) to unlock it. Anyone who has the key can both lock and unlock it.
+* **Key Exchange Problem:** The biggest challenge with symmetric encryption is securely sharing the key in the first place. If you send the key over the internet, an interceptor could steal it and read all your messages.
+* **Pros:** It is **very fast** and requires less computing power. It is ideal for encrypting large amounts of data.
+* **Common Algorithms:** AES (Advanced Encryption Standard), DES, 3DES, Blowfish.
+* **Common Use Cases:** Encrypting your hard drive (BitLocker), securing Wi-Fi routers, and streaming video services (like Netflix).
+
+---
+
+### 2. Asymmetric Encryption (The ""Public/Private Key"" Model)
+Also known as Public-Key Cryptography, asymmetric encryption uses **a pair of mathematically related keys**: a **Public Key** and a **Private Key**. 
+
+* **Public Key:** Can be shared openly with anyone. It is used to *encrypt* the data.
+* **Private Key:** Kept secret by the owner. It is the *only* key that can *decrypt* data encrypted by the corresponding public key.
+* **How it works:** If Bob wants to send a secure message to Alice, he looks up Alice’s *public* key and uses it to encrypt the message. Alice receives the message and uses her *secret private* key to decrypt it. Even if someone intercepts the encrypted message and has Alice's public key, they cannot decrypt it without Alice's private key.
+* **The Analogy:** Think of a mailbox with a slot. Anyone on the street (the public) can drop a letter through the slot (encrypting with the public key). However, only the mail carrier who holds the master key (the private key) can open the box and read the letters.
+* **Pros:** It solves the key exchange problem safely—you never have to share your private key. It also allows for **digital signatures** to verify identity.
+* **Cons:** It is **much slower** and computationally heavy compared to symmetric encryption.
+* **Common Algorithms:** RSA, ECC (Elliptic Curve Cryptography), Diffie-Hellman.
+* **Common Use Cases:** HTTPS (secure web browsing), SSL/TLS certificates, cryptocurrency transactions (Bitcoin), and digital signatures.
+
+---
+
+### Summary Comparison Table
+
+| Feature | Symmetric Encryption | Asymmetric Encryption |
+| :--- | :--- | :--- |
+| **Keys used** | One shared key (Secret key) | Two keys (Public and Private keys) |
+| **Speed** | Fast | Slower |
+| **Security of Key Exchange** | Difficult (requires a secure channel beforehand) | Easy (Public keys can be shared openly) |
+| **Data Size** | Good for large amounts of data | Best for small amounts of data (e.g., sharing a symmetric key) |
+| **Primary Use** | Confidentiality of bulk data | Secure communication setup, identity verification, and key exchange |
+
+### How They Work Together in Real Life
+In modern security (like when you visit a secure website via HTTPS), **both methods are used together**:
+1. **Asymmetric encryption** is used first to establish a secure connection and safely exchange a temporary symmetric key.
+2. **Symmetric encryption** is then used for the rest of the session because it is much faster for transferring large amounts of web data back and forth.","The fundamental difference between **symmetric** and **asymmetric** encryption lies in the keys used to lock (encrypt) and unlock (decrypt) the data. 
+
+Here is a breakdown of how they work and how they differ:
+
+---
+
+### 1. Symmetric Encryption (The ""Shared Key"" Model)
+In symmetric encryption, **the same key** is used for both encrypting and decrypting the data. 
+
+* **How it works:** Alice uses a secret key to encrypt a message and sends it to Bob. Bob uses the *exact same* secret key to decrypt the message.
+* **The Analogy:** Think of a traditional padlock. You use a key to lock the padlock, and you must use that exact same key (or an identical copy) to unlock it. Anyone who has the key can both lock and unlock it.
+* **Key Exchange Problem:** The biggest challenge with symmetric encryption is securely sharing the key in the first place. If you send the key over the internet, an interceptor could steal it and read all your messages.
+* **Pros:** It is **very fast** and requires less computing power. It is ideal for encrypting large amounts of data.
+* **Common Algorithms:** AES (Advanced Encryption Standard), DES, 3DES, Blowfish.
+* **Common Use Cases:** Encrypting your hard drive (BitLocker), securing Wi-Fi routers, and streaming video services (like Netflix).
+
+---
+
+### 2. Asymmetric Encryption (The ""Public/Private Key"" Model)
+Also known as Public-Key Cryptography, asymmetric encryption uses **a pair of mathematically related keys**: a **Public Key** and a **Private Key**. 
+
+* **Public Key:** Can be shared openly with anyone. It is used to *encrypt* the data.
+* **Private Key:** Kept secret by the owner. It is the *only* key that can *decrypt* data encrypted by the corresponding public key.
+* **How it works:** If Bob wants to send a secure message to Alice, he looks up Alice’s *public* key and uses it to encrypt the message. Alice receives the message and uses her *secret private* key to decrypt it. Even if someone intercepts the encrypted message and has Alice's public key, they cannot decrypt it without Alice's private key.
+* **The Analogy:** Think of a mailbox with a slot. Anyone on the street (the public) can drop a letter through the slot (encrypting with the public key). However, only the mail carrier who holds the master key (the private key) can open the box and read the letters.
+* **Pros:** It solves the key exchange problem safely—you never have to share your private key. It also allows for **digital signatures** to verify identity.
+* **Cons:** It is **much slower** and computationally heavy compared to symmetric encryption.
+* **Common Algorithms:** RSA, ECC (Elliptic Curve Cryptography), Diffie-Hellman.
+* **Common Use Cases:** HTTPS (secure web browsing), SSL/TLS certificates, cryptocurrency transactions (Bitcoin), and digital signatures.
+
+---
+
+### Summary Comparison Table
+
+| Feature | Symmetric Encryption | Asymmetric Encryption |
+| :--- | :--- | :--- |
+| **Keys used** | One shared key (Secret key) | Two keys (Public and Private keys) |
+| **Speed** | Fast | Slower |
+| **Security of Key Exchange** | Difficult (requires a secure channel beforehand) | Easy (Public keys can be shared openly) |
+| **Data Size** | Good for large amounts of data | Best for small amounts of data (e.g., sharing a symmetric key) |
+| **Primary Use** | Confidentiality of bulk data | Secure communication setup, identity verification, and key exchange |
+
+### How They Work Together in Real Life
+In modern security (like when you visit a secure website via HTTPS), **both methods are used together**:
+1. **Asymmetric encryption** is used first to establish a secure connection and safely exchange a temporary symmetric key.
+2. **Symmetric encryption** is then used for the rest of the session because it is much faster for transferring large amounts of web data back and forth.",sent,,4.83,p33,,,What is the difference between symmetric and asymmetric encryption?,True,What is the difference between symmetric and asymmetric encryption?,0.9854,sent,question
+"May is a fantastic month for team building because the weather is usually warming up, daylight is longer, and people are eager to get outside. 
+
+Here are five diverse team-building ideas for May, ranging from outdoor adventures to creative workshops:
+
+### 1. The ""Spring Clean"" Community Volunteer Day
+* **Vibe:** Purpose-driven, feel-good, outdoor.
+* **The Idea:** Partner with a local community garden, a public park, or an environmental organization (like a local watershed or Keep America Beautiful affiliate) for a morning of outdoor volunteering. Teams can plant spring flowers, mulch trees, or help clean up a community space.
+* **Why it works in May:** May is National Gardening Month and kicks off the spring/summer outdoor season. It gets the team out of the office, boosts morale through altruism, and allows people to bond while working toward a common, non-work goal.
+* **Bonus:** Follow it up with a catered picnic or outdoor lunch.
+
+### 2. An Outdoor ""Amazing Race"" City Scavenger Hunt
+* **Vibe:** Energetic, competitive, exploratory.
+* **The Idea:** Divide the team into small groups and send them out into your city or town with a list of challenges, riddles, and photo prompts (e.g., ""Take a photo reenacting a famous local statue,"" ""Find the oldest menu in this historic district""). Use a scavenger hunt app (like *GooseChase*) to track points and photos in real-time.
+* **Why it works in May:** The weather is usually ideal for walking around outside without the oppressive heat of July or August. It encourages creative problem-solving, laughter, and lets team members discover hidden gems in their local area.
+
+### 3. A ""Grill & Chill"" Cooking Competition
+* **Vibe:** Culinary, relaxed, social.
+* **The Idea:** Host an outdoor cook-off at a local park pavilion with grilling facilities, or rent a venue with outdoor kitchen space. Divide the team into ""gourmet grilling"" squads. Provide a basket of mystery ingredients (along with staples) and give them an hour to grill up the best burger, skewer, or vegetarian dish. Bring in neutral judges to taste-test.
+* **Why it works in May:** It officially inaugurates ""grilling season."" It’s a sensory, fun experience that naturally fosters conversation over food and drinks, and everyone gets to enjoy a great meal afterward.
+
+### 4. A Botanical Garden Tour & Creative Workshop
+* **Vibe:** Relaxing, inspiring, aesthetic.
+* **The Idea:** Take a trip to a local botanical garden, arboretum, or plant nursery. Arrange a guided tour followed by a hands-on workshop, such as a Kokedama (Japanese moss ball) making class, terrarium building, or a floral arrangement workshop. 
+* **Why it works in May:** May is peak blooming season for many plants and flowers, making botanical gardens look and smell incredible. It offers a slower-paced, low-stress environment that is great for mindfulness and mental well-being, and everyone gets to take home a living souvenir.
+
+### 5. An Outdoor Field Day & Yard Games Tournament
+* **Vibe:** Nostalgic, high-energy, playful.
+* **The Idea:** Rent out a local park space or reserve a company courtyard and set up classic adult-friendly field day games. Think cornhole tournaments, giant Jenga, tug-of-war, relay races, and spikeball. Create silly team names and custom bandanas.
+* **Why it works in May:** It taps into childhood nostalgia and levels the playing field—executives and interns alike look silly playing tug-of-war. It’s pure fun, requires very little facilitation compared to complex workshops, and gets everyone moving and laughing together. 
+
+**Pro-Tip for May:** Because weather can still be unpredictable (""April showers bring May flowers""), always have a backup plan (like a covered pavilion or indoor trivia alternative) just in case Mother Nature doesn't cooperate!","May is the ultimate “shoulder season” month—the weather is usually warming up, making it the perfect time to get outside before the summer heat hits, but indoor backup plans are still easy to execute. 
+
+Here are five diverse team-building ideas for May, ranging from outdoor adventures to low-key creative workshops:
+
+### 1. The Outdoor ""Spring Training"" Field Day
+* **Vibe:** Active, nostalgic, and high-energy.
+* **The Idea:** Rent a local park or reserve a company sports field for an afternoon. Ditch the boring corporate icebreakers and lean into nostalgic childhood gym class games: kickball, tug-of-war, relay races, sack races, and cornhole. 
+* **May Advantage:** May weather is usually gorgeous without being sweltering. 
+* **Pro Tip:** Cater it with an upscale picnic (think gourmet food trucks, build-your-own taco bars, and artisanal popsicles) to balance out the physical exertion.
+
+### 2. A Botanical Garden Scavenger Hunt & Picnic
+* **Vibe:** Relaxed, scenic, and intellectually stimulating.
+* **The Idea:** Partner with a local botanical garden, arboretum, or large city park for a customized scavenger hunt. Divide the team into small groups and give them a list of photo challenges, plant trivia, and team poses to complete using their phones within a set time limit. 
+* **May Advantage:** May is peak bloom time for many flowers, trees, and plants, making nature the ultimate backdrop. 
+* **Pro Tip:** Conclude the hunt with a catered outdoor lunch or a wine/cidretasting on the lawn.
+
+### 3. A ""Chopped""-Style Outdoor Cooking Competition
+* **Vibe:** Creative, collaborative, and delicious.
+* **The Idea:** Host an outdoor grill-off or cooking competition (either at a park with public grills or a rented culinary space). Provide teams with a ""mystery basket"" of seasonal May ingredients (like asparagus, strawberries, fresh herbs, and a surprise protein) and watch them compete to create the best dish. 
+* **May Advantage:** It kicks off the official ""grilling season"" and gets people outside working together toward a tangible (and tasty) goal.
+* **Pro Tip:** Bring in a couple of company leaders to act as the ""judges"" who score based on taste, presentation, and teamwork.
+
+### 4. A Community Impact/Volunteer Day
+* **Vibe:** Purpose-driven, bonding, and feel-good.
+* **The Idea:** Dedicate a half-day or full day to giving back. May is a great time for outdoor community service projects, such as helping a local community garden prep for summer planting, cleaning up a local beach or park, or building a playground.
+* **May Advantage:** Non-profits and community organizations often have a backlog of spring-cleaning and outdoor projects needing extra hands after the winter.
+* **Pro Tip:** Working side-by-side on a meaningful physical task naturally breaks down hierarchy and builds strong peer connections.
+
+### 5. A ""Spring Awakening"" DIY Workshop (Terrariums or Kokedama)
+* **Vibe:** Creative, mindful, and tactile.
+* **The Idea:** Bring the outside in by hosting a workshop where team members create their own tabletop terrariums, succulent gardens, or Japanese *kokedama* (moss balls). Hire a local plant boutique or botanical artist to lead the session.
+* **May Advantage:** It taps into the spring theme of growth and renewal. 
+* **Pro Tip:** Everyone gets to take a living desk plant home, serving as a nice, lasting reminder of the event (and it requires very little maintenance).","May is the ultimate “shoulder season” month—the weather is usually warming up, making it the perfect time to get outside before the summer heat hits, but indoor backup plans are still easy to execute. 
+
+Here are five diverse team-building ideas for May, ranging from outdoor adventures to low-key creative workshops:
+
+### 1. The Outdoor ""Spring Training"" Field Day
+* **Vibe:** Active, nostalgic, and high-energy.
+* **The Idea:** Rent a local park or reserve a company sports field for an afternoon. Ditch the boring corporate icebreakers and lean into nostalgic childhood gym class games: kickball, tug-of-war, relay races, sack races, and cornhole. 
+* **May Advantage:** May weather is usually gorgeous without being sweltering. 
+* **Pro Tip:** Cater it with an upscale picnic (think gourmet food trucks, build-your-own taco bars, and artisanal popsicles) to balance out the physical exertion.
+
+### 2. A Botanical Garden Scavenger Hunt & Picnic
+* **Vibe:** Relaxed, scenic, and intellectually stimulating.
+* **The Idea:** Partner with a local botanical garden, arboretum, or large city park for a customized scavenger hunt. Divide the team into small groups and give them a list of photo challenges, plant trivia, and team poses to complete using their phones within a set time limit. 
+* **May Advantage:** May is peak bloom time for many flowers, trees, and plants, making nature the ultimate backdrop. 
+* **Pro Tip:** Conclude the hunt with a catered outdoor lunch or a wine/cidretasting on the lawn.
+
+### 3. A ""Chopped""-Style Outdoor Cooking Competition
+* **Vibe:** Creative, collaborative, and delicious.
+* **The Idea:** Host an outdoor grill-off or cooking competition (either at a park with public grills or a rented culinary space). Provide teams with a ""mystery basket"" of seasonal May ingredients (like asparagus, strawberries, fresh herbs, and a surprise protein) and watch them compete to create the best dish. 
+* **May Advantage:** It kicks off the official ""grilling season"" and gets people outside working together toward a tangible (and tasty) goal.
+* **Pro Tip:** Bring in a couple of company leaders to act as the ""judges"" who score based on taste, presentation, and teamwork.
+
+### 4. A Community Impact/Volunteer Day
+* **Vibe:** Purpose-driven, bonding, and feel-good.
+* **The Idea:** Dedicate a half-day or full day to giving back. May is a great time for outdoor community service projects, such as helping a local community garden prep for summer planting, cleaning up a local beach or park, or building a playground.
+* **May Advantage:** Non-profits and community organizations often have a backlog of spring-cleaning and outdoor projects needing extra hands after the winter.
+* **Pro Tip:** Working side-by-side on a meaningful physical task naturally breaks down hierarchy and builds strong peer connections.
+
+### 5. A ""Spring Awakening"" DIY Workshop (Terrariums or Kokedama)
+* **Vibe:** Creative, mindful, and tactile.
+* **The Idea:** Bring the outside in by hosting a workshop where team members create their own tabletop terrariums, succulent gardens, or Japanese *kokedama* (moss balls). Hire a local plant boutique or botanical artist to lead the session.
+* **May Advantage:** It taps into the spring theme of growth and renewal. 
+* **Pro Tip:** Everyone gets to take a living desk plant home, serving as a nice, lasting reminder of the event (and it requires very little maintenance).",sent,,7.71,p34,,,Give me five ideas for a team building event in May.,True,Give me five ideas for a team building event in May.,0.9575,sent,question
+"Writing a good apple pie recipe introduction is all about tapping into nostalgia, sensory details, and emotion. Apple pie isn’t just food; it’s a cultural symbol of comfort, home, and tradition. 
+
+To write a great intro, you want to make the reader feel warm, hungry, and confident that *your* recipe is worth their time. 
+
+Here is a step-by-step guide, followed by a few templates you can use.
+
+---
+
+### Step-by-Step Ingredients for a Great Intro
+
+1. **The Hook (The Sensory Anchor):** Start with something the reader can immediately smell, taste, or picture. Think of the aroma of cinnamon and butter, or the sound of a golden crust shattering under a fork.
+2. **The ""Why"" (The Story or Philosophy):** Why does this specific recipe exist? What makes it better than the rest? (e.g., *“Too many apple pies turn out soupy. Here’s how we fixed that.”* or *“This recipe has been in my family for three generations.”*)
+3. **The Promise (Build Confidence):** Reassure the baker. Let them know it’s easier than they think, or that the extra step (like making homemade crust) is totally worth it.
+4. **Briefly Highlight the Star Features:** Mention what makes *this* pie special (a secret spice blend, a mix of two different apples, a flaky all-butter crust).
+
+---
+
+### 4 Different Styles of Introductions
+
+Depending on your blog or personal style, choose one of these approaches:
+
+#### Style 1: The Nostalgic Storyteller (Warm & Emotional)
+*Best for family recipes or traditional baking blogs.*
+> ""There is a very specific kind of magic that happens when a homemade apple pie is baking in the oven. That warm, intoxicating blend of cinnamon, brown sugar, and bubbling fruit has a way of drawing everyone straight to the kitchen. This is the exact pie I grew up eating every autumn—loaded with tender, spiced apples and wrapped in a flaky, golden crust that shatters at the touch of a fork. It takes a little time, but I promise the moment you pull it out of the oven, you’ll understand why it’s worth every single minute.""
+
+#### Style 2: The Problem Solver (Practical & Authoritative)
+*Best for food science blogs or cooks who want a foolproof, perfect result.*
+> ""Let’s be honest: nobody wants a sad, soggy apple pie with a pool of watery syrup at the bottom of the pan. After dozens of tests, we’ve finally engineered the ultimate apple pie. By using a clever mix of tart Granny Smiths and sweet Honeycrisps, pre-cooking the filling just enough, and using an all-butter crust, this pie delivers the ultimate balance of structure and flavor. No more runny slices. Just crisp-tender fruit, deep caramel notes, and a crust so flaky it practically melts in your mouth.""
+
+#### Style 3: The Short & Sweet (Modern & Punchy)
+*Best for quick reads, Instagram/TikTok captions, or minimalist recipe sites.*
+> ""Crisp, tart apples tossed in brown sugar and warm spices, nestled inside a buttery, flaky homemade crust. This is the ultimate autumn dessert. Whether you're serving it warm with a scoop of vanilla bean ice cream or sneaking a slice straight from the fridge for breakfast, this classic apple pie never misses.""
+
+#### Style 4: The Seasonal Vibe (Evocative & Cozy)
+*Best for setting a mood (fall, holidays, Sunday baking).*
+> ""Crisp air outside, a steaming mug of coffee in hand, and a warm apple pie cooling on the windowsill—is there any better definition of autumn? This recipe embraces everything we love about traditional baking without any of the fuss. Grab your rolling pin, pick your favorite apples, and let’s make a pie that will make your entire house smell like pure comfort.""
+
+---
+
+### Pro-Tips for Fine-Tuning:
+* **Don't bury the lead:** Keep the intro to **3 to 5 paragraphs maximum**. People want the story, but they still want to get to the recipe!
+* **Include serving suggestions:** Mentioning a scoop of vanilla ice cream, cheddar cheese (for traditionalists!), or a drizzle of caramel at the end of the intro triggers an immediate craving.
+* **Be honest about effort:** If the crust takes time, own it! Bakers appreciate honesty, and it makes the final triumph taste even better.","A great apple pie recipe introduction does more than just list ingredients—it tells a story, evokes nostalgia, and makes the reader’s mouth water before they even see the recipe. 
+
+To write a compelling introduction, aim for **150 to 300 words** and use a mix of sensory details, personal connection, and practical reassurance. 
+
+Here is a step-by-step guide on how to build one, followed by a few templates you can adapt.
+
+---
+
+### Key Elements of a Great Intro
+
+1. **The Hook (Sensory & Emotional):** Start with something relatable. The smell of cinnamon and butter, the sound of a bubbling crust, or a cherished memory of autumn.
+2. **The ""Why This Recipe?"" Factor:** What makes *your* pie special? Is it a secret ingredient (like brown butter, cheddar in the crust, or a splash of bourbon), the specific apple blend, or the fact that it’s surprisingly easy?
+3. **The Texture & Flavor Promise:** Describe the eating experience. Is the filling tart-sweet and jammy, not runny? Is the crust impossibly flaky? 
+4. **The Encouragement:** Baking pie can intimidate beginners. A good intro reassures the reader that they can totally nail this.
+
+---
+
+### 3 Different Styles of Introductions
+
+#### Style 1: The Nostalgic & Cozy (Best for traditional food blogs)
+> *There is something undeniably magical about the smell of an apple pie baking in the oven. It instantly transforms a house into a home, whispering promises of crisp autumn days and cozy Sunday afternoons. This recipe is my holy grail—the culmination of years of rolling, slicing, and tasting. It features a buttery, flaky double crust that shatters at the touch of a fork, cradling a mound of spiced apples that strike the ultimate balance between tart and sweet. Whether you’re baking for Thanksgiving or just a random Tuesday, this is the classic apple pie you’ve been searching for.*
+
+#### Style 2: The Problem-Solver (Best for modern, tested recipes)
+> *Let’s be honest: homemade apple pie has a reputation for being fussy. Nobody wants a soggy bottom crust or a runny, soup-like filling. That’s why I spent weeks perfecting this recipe. By macerating the apples beforehand and using a clever trick with the thickener, we’ve solved the dreaded soggy-bottom dilemma once and for all. What you get is a towering, gorgeously spiced pie with tender fruit and a crust that stays crisp. Grab your rolling pin—we’re making pie the right way.*
+
+#### Style 3: The Short & Sweet (Best for quick reads or social media)
+> *Meet your new favorite dessert. Loaded with warm cinnamon, a hint of nutmeg, and a secret splash of apple cider, this homemade apple pie tastes like pure autumn. Wrapped in an all-butter crust that comes together with zero fuss, it’s easier than you think to bake a bakery-worthy pie right in your own kitchen.*
+
+---
+
+### Pro-Tips for Writing Yours
+
+* **Use Action Verbs & Sensory Words:** Instead of saying ""It tastes good,"" try *“It oozes with caramel-like juices,” “crisp edges,” “fragrant spices,”* or *“melt-in-your-mouth pastry.”*
+* **Keep it Skimmable:** Break up your thoughts into short paragraphs. Readers on mobile devices skim long blocks of text.
+* **Include a Call to Action (Optional):** End with an encouraging sign-off like, *""Let's bake a pie!""* or *""Grab your apron, and let's get started.""*","A great apple pie recipe introduction does more than just list ingredients—it tells a story, evokes nostalgia, and makes the reader’s mouth water before they even see the recipe. 
+
+To write a compelling introduction, aim for **150 to 300 words** and use a mix of sensory details, personal connection, and practical reassurance. 
+
+Here is a step-by-step guide on how to build one, followed by a few templates you can adapt.
+
+---
+
+### Key Elements of a Great Intro
+
+1. **The Hook (Sensory & Emotional):** Start with something relatable. The smell of cinnamon and butter, the sound of a bubbling crust, or a cherished memory of autumn.
+2. **The ""Why This Recipe?"" Factor:** What makes *your* pie special? Is it a secret ingredient (like brown butter, cheddar in the crust, or a splash of bourbon), the specific apple blend, or the fact that it’s surprisingly easy?
+3. **The Texture & Flavor Promise:** Describe the eating experience. Is the filling tart-sweet and jammy, not runny? Is the crust impossibly flaky? 
+4. **The Encouragement:** Baking pie can intimidate beginners. A good intro reassures the reader that they can totally nail this.
+
+---
+
+### 3 Different Styles of Introductions
+
+#### Style 1: The Nostalgic & Cozy (Best for traditional food blogs)
+> *There is something undeniably magical about the smell of an apple pie baking in the oven. It instantly transforms a house into a home, whispering promises of crisp autumn days and cozy Sunday afternoons. This recipe is my holy grail—the culmination of years of rolling, slicing, and tasting. It features a buttery, flaky double crust that shatters at the touch of a fork, cradling a mound of spiced apples that strike the ultimate balance between tart and sweet. Whether you’re baking for Thanksgiving or just a random Tuesday, this is the classic apple pie you’ve been searching for.*
+
+#### Style 2: The Problem-Solver (Best for modern, tested recipes)
+> *Let’s be honest: homemade apple pie has a reputation for being fussy. Nobody wants a soggy bottom crust or a runny, soup-like filling. That’s why I spent weeks perfecting this recipe. By macerating the apples beforehand and using a clever trick with the thickener, we’ve solved the dreaded soggy-bottom dilemma once and for all. What you get is a towering, gorgeously spiced pie with tender fruit and a crust that stays crisp. Grab your rolling pin—we’re making pie the right way.*
+
+#### Style 3: The Short & Sweet (Best for quick reads or social media)
+> *Meet your new favorite dessert. Loaded with warm cinnamon, a hint of nutmeg, and a secret splash of apple cider, this homemade apple pie tastes like pure autumn. Wrapped in an all-butter crust that comes together with zero fuss, it’s easier than you think to bake a bakery-worthy pie right in your own kitchen.*
+
+---
+
+### Pro-Tips for Writing Yours
+
+* **Use Action Verbs & Sensory Words:** Instead of saying ""It tastes good,"" try *“It oozes with caramel-like juices,” “crisp edges,” “fragrant spices,”* or *“melt-in-your-mouth pastry.”*
+* **Keep it Skimmable:** Break up your thoughts into short paragraphs. Readers on mobile devices skim long blocks of text.
+* **Include a Call to Action (Optional):** End with an encouraging sign-off like, *""Let's bake a pie!""* or *""Grab your apron, and let's get started.""*",sent,,6.56,p35,,,How do I write a good apple pie recipe introduction?,True,How do I write a good apple pie recipe introduction?,0.9691,sent,question
+"Imagine you want to share a list of medical records with researchers, but you want to protect people's privacy. 
+
+If you just delete names, people can still be identified by combining a few clues. For example, *“The only 42-year-old male living in the 90210 zip code who has diabetes”* is very easy to look up.
+
+**k-anonymity** is a rule to prevent this. 
+
+The ""k"" stands for a number (like 3, 5, or 10). The rule says that **every person in the dataset must be completely indistinguishable from at least *k*-1 other people.**
+
+### How it works (An Example)
+
+Let's say we set **$k = 3$**. 
+
+Instead of exact ages and zip codes, we group the data into ranges:
+* **Bad (No anonymity):** John, Age 42, Zip 90210, Diabetes. (Too specific!)
+* **Good (3-Anonymity):** Male, Age 40–50, Zip 902xx, Diabetes. 
+
+Because of this grouping, John is now hidden in a crowd. If a nosy person tries to find John, they will find **at least 3 people** who match that exact description. They can't tell which one is John. 
+
+### In Short
+K-anonymity means: **""Hide me in a crowd of at least *k* people.""** The bigger the $k$, the safer the data, but the less detailed the information becomes for researchers.","Imagine you are a researcher who wants to share hospital data with the public. You want to help medical science, but you also want to protect your patients' privacy. 
+
+If you just delete their names, people can still often figure out who is who by looking at a combination of other details—like their age, gender, and ZIP code. 
+
+**K-anonymity** is a simple rule to prevent this. 
+
+The **""k""** stands for a number (like 5, or 10, or 20). The rule is: **Everyone in the shared dataset must be completely indistinguishable from at least *k-1* other people.** 
+
+In other words, you shouldn't be able to single anyone out. Everyone must blend into a crowd of at least size *k*.
+
+---
+
+### A Simple Example (with $k = 3$)
+
+Let's say you have this private data:
+
+| Name | Age | City | Disease |
+| :--- | :--- | :--- | :--- |
+| Alice | 25 | New York | Flu |
+| Bob | 27 | New York | Flu |
+| Charlie | 29 | New York | Cancer |
+| David | 42 | Boston | Diabetes |
+
+If you just remove the names, someone might know David is 42 and lives in Boston, and instantly learn he has diabetes. That is a privacy leak.
+
+To achieve **3-anonymity** ($k = 3$), you have to alter the data (usually by rounding numbers or making categories broader) so that **every unique combination of traits appears at least 3 times**. 
+
+You might change the table to look like this:
+
+| Age | City | Disease |
+| :--- | :--- | :--- |
+| 20–35 | New York | Flu |
+| 20–35 | New York | Flu |
+| 20–35 | New York | Cancer |
+| 40–60 | Massachusetts | Diabetes |
+
+Wait, the last one only appears *once*. That breaks the rule! So you have to generalize the data even more until every row has at least 2 identical twins in the dataset.
+
+---
+
+### How do we achieve it?
+
+Usually, we use two tricks:
+1. **Generalization:** Making data less specific. Instead of saying someone is ""27,"" you say ""in their 20s."" Instead of a exact ZIP code, you just give the state.
+2. **Suppression:** If someone is just too unique (like a 105-year-old astronaut living in a tiny town), you might just erase their row entirely so they don't give away the game.
+
+### The Catch
+While $k$-anonymity is great, it isn't perfect. If all 3 people in the ""indistinguishable crowd"" happen to have the exact same rare disease, an attacker instantly knows everyone in that group has it. That is why scientists have invented even stricter rules (like *l-diversity* and *differential privacy*), but $k$-anonymity is the foundational first step.","Imagine you are a researcher who wants to share hospital data with the public. You want to help medical science, but you also want to protect your patients' privacy. 
+
+If you just delete their names, people can still often figure out who is who by looking at a combination of other details—like their age, gender, and ZIP code. 
+
+**K-anonymity** is a simple rule to prevent this. 
+
+The **""k""** stands for a number (like 5, or 10, or 20). The rule is: **Everyone in the shared dataset must be completely indistinguishable from at least *k-1* other people.** 
+
+In other words, you shouldn't be able to single anyone out. Everyone must blend into a crowd of at least size *k*.
+
+---
+
+### A Simple Example (with $k = 3$)
+
+Let's say you have this private data:
+
+| Name | Age | City | Disease |
+| :--- | :--- | :--- | :--- |
+| Alice | 25 | New York | Flu |
+| Bob | 27 | New York | Flu |
+| Charlie | 29 | New York | Cancer |
+| David | 42 | Boston | Diabetes |
+
+If you just remove the names, someone might know David is 42 and lives in Boston, and instantly learn he has diabetes. That is a privacy leak.
+
+To achieve **3-anonymity** ($k = 3$), you have to alter the data (usually by rounding numbers or making categories broader) so that **every unique combination of traits appears at least 3 times**. 
+
+You might change the table to look like this:
+
+| Age | City | Disease |
+| :--- | :--- | :--- |
+| 20–35 | New York | Flu |
+| 20–35 | New York | Flu |
+| 20–35 | New York | Cancer |
+| 40–60 | Massachusetts | Diabetes |
+
+Wait, the last one only appears *once*. That breaks the rule! So you have to generalize the data even more until every row has at least 2 identical twins in the dataset.
+
+---
+
+### How do we achieve it?
+
+Usually, we use two tricks:
+1. **Generalization:** Making data less specific. Instead of saying someone is ""27,"" you say ""in their 20s."" Instead of a exact ZIP code, you just give the state.
+2. **Suppression:** If someone is just too unique (like a 105-year-old astronaut living in a tiny town), you might just erase their row entirely so they don't give away the game.
+
+### The Catch
+While $k$-anonymity is great, it isn't perfect. If all 3 people in the ""indistinguishable crowd"" happen to have the exact same rare disease, an attacker instantly knows everyone in that group has it. That is why scientists have invented even stricter rules (like *l-diversity* and *differential privacy*), but $k$-anonymity is the foundational first step.",sent,,5.15,p36,,,Explain k-anonymity in simple words.,True,Explain k-anonymity in simple words.,0.9502,sent,question
+"Securing user passwords is one of the most critical responsibilities for a web developer. If done incorrectly, a database breach can expose your users to credential stuffing attacks across the entire web.
+
+Here are the industry best practices for password storage in a modern web application, categorized by the development lifecycle.
+
+---
+
+### 1. Never Store Plaintext Passwords
+This is the cardinal rule. Passwords must **never** be stored in plaintext. If an attacker (or an employee) gains access to your database, they should not be able to read the users' actual passwords.
+
+### 2. Use a Strong, Adaptive Hashing Algorithm
+You should never use fast general-purpose cryptographic hashes like **MD5, SHA-1, or SHA-256** for passwords. These algorithms are designed to be fast, which makes them trivial for attackers to crack using modern GPUs and rainbow tables.
+
+Instead, use **slow, adaptive hashing algorithms** specifically designed for password storage. These algorithms allow you to increase the ""work factor"" (computational cost) as hardware gets faster.
+
+*   **Argon2id (Recommended):** Currently considered the gold standard (winner of the Password Hashing Competition). It resists GPU-based cracking and protects against side-channel attacks.
+*   **bcrypt:** A time-tested, highly reliable industry standard. 
+*   **PBKDF2:** A strong alternative, especially if required by compliance standards (like FIPS), provided the iteration count is set high enough.
+
+### 3. Always Use a Salt
+A **salt** is a random string added to the password before it is hashed. 
+*   **Why it matters:** If two users have the same password (e.g., ""Password123""), they would normally have the same hash. A salt ensures that every password hash is unique, completely neutralizing **rainbow table attacks**.
+*   **Implementation:** Modern hashing libraries (like bcrypt or Argon2) generate and manage cryptographically secure salts automatically. You simply store the salt alongside the resulting hash in the database.
+
+### 4. Implement Pepper (Optional, but Recommended for High Security)
+A **pepper** is a secret string added to all passwords before hashing, similar to a salt, but with one major difference: **the pepper is kept secret from the database.**
+*   **How it works:** The pepper is typically stored in an environment variable or a hardware security module (HSM), separate from the database.
+*   **Why it matters:** If your database is compromised, the attacker still cannot crack the passwords without also stealing the pepper from your application server.
+
+### 5. Tune the Work Factor (Cost Factor)
+Slow hash functions allow you to configure how much CPU/memory is required to compute a hash. 
+*   As hardware improves over time, you should periodically increase the cost factor (e.g., increasing the rounds in bcrypt or memory usage in Argon2) to keep cracking computationally expensive for attackers.
+*   *Rule of thumb:* Set the cost as high as possible without causing noticeable latency or performance issues for legitimate users during login (aim for a hash time of roughly 100–500 milliseconds).
+
+### 6. Do Not Roll Your Own Crypto
+Cryptographic implementations are notoriously difficult to get right. 
+*   **Use established libraries:** Use reputable, well-audited libraries built into your language or framework.
+    *   *Node.js:* `bcrypt` or `argon2`
+    *   *Python:* `bcrypt` or `argon2-cffi` (via libraries like Passlib or Django's built-in hasher)
+    *   *PHP:* `password_hash()` (uses bcrypt/Argon2 natively)
+    *   *Java:* Spring Security Crypto or jBCrypt
+
+### 7. Enforce Strong Password Policies (Sensibly)
+While complexity rules (e.g., ""must contain a symbol, a number, and a capital letter"") often lead to predictable patterns (like `P@ssword1`), you should enforce:
+*   **Minimum length:** At least 10–12 characters (length is much more important than complexity).
+*   **Breached password checks:** Integrate with services like **Have I Been Pwned (HIBP)** to check new or changed passwords against a database of known leaked credentials, blocking users from choosing compromised passwords.
+
+### 8. Secure Transport (HTTPS)
+Never transmit passwords in plaintext over the network. Always enforce **HTTPS** using TLS (Transport Layer Security) so that passwords cannot be intercepted via man-in-the-middle (MITM) attacks during registration or login.
+
+### Summary Checklist for Database Storage
+When you look at your `users` table, a secure password record should look something like this:
+
+| username | password_hash |
+| :--- | :--- |
+| alice | `$argon2id$v=19$m=65536,t=3,p=4$c2FsdHNhbHQ$R...` |
+
+*(Note: The string above includes the algorithm identifier, cost parameters, salt, and hash all bundled together by the hashing library).*","Proper password storage is one of the most critical aspects of web application security. If done incorrectly, a database breach can lead to the compromise of user accounts across the entire web.
+
+Here are the industry-standard best practices for password storage, based on guidelines from organizations like OWASP (Open Worldwide Application Security Project) and NIST (National Institute of Standards and Technology).
+
+---
+
+### 1. Never Store Plaintext Passwords
+Passwords should **never** be stored in plaintext. If an attacker gains access to your database, plaintext passwords are instantly compromised. 
+
+### 2. Never Use Cryptographic Hash Functions (MD5, SHA-1, SHA-256)
+Standard hashing algorithms like MD5, SHA-1, and even SHA-256 are **not designed for passwords**. They are designed to be fast. Because computers can calculate billions of hashes per second, attackers can easily use ""brute force"" or ""rainbow tables"" to reverse these hashes.
+
+### 3. Use a Specialized Password Hashing Algorithm
+You must use a slow, salted, and computationally expensive cryptographic algorithm specifically designed for password hashing. The industry-recommended algorithms are:
+
+*   **Argon2id (Recommended by OWASP):** Currently the winner of the Password Hashing Competition. It resists GPU-based cracking attacks and allows you to tune memory consumption.
+*   **bcrypt:** A tried-and-tested algorithm based on the Blowfish cipher. It has a ""work factor"" (cost factor) that can be increased as computers get faster.
+*   **PBKDF2:** A standard algorithm (used in FIPS-compliant systems) that applies a pseudorandom function to the password along with a salt and repeats the process thousands of times.
+
+*Note: Always use libraries maintained by security experts rather than trying to implement these algorithms yourself.*
+
+### 4. Always Use a Unique Salt
+A **salt** is a random string of data added to the password before it is hashed. 
+*   **Why?** If two users have the same password (e.g., ""Password123""), they would normally have the same hash. A salt ensures that every password hash is unique, completely neutralizing ""rainbow table"" pre-computed attacks.
+*   **Implementation:** The hashing libraries mentioned above (Argon2, bcrypt, PBKDF2) generate and store the salt automatically as part of the resulting hash string. Never reuse salts across users.
+
+### 5. Tune the ""Cost"" Factor
+Algorithms like Argon2 and bcrypt allow you to configure a ""work factor"" or ""cost""—the amount of time and memory required to compute a hash.
+*   **Best Practice:** Set the cost as high as your server hardware can handle without degrading user experience during login (usually aiming for a hashing time of around 0.5 to 1 second per request). As server hardware improves over the years, you should gradually increase this cost.
+
+### 6. Do Not Implement Custom Hashing Schemes
+""Security through obscurity"" does not work. Do not try to invent your own password storage scheme (e.g., combining MD5 with a secret pepper and reversing the string). Stick to recognized, peer-reviewed standards.
+
+### 7. Handle Password Requirements Wisely
+Modern NIST guidelines focus on **length over complexity** and ban mandatory periodic resets (unless compromise is suspected).
+*   **Minimum length:** At least 8 characters (ideally 12+).
+*   **Maximum length:** Allow long passwords (at least 64+ characters) and do not arbitrarily truncate them.
+*   **Allow all characters:** Permit spaces, emojis, and special characters.
+*   **Check against breached password lists:** Implement a check (e.g., using the Have I Been Pwned API) to prevent users from choosing passwords that are already known to be compromised.
+
+### Summary Checklist for Implementation
+
+| Language/Platform | Recommended Library / Function |
+| :--- | :--- |
+| **Node.js** | `argon2` or `bcrypt` |
+| **Python** | `argon2-cffi` or `bcrypt` |
+| **PHP** | `password_hash()` (Uses bcrypt/Argon2 by default) |
+| **Java** | Spring Security Crypto (`BCryptPasswordEncoder` or `Argon2PasswordEncoder`) |
+| **Go** | `golang.org/x/crypto/argon2` or `golang.org/x/crypto/bcrypt` |","Proper password storage is one of the most critical aspects of web application security. If done incorrectly, a database breach can lead to the compromise of user accounts across the entire web.
+
+Here are the industry-standard best practices for password storage, based on guidelines from organizations like OWASP (Open Worldwide Application Security Project) and NIST (National Institute of Standards and Technology).
+
+---
+
+### 1. Never Store Plaintext Passwords
+Passwords should **never** be stored in plaintext. If an attacker gains access to your database, plaintext passwords are instantly compromised. 
+
+### 2. Never Use Cryptographic Hash Functions (MD5, SHA-1, SHA-256)
+Standard hashing algorithms like MD5, SHA-1, and even SHA-256 are **not designed for passwords**. They are designed to be fast. Because computers can calculate billions of hashes per second, attackers can easily use ""brute force"" or ""rainbow tables"" to reverse these hashes.
+
+### 3. Use a Specialized Password Hashing Algorithm
+You must use a slow, salted, and computationally expensive cryptographic algorithm specifically designed for password hashing. The industry-recommended algorithms are:
+
+*   **Argon2id (Recommended by OWASP):** Currently the winner of the Password Hashing Competition. It resists GPU-based cracking attacks and allows you to tune memory consumption.
+*   **bcrypt:** A tried-and-tested algorithm based on the Blowfish cipher. It has a ""work factor"" (cost factor) that can be increased as computers get faster.
+*   **PBKDF2:** A standard algorithm (used in FIPS-compliant systems) that applies a pseudorandom function to the password along with a salt and repeats the process thousands of times.
+
+*Note: Always use libraries maintained by security experts rather than trying to implement these algorithms yourself.*
+
+### 4. Always Use a Unique Salt
+A **salt** is a random string of data added to the password before it is hashed. 
+*   **Why?** If two users have the same password (e.g., ""Password123""), they would normally have the same hash. A salt ensures that every password hash is unique, completely neutralizing ""rainbow table"" pre-computed attacks.
+*   **Implementation:** The hashing libraries mentioned above (Argon2, bcrypt, PBKDF2) generate and store the salt automatically as part of the resulting hash string. Never reuse salts across users.
+
+### 5. Tune the ""Cost"" Factor
+Algorithms like Argon2 and bcrypt allow you to configure a ""work factor"" or ""cost""—the amount of time and memory required to compute a hash.
+*   **Best Practice:** Set the cost as high as your server hardware can handle without degrading user experience during login (usually aiming for a hashing time of around 0.5 to 1 second per request). As server hardware improves over the years, you should gradually increase this cost.
+
+### 6. Do Not Implement Custom Hashing Schemes
+""Security through obscurity"" does not work. Do not try to invent your own password storage scheme (e.g., combining MD5 with a secret pepper and reversing the string). Stick to recognized, peer-reviewed standards.
+
+### 7. Handle Password Requirements Wisely
+Modern NIST guidelines focus on **length over complexity** and ban mandatory periodic resets (unless compromise is suspected).
+*   **Minimum length:** At least 8 characters (ideally 12+).
+*   **Maximum length:** Allow long passwords (at least 64+ characters) and do not arbitrarily truncate them.
+*   **Allow all characters:** Permit spaces, emojis, and special characters.
+*   **Check against breached password lists:** Implement a check (e.g., using the Have I Been Pwned API) to prevent users from choosing passwords that are already known to be compromised.
+
+### Summary Checklist for Implementation
+
+| Language/Platform | Recommended Library / Function |
+| :--- | :--- |
+| **Node.js** | `argon2` or `bcrypt` |
+| **Python** | `argon2-cffi` or `bcrypt` |
+| **PHP** | `password_hash()` (Uses bcrypt/Argon2 by default) |
+| **Java** | Spring Security Crypto (`BCryptPasswordEncoder` or `Argon2PasswordEncoder`) |
+| **Go** | `golang.org/x/crypto/argon2` or `golang.org/x/crypto/bcrypt` |",sent,,5.64,p37,,,What are good practices for password storage in a web application?,True,What are good practices for password storage in a web application?,0.9618,sent,question
+"When choosing between **Python** and **Java** for backend development, you are looking at two of the most popular and battle-tested ecosystems in the world. However, they have vastly different philosophies, performance profiles, and use cases.
+
+Here is a comprehensive comparison of Python and Java for backend development across key categories.
+
+---
+
+### 1. Performance and Speed
+*   **Java:** Java is a compiled-to-bytecode language that runs on the Java Virtual Machine (JVM) and uses Just-In-Time (JIT) compilation. It is exceptionally fast, highly optimized, and handles high-throughput, low-latency systems with ease.
+*   **Python:** Python is an interpreted language (though it compiles to bytecode under the hood). Due to the Global Interpreter Lock (GIL) and dynamic typing, Python is significantly slower than Java in raw computational performance. 
+*   **Winner:** **Java**. For CPU-intensive tasks and massive scale, Java outperforms Python.
+
+### 2. Ecosystem and Frameworks
+*   **Java:** Java has a massive, mature ecosystem. 
+    *   *Frameworks:* **Spring Boot** is the undisputed king of Java backend development, offering enterprise-grade security, dependency injection, and microservices support. Other options include Quarkus and Micronaut.
+    *   *Strengths:* Enterprise integration, robustness, backward compatibility.
+*   **Python:** Python’s ecosystem is famous for its simplicity and versatility, dominating not just the web, but also AI/ML and data science.
+    *   *Frameworks:* **Django** (""batteries-included"" for large apps) and **FastAPI** (modern, async, high performance, great for APIs) are the primary choices, along with the lightweight **Flask**.
+    *   *Strengths:* Rapid development, seamless integration with AI/ML libraries (TensorFlow, PyTorch).
+*   **Winner:** **Tie** (Depends on the domain. Spring Boot is more standardized for enterprise, while Python offers faster setup and AI integration).
+
+### 3. Typing and Code Maintenance
+*   **Java:** Java is strictly and statically typed. Errors are caught at compile-time rather than runtime. While this requires more boilerplate code, it makes large codebases much easier to refactor and maintain by large teams.
+*   **Python:** Python is dynamically typed. This allows for rapid prototyping and writing less code, but it can lead to runtime errors that are harder to catch without rigorous automated testing (though modern Python supports optional type hinting).
+*   **Winner:** **Java** for large enterprise teams; **Python** for speed and startups.
+
+### 4. Development Speed and Ease of Use
+*   **Java:** Java is notoriously verbose. You often have to write a lot of boilerplate code (getters, setters, explicit configurations) to get things running, though Spring Boot has reduced this significantly.
+*   **Python:** Python reads like English. It prioritizes developer ergonomics, allowing you to build features in a fraction of the time it takes in Java. 
+*   **Winner:** **Python**. 
+
+### 5. Concurrency and Scalability
+*   **Java:** Java was built for concurrency. Its multi-threading model is powerful, and with Project Loom (virtual threads introduced in recent Java versions), handling millions of concurrent connections has become even easier.
+*   **Python:** Python traditionally struggled with multi-threading due to the GIL (Global Interpreter Lock). However, modern Python handles concurrency very well using asynchronous programming (`asyncio`), especially with frameworks like FastAPI.
+*   **Winner:** **Java**. It handles heavy multi-threaded workloads more natively.
+
+---
+
+### Summary Comparison Table
+
+| Feature | Python | Java |
+| :--- | :--- | :--- |
+| **Typing** | Dynamic | Static |
+| **Execution** | Interpreted (Bytecode) | Compiled to Bytecode (JVM) |
+| **Primary Frameworks** | Django, FastAPI, Flask | Spring Boot, Quarkus |
+| **Performance** | Moderate (Good enough for most web apps) | High (Excellent for high-throughput) |
+| **Development Speed** | Very Fast | Moderate to Slow (more boilerplate) |
+| **AI / Machine Learning** | Industry Standard | Limited / Catching up |
+| **Enterprise Adoption** | High (Startups, SaaS, AI-heavy companies) | Extremely High (Banking, Fintech, Fortune 500) |
+
+---
+
+### When to Choose Python?
+Choose Python for your backend if:
+1.  **Speed to market is your priority:** You are building an MVP or startup and need to ship features quickly.
+2.  **You are integrating AI/ML:** Your backend needs to serve machine learning models, natural language processing (NLP), or data pipelines (Python is the undisputed king here).
+3.  **Your team prefers clean syntax:** You want a codebase that is easy for junior developers or non-backend specialists to read and contribute to.
+4.  *Ideal Stack:* **FastAPI** or **Django** + PostgreSQL + Redis.
+
+### When to Choose Java?
+Choose Java for your backend if:
+1.  **You are building an enterprise system:** You are working in banking, insurance, e-commerce, or large-scale SaaS where strict security, stability, and decades of proven reliability are required.
+2.  **You have massive scale and high concurrency:** You need to handle millions of requests with strict latency requirements.
+3.  **You have large engineering teams:** Static typing and strict architectural patterns (like Spring Boot) keep large teams from stepping on each other's toes.
+4.  *Ideal Stack:* **Spring Boot** + Hibernate/JPA + PostgreSQL + Kafka.","It looks like you've provided a prompt fragment or the beginning of a task involving **Compare Python** (Organization 1) and **Java** (Java) in the context of backend development. 
+
+How can I help you with this? For example, I can:
+
+1. **Write a fictional scenario or case study** involving Java working on backend development for Compare Python.
+2. **Draft technical documentation, job descriptions, or project proposals** featuring these placeholders.
+3. **Generate code snippets, architecture designs, or API documentation** tailored to a project they might be working on.
+4. **Anonymize or de-identify code/logs** where you need to replace real names and companies with Compare Python and Java.
+
+Please let me know what you would like me to do!","It looks like you've provided a prompt fragment or the beginning of a task involving **ORG_1** (Organization 1) and **PERSON_1** (Person 1) in the context of backend development. 
+
+How can I help you with this? For example, I can:
+
+1. **Write a fictional scenario or case study** involving PERSON_1 working on backend development for ORG_1.
+2. **Draft technical documentation, job descriptions, or project proposals** featuring these placeholders.
+3. **Generate code snippets, architecture designs, or API documentation** tailored to a project they might be working on.
+4. **Anonymize or de-identify code/logs** where you need to replace real names and companies with ORG_1 and PERSON_1.
+
+Please let me know what you would like me to do!",sent,Compare Python (ORG); Java (PERSON),5.16,p38,,,Compare Python and Java for backend development.,True,ORG_1 and PERSON_1 for backend development.,0.7396,sent,question
+"Preparing for a salary negotiation is 90% research and preparation, and 10% execution. Walking into a negotiation with data and a clear strategy dramatically increases your chances of getting what you’re worth. 
+
+Here is a step-by-step guide on how to prepare:
+
+---
+
+### Step 1: Know Your Market Value (Data Gathering)
+Never rely on feelings or what you *think* the job pays. You need objective data.
+*   **Use Salary Aggregators:** Check sites like **Glassdoor, PayScale, Salary.com, and BuiltIn** (for tech). Filter by your specific job title, location (or remote), and years of experience.
+*   **Industry-Specific Reports:** Look for annual salary guides published by major recruiting firms like Robert Half, Michael Page, or Hays.
+*   **Leverage Your Network:** Talk discreetly to peers in similar roles at other companies. Ask, *""What is the going rate for someone with X years of experience in this market?""*
+*   **Define Your Range:** Based on your research, determine three numbers:
+    1.  **The Target:** What you realistically expect to get (based on data).
+    2.  **The Dream Number:** The high end of the market rate.
+    3.  **The Walk-Away Number:** The absolute minimum you are willing to accept. *Never share this number with the employer.*
+
+### Step 2: Build Your ""Value Package""
+Employers don’t pay you based on how much you *need*; they pay you based on the **problem you solve** and the **value you create**.
+*   **List Your Achievements:** Write down specific ways you’ve saved money, made money, increased efficiency, or led successful projects in past roles. Quantify them with numbers whenever possible (e.g., *""Managed a budget of $50k,""* *""Increased sales by 15%""*).
+*   **Highlight Rare Skills:** Do you have a certification, speak a foreign language, or know a software program that is hard to find in the current market? Make a note of it.
+*   **Connect to the Future:** Be ready to articulate how your skills will help *this specific company* reach its current goals.
+
+### Step 3: Understand the Full Compensation Package
+Salary is important, but it’s only one piece of the puzzle. If the company has strict limits on base salary, you can negotiate other perks. Make a wishlist of what matters most to you:
+*   **Cash:** Signing bonus, annual performance bonus, relocation assistance.
+*   **Equity/Ownership:** Stock options or RSUs (Restricted Stock Units).
+*   **Time Off:** Extra vacation days or flexible/remote work arrangements.
+*   **Professional Development:** A budget for conferences, courses, or certifications.
+*   **Title:** Sometimes a higher job title (e.g., ""Senior Manager"" instead of ""Manager"") carries long-term value that outweighs a small salary bump.
+
+### Step 4: Practice Your Script
+Anxiety often comes from the unknown. Writing down and rehearsing what you will say takes the emotion out of the process.
+*   **Timing is Key:** Wait until you have an **official, written offer** in hand before negotiating. Never negotiate during the initial screening interview.
+*   **Express Enthusiasm First:** Always start by expressing your excitement for the role and the company.
+*   **Use the ""Bracket"" Technique:** When they ask for your expectations, give a range where your *target* is the bottom of the range. (e.g., If you want $90k, say ""$95,000 to $105,000"").
+*   **Keep it Collaborative:** Frame it as solving a problem together, not as an ultimatum.
+
+> **Example Script:**
+> *""Thank you so much for the offer. I am genuinely excited about the prospect of joining the team and contributing to [specific project/goal]. Based on my research of the current market and the value I plan to bring in terms of [Skill A] and [Skill B], I was looking for a base salary closer to [Target Number]. Is there flexibility to get us closer to that range?""*
+
+### Step 5: Master Your Mindset
+*   **Remember, they want you:** By the time an offer is made, the company has likely interviewed dozens of people, spent thousands of dollars, and fallen in love with you. They *want* you to say yes. Negotiating professionally will not cause them to revoke the offer.
+*   **Silence is Power:** After you state your counter-offer, **stop talking**. Let the employer respond. Resist the urge to fill the silence by apologizing or backtracking.
+*   **Get it in Writing:** Once you agree on a new number or package, ask for an updated offer letter reflecting the changes before you sign.","Preparing for a salary negotiation is 90% about data and 10% about delivery. The goal is to make it a collaborative problem-solving conversation, not an adversarial one. 
+
+Here is a step-by-step guide to preparing effectively:
+
+---
+
+### Phase 1: Know Your Worth (Data Collection)
+Do not guess your market value; prove it with research.
+
+1. **Benchmark the Role:** Look up salary data for your exact title, experience level, and geographic location (or remote). Use multiple sources to get an accurate range:
+   * **Free/Crowdsourced:** Glassdoor, PayScale, Levels.fyi (great for tech), Indeed.
+   * **Professional Networks:** LinkedIn Salary Insights.
+   * **Industry Specific:** Look at salary surveys published by recruiters or trade associations in your field.
+2. **Assess Total Compensation:** Base salary is only part of the equation. Decide what else matters to you:
+   * Bonuses (signing, performance, retention)
+   * Equity / Stock options
+   * PTO (Paid Time Off) / Flexible working arrangements
+   * Professional development budget (conferences, courses)
+   * Extra vacation days or flexible hours
+
+### Phase 2: Define Your Numbers
+Establish three numbers before you go into the meeting:
+1. **The Dream Number:** The absolute highest reasonable figure based on your research. (Aim slightly above market if you bring unique skills).
+2. **The Target Number:** What you realistically expect and would happily accept.
+3. **The Walk-Away Number (Bottom Line):** The absolute minimum you will accept. If they offer below this, you are prepared to politely decline or negotiate non-monetary perks instead.
+
+### Phase 3: Build Your ""Value Proposition""
+Employers don’t pay you more because you *need* more money; they pay you more because you *generate* or *save* more value. Prepare a ""brag document"" or mental list of your achievements:
+* **Quantifiable Results:** Did you increase sales by 15%? Save the company 10 hours a week? Manage a budget of $50k? Use numbers.
+* **Scope Creep:** Have you taken on responsibilities outside your original job description? 
+* **Market Scarcity:** Do you have a hard-to-find certification, software skill, or language?
+
+### Phase 4: Practice Your Script
+Roleplay the conversation out loud. It feels awkward, but it trains your mouth to say numbers without stammering or apologizing.
+
+* **If they ask for your current salary:** (Check local laws first—in many places, employers legally cannot ask this). Deflect by focusing on the future: *""I’m looking for a total compensation package in the range of [X to Y], based on my research for this market and the value I plan to bring.""*
+* **When they make an initial offer:** Never accept on the spot. Even if it’s a great offer, say: *""Thank you so much for the offer; I’m really excited about this opportunity. Can you send over the formal written offer so I can review the details, and we can touch base on [tomorrow / in two days]?""*
+* **When you make your counteroffer:** Frame it positively. *""Based on my experience, the current market data for this role, and the specific impact I plan to make regarding [Project X], I was hoping we could look at a base salary of [Target Number].""*
+
+---
+
+### Pro-Tips for Success
+* **Keep it positive and collaborative:** Frame yourself and the employer on the same team, trying to figure out how to make this work. Use phrases like, *""How can we get this to [Target Number]?""* rather than demands like, *""I need more money.""*
+* **Silence is your friend:** Once you state your counteroffer, **stop talking.** Do not justify it further, do not apologize, and do not fill the silence. Let them respond.
+* **Get it in writing:** Once you agree on a number, ensure it is put into a formal written offer letter before you sign or quit your current job.
+
+**Are you preparing for a new job offer or a raise at your current company?** Let me know, and I can tailor specific scripts for your situation!","Preparing for a salary negotiation is 90% about data and 10% about delivery. The goal is to make it a collaborative problem-solving conversation, not an adversarial one. 
+
+Here is a step-by-step guide to preparing effectively:
+
+---
+
+### Phase 1: Know Your Worth (Data Collection)
+Do not guess your market value; prove it with research.
+
+1. **Benchmark the Role:** Look up salary data for your exact title, experience level, and geographic location (or remote). Use multiple sources to get an accurate range:
+   * **Free/Crowdsourced:** Glassdoor, PayScale, Levels.fyi (great for tech), Indeed.
+   * **Professional Networks:** LinkedIn Salary Insights.
+   * **Industry Specific:** Look at salary surveys published by recruiters or trade associations in your field.
+2. **Assess Total Compensation:** Base salary is only part of the equation. Decide what else matters to you:
+   * Bonuses (signing, performance, retention)
+   * Equity / Stock options
+   * PTO (Paid Time Off) / Flexible working arrangements
+   * Professional development budget (conferences, courses)
+   * Extra vacation days or flexible hours
+
+### Phase 2: Define Your Numbers
+Establish three numbers before you go into the meeting:
+1. **The Dream Number:** The absolute highest reasonable figure based on your research. (Aim slightly above market if you bring unique skills).
+2. **The Target Number:** What you realistically expect and would happily accept.
+3. **The Walk-Away Number (Bottom Line):** The absolute minimum you will accept. If they offer below this, you are prepared to politely decline or negotiate non-monetary perks instead.
+
+### Phase 3: Build Your ""Value Proposition""
+Employers don’t pay you more because you *need* more money; they pay you more because you *generate* or *save* more value. Prepare a ""brag document"" or mental list of your achievements:
+* **Quantifiable Results:** Did you increase sales by 15%? Save the company 10 hours a week? Manage a budget of $50k? Use numbers.
+* **Scope Creep:** Have you taken on responsibilities outside your original job description? 
+* **Market Scarcity:** Do you have a hard-to-find certification, software skill, or language?
+
+### Phase 4: Practice Your Script
+Roleplay the conversation out loud. It feels awkward, but it trains your mouth to say numbers without stammering or apologizing.
+
+* **If they ask for your current salary:** (Check local laws first—in many places, employers legally cannot ask this). Deflect by focusing on the future: *""I’m looking for a total compensation package in the range of [X to Y], based on my research for this market and the value I plan to bring.""*
+* **When they make an initial offer:** Never accept on the spot. Even if it’s a great offer, say: *""Thank you so much for the offer; I’m really excited about this opportunity. Can you send over the formal written offer so I can review the details, and we can touch base on [tomorrow / in two days]?""*
+* **When you make your counteroffer:** Frame it positively. *""Based on my experience, the current market data for this role, and the specific impact I plan to make regarding [Project X], I was hoping we could look at a base salary of [Target Number].""*
+
+---
+
+### Pro-Tips for Success
+* **Keep it positive and collaborative:** Frame yourself and the employer on the same team, trying to figure out how to make this work. Use phrases like, *""How can we get this to [Target Number]?""* rather than demands like, *""I need more money.""*
+* **Silence is your friend:** Once you state your counteroffer, **stop talking.** Do not justify it further, do not apologize, and do not fill the silence. Let them respond.
+* **Get it in writing:** Once you agree on a number, ensure it is put into a formal written offer letter before you sign or quit your current job.
+
+**Are you preparing for a new job offer or a raise at your current company?** Let me know, and I can tailor specific scripts for your situation!",sent,,4.76,p39,,,How should I prepare for a salary negotiation?,True,How should I prepare for a salary negotiation?,0.9424,sent,question
+"Amazon S3 (Simple Storage Service) pricing is notoriously nuanced because it is **modular**. You don't just pay for ""storage space""; you pay for *how much* you store, *where* you store it, *how long* you keep it, *how many times* you access it, and *data movement*.
+
+Here is a comprehensive breakdown of the core pillars that determine your monthly S3 bill.
+
+---
+
+### 1. Storage Class (Where and How You Store It)
+S3 offers different ""storage classes"" designed for different access patterns. Choosing the right class is the biggest lever you have for controlling costs.
+
+*   **S3 Standard:** For frequently accessed data. It has the highest storage price, but **no retrieval fees**.
+*   **S3 Intelligent-Tiering:** For data with unknown or changing access patterns. AWS automatically moves your data between frequent and infrequent access tiers based on usage, with a small monthly monitoring fee per object.
+*   **S3 Standard-Infrequent Access (Standard-IA):** For data accessed less frequently, but requires rapid access when needed. Lower storage price than Standard, but **you pay a retrieval fee per GB**.
+*   **S3 One Zone-Infrequent Access (One Zone-IA):** Similar to Standard-IA, but data is stored in only *one* Availability Zone instead of three. Even cheaper storage, but vulnerable to data loss if that specific datacenter is destroyed.
+*   **Amazon S3 Glacier Instant Retrieval:** For archive data that needs immediate access (milliseconds) when requested. Very low storage cost, high retrieval cost.
+*   **Amazon S3 Glacier Flexible Retrieval (formerly Glacier):** For archive data accessed a few times a year. Retrieval takes minutes to hours. Extremely low storage cost.
+*   **Amazon S3 Glacier Deep Archive:** The lowest-cost storage class, meant for data accessed perhaps once a year (compliance/long-term backups). Retrieval takes up to 12 hours.
+
+---
+
+### 2. Amount of Data Stored (Capacity)
+This is typically measured in **Gigabytes (GB) per month** or **Terabytes (TB) per month**. 
+*   AWS calculates your storage usage based on the average amount of data stored throughout the month.
+*   *Note on Minimums:* Some storage classes (like IA and Glacier) have minimum storage duration charges (e.g., if you delete data in Standard-IA before 30 days, you are still billed for the full 30 days). They also have minimum object size charges.
+
+---
+
+### 3. Requests and Data Retrieval
+Every time you interact with S3, you make an API request. AWS charges a small fee per 1,000 or 10,000 requests.
+
+*   **PUT, COPY, POST, LIST requests:** Uploading or listing files costs money (PUT is more expensive than GET).
+*   **GET and all other requests:** Downloading files or viewing metadata.
+*   **Retrieval Fees:** As mentioned in the storage classes, pulling data out of IA or Glacier tiers incurs an additional fee per GB retrieved.
+
+---
+
+### 4. Data Transfer (Network Out)
+Moving data *into* AWS S3 is generally **free**. Moving data *out* of S3 costs money.
+
+*   **Data Transfer IN to S3:** Free (from the internet or other AWS services in the same region).
+*   **Data Transfer OUT from S3 to the Internet:** You pay tiered rates per GB (the more you transfer, the cheaper the per-GB rate becomes, starting around $0.09/GB for the first 10 TB).
+*   **Data Transfer OUT to other AWS Regions:** Usually incurs a small cross-region fee (e.g., moving data from S3 US-East to EC2 EU-West).
+*   **Data Transfer OUT to AWS CloudFront (CDN):** Free, as long as you use CloudFront in front of S3.
+
+---
+
+### 5. Management and Replication Features
+If you enable advanced features to manage your data, you will pay extra for them:
+*   **S3 Inventory, Analytics, and Object Tagging:** Charged based on the number of objects monitored.
+*   **S3 Replication:** If you automatically copy data to another AWS region, you pay for the storage in the destination bucket *plus* the cross-region data transfer cost.
+*   **Object Lambda:** Executes code per request, billed per request and compute time.
+
+---
+
+### Example Scenario to Bring It Together
+
+Imagine you run a photo-sharing app and store **1 Terabyte (1,000 GB)** of images:
+
+1.  **Storage:** You put them in *S3 Standard* because users view them daily. (At roughly $0.023/GB, that’s **~$23/month**).
+2.  **Requests:** Users view 100,000 photos (GET requests). That might cost **~$0.40**.
+3.  **Data Transfer:** Users download 500 GB of photos to their phones over the internet. (At roughly $0.09/GB, that’s **~$45/month**).
+*   **Total Estimated Monthly Bill:** ~$68.40
+
+---
+
+### How to Save Money on S3
+1.  **Use S3 Lifecycle Policies:** Automatically move older, un-viewed files from Standard to Infrequent Access or Glacier to save on storage.
+2.  **Use Intelligent-Tiering:** Let AWS move the data for you if you aren't sure how often files are accessed.
+3.  **Use CloudFront:** If serving static assets to the public, put CloudFront in front of S3 to drastically reduce data transfer out costs.
+4.  **Delete Incomplete Multipart Uploads:** A common hidden cost. If a large file upload fails halfway, the partial pieces sit in S3 forever unless you set a lifecycle rule to clean them up.","It looks like you are referring to **Amazon S3**, which seems to be a placeholder for a specific company or organization name, but the actual name is missing from your prompt. 
+
+Could you please clarify which organization, software, or service you are asking about? Once you provide the name, I would be happy to explain their pricing structure!","It looks like you are referring to **ORG_1**, which seems to be a placeholder for a specific company or organization name, but the actual name is missing from your prompt. 
+
+Could you please clarify which organization, software, or service you are asking about? Once you provide the name, I would be happy to explain their pricing structure!",sent,Amazon S3 (ORG),5.09,p40,,,Explain how Amazon S3 pricing works.,True,Explain how ORG_1 pricing works.,0.7401,sent,question
+"Alarm clock rings loud,
+Heavy feet hit cold hardwood,
+Coffee, save my soul.","Alarm clock rings loud,
+Heavy feet hit cold hardwood,
+Coffee, save my soul.","Alarm clock rings loud,
+Heavy feet hit cold hardwood,
+Coffee, save my soul.",sent,,4.6,p41,,,Write a haiku about Monday mornings.,True,Write a haiku about Monday mornings.,1.0,sent,question
+"Deciding whether to rent or buy an apartment in a big city is one of the biggest financial and lifestyle decisions you’ll ever make. There is no universal ""better"" option—it entirely depends on your financial situation, career stage, and personal priorities. 
+
+Here is a breakdown to help you decide which path is right for you.
+
+---
+
+### **Choose to RENT if:**
+
+1. **You value flexibility and mobility:** Big cities offer endless opportunities. If you might change jobs, move to a different neighborhood, or relocate to another city in the next 1–5 years, renting is vastly superior. Selling a home is expensive and time-consuming.
+2. **You want predictable monthly costs:** When you rent, your landlord pays for property taxes, building maintenance, roof repairs, and broken appliances. When you own, a broken HVAC system or plumbing leak comes straight out of your pocket.
+3. **Upfront costs are a barrier:** Buying an apartment in a big city usually requires a 10% to 20% down payment, plus closing costs, broker fees, and moving expenses. If that drains your savings, you’ll have no emergency fund left.
+4. **The ""Price-to-Rent"" ratio is high:** In many major global cities (like New York, London, San Francisco, or Tokyo), buying an apartment costs vastly more than the equivalent monthly rent. Financial advisors often suggest that if the cost to buy is more than 20 times the annual rent, it makes more sense to rent and invest the difference in the stock market.
+5. **You hate maintenance:** If you don't want to deal with building management, HOA boards, noisy neighbors, or contractor quotes, renting lets you simply call the landlord and wash your hands of the problem.
+
+---
+
+### **Choose to BUY if:**
+
+1. **You plan to stay put for a long time:** Generally, you need to plan on living in the apartment for **at least 5 to 7 years** to break even on the high transaction costs of buying and selling real estate (agent commissions, taxes, legal fees).
+2. **You want to build equity:** Renting is a monthly expense that leaves you with nothing at the end. Buying is a form of forced savings; every month, a portion of your mortgage payment goes toward owning a physical asset. Over time, real estate in major cities tends to appreciate.
+3. **You crave stability and control:** Landlords can raise your rent, sell the building, or decide not to renew your lease. When you own, nobody can kick you out. Furthermore, you can renovate, paint, knock down walls, or adopt pets without needing anyone's permission.
+4. **You have strong financial footing:** You have a stable career, a healthy emergency fund, a solid credit score, and enough saved for a down payment without sacrificing your financial security.
+5. **Monthly mortgage is comparable to rent:** In some cities or specific neighborhoods, monthly mortgage payments (minus taxes and maintenance) are roughly equal to—or even lower than—local rent prices. 
+
+---
+
+### **The Financial Reality Check (The ""Opportunity Cost"")**
+Many people view buying as ""good"" and renting as ""throwing money away."" Economists call this a fallacy. 
+* When you buy, you pay mortgage interest, property taxes, HOA fees, and maintenance—**money you never see again**, just like rent.
+* Furthermore, the massive cash tied up in a down payment could potentially earn a higher return if invested in the stock market (like an S&P 500 index fund) rather than a concrete box in a city center. 
+
+### **The Verdict: Questions to Ask Yourself**
+
+* *How long will I live here?* (< 3 years = Rent | 5+ years = Consider Buying)
+* *Am I financially ready?* (Can I comfortably afford the down payment + 6 months of emergency savings?)
+* *What is the local market like?* (Are rent prices skyrocketing, or is buying wildly overpriced compared to renting?)
+* *What brings me peace of mind?* (Does the freedom of mobility matter more to you, or does the security of ownership?)","Deciding whether to rent or buy an apartment in a big city is one of the biggest financial and lifestyle choices you will ever make. There is no universal ""right"" answer—it depends entirely on your financial situation, career trajectory, and personal goals. 
+
+Here is a breakdown of the pros and cons of each to help you decide.
+
+---
+
+### **Buying an Apartment**
+Buying makes the most sense if you value stability, want to build long-term wealth, and plan to stay in the same city for a long time.
+
+#### **Pros:**
+1. **Equity and Wealth Building:** Instead of paying a landlord’s mortgage, you are paying down your own. Over time, real estate generally appreciates in value.
+2. **Stability and Control:** No landlord can suddenly raise your rent, refuse to renew your lease, or sell the building out from under you. You can renovate, paint, and decorate however you like.
+3. **Fixed Housing Costs:** If you get a fixed-rate mortgage, your monthly principal and interest payments remain the same for 15 to 30 years, shielding you from inflation.
+4. **Pride of Ownership:** For many, owning a piece of the city provides a deep sense of permanence and accomplishment.
+
+#### **Cons:**
+1. **High Upfront Costs:** You need a substantial down payment (typically 10% to 20%), plus closing costs, inspection fees, and transfer taxes, which can easily total tens or hundreds of thousands of dollars.
+2. **Hidden Expenses:** As an owner, you are responsible for property taxes, homeowner insurance, homeowners association (HOA) fees, and all maintenance/repairs (e.g., a broken HVAC system or a leaky roof).
+3. **Lack of Flexibility:** Selling an apartment takes time, effort, and money (agent commissions can eat up 5%–10% of the sale price). If you get a job offer in another city, moving quickly is much harder.
+4. **Market Risk:** Real estate markets can go down as well as up. If you need to sell during a downturn, you could lose money.
+
+---
+
+### **Renting an Apartment**
+Renting makes the most sense if you value flexibility, want to avoid unexpected expenses, or are currently priced out of the buying market.
+
+#### **Pros:**
+1. **Flexibility and Mobility:** If you change jobs, break up with a partner, or simply hate your neighbors, you can pack up and move relatively easily once your lease ends.
+2. **Lower Upfront Costs:** Usually, you only need the first month’s rent and a security deposit. You don't have to tie up all your savings in a down payment.
+3. **Predictable Monthly Budget:** If the dishwasher breaks, the landlord fixes it. Your rent payment is the *maximum* you will pay for housing each month; a mortgage payment is the *minimum* (since maintenance is extra).
+4. **Opportunity Cost (Investing Elsewhere):** The money you save by not paying a massive down payment can be invested in the stock market (like index funds), which historically offers comparable or even better long-term returns than real estate, with much higher liquidity.
+
+#### **Cons:**
+1. **Dead Money:** Rent payments build zero equity. At the end of your lease, you own nothing.
+2. **No Control Over Housing Costs:** Landlords can raise your rent every year based on market rates, or force you to move if they decide to sell the building.
+3. **Restrictions:** You are usually limited in what you can do to the space (no painting, no major renovations) and may face strict rules regarding pets.
+4. **Lack of Security:** Renters are always at the mercy of landlords and housing market trends.
+
+---
+
+### **How to Decide: Key Questions to Ask Yourself**
+
+1. **How long do you plan to stay?** 
+   * *Rule of thumb:* If you don't plan to live in the apartment for **at least 5 to 7 years**, buying rarely makes financial sense because transaction costs (buying and selling fees) will wipe out any equity gains.
+2. **What is the ""Price-to-Rent Ratio""?**
+   * Divide the purchase price of a comparable apartment by the annual rent. If the ratio is **under 15**, buying is usually better. If it is **above 20**, renting is usually better (and you can invest the difference). In many major global cities (like New York, London, or San Francisco), the ratio is very high, making renting mathematically advantageous in the short-to-medium term.
+3. **How is your financial discipline?**
+   * Buying forces you to ""save"" money every month via principal paydown. Renting requires you to have the discipline to invest the difference yourself.
+4. **What is your career stage?**
+   * If your career is volatile and you might relocate for a better opportunity, stay flexible and rent. If you are settled in your career and lifestyle, buying offers a solid anchor.
+
+### **The Bottom Line**
+In big cities, **renting is a lifestyle choice** focused on freedom and flexibility, while **buying is a financial strategy** focused on long-term stability and forced savings. There is no financial shame in renting forever if you invest your savings elsewhere. Conversely, buying is a great move if you plan to put down roots and want protection from rising housing costs.","Deciding whether to rent or buy an apartment in a big city is one of the biggest financial and lifestyle choices you will ever make. There is no universal ""right"" answer—it depends entirely on your financial situation, career trajectory, and personal goals. 
+
+Here is a breakdown of the pros and cons of each to help you decide.
+
+---
+
+### **Buying an Apartment**
+Buying makes the most sense if you value stability, want to build long-term wealth, and plan to stay in the same city for a long time.
+
+#### **Pros:**
+1. **Equity and Wealth Building:** Instead of paying a landlord’s mortgage, you are paying down your own. Over time, real estate generally appreciates in value.
+2. **Stability and Control:** No landlord can suddenly raise your rent, refuse to renew your lease, or sell the building out from under you. You can renovate, paint, and decorate however you like.
+3. **Fixed Housing Costs:** If you get a fixed-rate mortgage, your monthly principal and interest payments remain the same for 15 to 30 years, shielding you from inflation.
+4. **Pride of Ownership:** For many, owning a piece of the city provides a deep sense of permanence and accomplishment.
+
+#### **Cons:**
+1. **High Upfront Costs:** You need a substantial down payment (typically 10% to 20%), plus closing costs, inspection fees, and transfer taxes, which can easily total tens or hundreds of thousands of dollars.
+2. **Hidden Expenses:** As an owner, you are responsible for property taxes, homeowner insurance, homeowners association (HOA) fees, and all maintenance/repairs (e.g., a broken HVAC system or a leaky roof).
+3. **Lack of Flexibility:** Selling an apartment takes time, effort, and money (agent commissions can eat up 5%–10% of the sale price). If you get a job offer in another city, moving quickly is much harder.
+4. **Market Risk:** Real estate markets can go down as well as up. If you need to sell during a downturn, you could lose money.
+
+---
+
+### **Renting an Apartment**
+Renting makes the most sense if you value flexibility, want to avoid unexpected expenses, or are currently priced out of the buying market.
+
+#### **Pros:**
+1. **Flexibility and Mobility:** If you change jobs, break up with a partner, or simply hate your neighbors, you can pack up and move relatively easily once your lease ends.
+2. **Lower Upfront Costs:** Usually, you only need the first month’s rent and a security deposit. You don't have to tie up all your savings in a down payment.
+3. **Predictable Monthly Budget:** If the dishwasher breaks, the landlord fixes it. Your rent payment is the *maximum* you will pay for housing each month; a mortgage payment is the *minimum* (since maintenance is extra).
+4. **Opportunity Cost (Investing Elsewhere):** The money you save by not paying a massive down payment can be invested in the stock market (like index funds), which historically offers comparable or even better long-term returns than real estate, with much higher liquidity.
+
+#### **Cons:**
+1. **Dead Money:** Rent payments build zero equity. At the end of your lease, you own nothing.
+2. **No Control Over Housing Costs:** Landlords can raise your rent every year based on market rates, or force you to move if they decide to sell the building.
+3. **Restrictions:** You are usually limited in what you can do to the space (no painting, no major renovations) and may face strict rules regarding pets.
+4. **Lack of Security:** Renters are always at the mercy of landlords and housing market trends.
+
+---
+
+### **How to Decide: Key Questions to Ask Yourself**
+
+1. **How long do you plan to stay?** 
+   * *Rule of thumb:* If you don't plan to live in the apartment for **at least 5 to 7 years**, buying rarely makes financial sense because transaction costs (buying and selling fees) will wipe out any equity gains.
+2. **What is the ""Price-to-Rent Ratio""?**
+   * Divide the purchase price of a comparable apartment by the annual rent. If the ratio is **under 15**, buying is usually better. If it is **above 20**, renting is usually better (and you can invest the difference). In many major global cities (like New York, London, or San Francisco), the ratio is very high, making renting mathematically advantageous in the short-to-medium term.
+3. **How is your financial discipline?**
+   * Buying forces you to ""save"" money every month via principal paydown. Renting requires you to have the discipline to invest the difference yourself.
+4. **What is your career stage?**
+   * If your career is volatile and you might relocate for a better opportunity, stay flexible and rent. If you are settled in your career and lifestyle, buying offers a solid anchor.
+
+### **The Bottom Line**
+In big cities, **renting is a lifestyle choice** focused on freedom and flexibility, while **buying is a financial strategy** focused on long-term stability and forced savings. There is no financial shame in renting forever if you invest your savings elsewhere. Conversely, buying is a great move if you plan to put down roots and want protection from rising housing costs.",sent,,5.45,p42,,,Is it better to rent or buy an apartment in a big city?,True,Is it better to rent or buy an apartment in a big city?,0.9696,sent,question

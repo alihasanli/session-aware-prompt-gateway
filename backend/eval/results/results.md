@@ -1,6 +1,6 @@
 # SAPG evaluation results
 
-Run at: 2026-12-06 17:14:31
+Run at: 2026-12-06 18:03:33
 
 | Metric | Value |
 |---|---|
@@ -9,7 +9,11 @@ Run at: 2026-12-06 17:14:31
 | Detection recall | 0.962 |
 | Expected block/send decision correct | 1.0 |
 | Residual leaks in sent prompts | 2 |
-| Gateway time per prompt, mean / median / p95 (ms) | 6.34 / 5.98 / 9.06 |
+| Gateway time per prompt, mean / median / p95 (ms) | 8.02 / 7.29 / 13.13 |
+| Utility, similarity on changed prompts | 0.902 (n=24) |
+| Baseline, similarity on unchanged prompts | 0.959 (n=12) |
+| Successful restoration rate | 1.0 (n=24) |
+| Model | gemini:gemini-flash-lite-latest |
 
 ## Ledger
 
